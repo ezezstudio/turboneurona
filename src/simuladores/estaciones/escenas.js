@@ -1,68 +1,12 @@
-(function () {
-  'use strict';
-  const { calma, lienzo, bucle, arrastre, misiones, estrellas, pintaEstrellas, sol, rotulo, numero } = Primaria;
-  const { G2R, superficie, base, punto } = Globo;
-  const $ = s => document.querySelector(s);
-  const DOSPI = 2 * Math.PI, EJE_REAL = 23.4;
-  const mod = (a, b) => ((a % b) + b) % b;
-  const limita = (x, a, b) => Math.max(a, Math.min(b, x));
+import { lienzo, arrastre, estrellas, pintaEstrellas, sol, rotulo } from '../../motor/lienzo.js';
+import { G2R, superficie, base, pinta, textura } from '../../motor/globo.js';
+import { DOSPI, ESTACIONES, COLORES, mod, limita, lambdaDe, diaDe, conEstaciones } from './astronomia.js';
 
-  const LUGARES = [
-    { id: 'espana', boton: 'Madrid (España)', en: 'España', ciudad: 'Madrid', lat: 40.4, lon: -3.7 },
-    { id: 'argentina', boton: 'Buenos Aires (Argentina)', en: 'Argentina', ciudad: 'Buenos Aires', lat: -34.6, lon: -58.4 },
-    { id: 'quito', boton: 'Quito (Ecuador)', en: 'Quito', ciudad: 'Quito', lat: -0.2, lon: -78.5 },
-    { id: 'polo', boton: 'Polo Norte', en: 'el Polo Norte', ciudad: 'el Polo Norte', lat: 89.9, lon: 0 },
-  ];
-  const ESTACIONES = ['Primavera', 'Verano', 'Otoño', 'Invierno'];
-  const COLORES = ['#9be28a', '#ffd95e', '#ffa766', '#a9d4ff'];
-  const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
-  const LARGOS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
-
-  /* ut = hora solar (0 a 24) en el meridiano 0; así, al cambiar de lugar la
-     Tierra no se mueve y la hora cambia sola. */
-  const E = { dia: 95, ut: 10.25, eje: EJE_REAL, lugar: LUGARES[0], gira: false, traslada: false, agarrada: false };
-  let recorrido = 0, sucio = true;
-
-  /* ---------- Astronomía ---------- */
-  /* Longitud del Sol: 0° equinoccio de marzo, 90° solsticio de junio. Tiene en
-     cuenta que la órbita es una elipse suave (perihelio hacia el 3 de enero). */
-  const PERI = 283 * G2R, EXC = 0.0334;
-  function lambdaDe(dia) {
-    const M = DOSPI * (dia - 3) / 365;
-    return mod(M + EXC * Math.sin(M) + PERI, DOSPI);
-  }
-  function diaDe(lambda) {
-    const nu = lambda - PERI;
-    return mod((nu - EXC * Math.sin(nu)) / DOSPI * 365 + 3, 365);
-  }
-  const declinacion = (lambda, eje) => Math.asin(Math.sin(eje * G2R) * Math.sin(lambda));
-
-  function calcula(lugar = E.lugar) {
-    const lambda = lambdaDe(E.dia), dec = declinacion(lambda, E.eje);
-    const lat = lugar.lat * G2R;
-    const c = limita(-Math.tan(lat) * Math.tan(dec), -1, 1);
-    const horasLuz = Math.acos(c) / Math.PI * 24;
-    const hora = mod(E.ut + lugar.lon / 15, 24);
-    const H = (hora - 12) * 15 * G2R;
-    const seno = Math.sin(lat) * Math.sin(dec) + Math.cos(lat) * Math.cos(dec) * Math.cos(H);
-    /* Un pequeño adelanto para que la estación empiece ya el día señalado */
-    const fase = mod((lambda + 1.5 * G2R) / DOSPI * 4 + (lugar.lat < 0 ? 2 : 0), 4);
-    return { lambda, dec, lat, horasLuz, hora, H, altura: Math.asin(seno), mediodia: 90 - Math.abs(lat - dec) / G2R, fase, estacion: Math.floor(fase) };
-  }
-
-  const conEstaciones = l => l.id === 'espana' || l.id === 'argentina';
-  function fecha(dia) {
-    let d = Math.floor(mod(dia, 365)), m = 0;
-    while (d >= LARGOS[m]) d -= LARGOS[m++];
-    return `${d + 1} de ${MESES[m]}`;
-  }
-  const reloj = h => {
-    const t = Math.floor(mod(h, 24) * 60);
-    return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`;
-  };
-
+/* Las tres escenas del simulador.
+   E = estado (dia, ut, eje, lugar, gira, traslada); avanza(d) mueve la Tierra d días. */
+export function creaEscenas(E, lienzos, avanza, alCambiar) {
   /* ---------- Escena 1: la órbita, vista desde arriba y de lado ---------- */
-  const orbita = lienzo($('#orbita'), () => { sucio = true; });
+  const orbita = lienzo(lienzos.orbita, alCambiar);
   const campo = estrellas(130, 3);
   const HITOS = [
     { dia: 78, texto: '20 de marzo', l: 0 }, { dia: 171, texto: '21 de junio', l: 90 },
@@ -71,7 +15,7 @@
 
   function medidas() {
     const { w, h } = orbita;
-    const corto = w < 480;
+    const corto = w < 600;
     const rx = Math.min(w / 2 - (corto ? 52 : 92), 330);
     const ry = Math.min(h / 2 - 84, rx * 0.6);
     return { cx: w / 2, cy: h / 2, rx, ry, k: ry / rx, r: corto ? 21 : 27, corto };
@@ -101,7 +45,7 @@
     const { ctx, w, h } = orbita;
     if (!w) return;
     const M = medidas();
-    ctx.fillStyle = '#0b1433'; ctx.fillRect(0, 0, w, h);
+    ctx.fillStyle = '#080c18'; ctx.fillRect(0, 0, w, h);
     pintaEstrellas(ctx, campo, w, h);
     ctx.strokeStyle = 'rgba(150,180,235,.55)'; ctx.lineWidth = 1.5;
     ctx.beginPath(); ctx.ellipse(M.cx, M.cy, M.rx, M.ry, 0, 0, 7); ctx.stroke();
@@ -145,7 +89,7 @@
       ctx.strokeStyle = '#ffc928'; ctx.lineWidth = 2;
       ctx.beginPath(); ctx.arc(t.x, t.y, M.r + 5, 0, 7); ctx.stroke();
       eje(ctx, t.x, t.y, M.r, n, 1.6, 3.5, 'detras');
-      Globo.pinta(ctx, t.x, t.y, M.r, Globo.textura('tierra'), { n, s, giro: c.H - E.lugar.lon * G2R });
+      pinta(ctx, t.x, t.y, M.r, textura('tierra'), { n, s, giro: c.H - E.lugar.lon * G2R });
       eje(ctx, t.x, t.y, M.r, n, 1.6, 3.5, 'delante');
     };
     if (Math.cos(c.lambda) > 0) { tierra(); pintaSol(); } else { pintaSol(); tierra(); }
@@ -160,12 +104,11 @@
       const M = medidas(), t = sitio(M, lambdaDe(E.dia));
       return Math.hypot(x - t.x, y - t.y) < M.r + 18;
     },
-    mueve(x, y) { E.agarrada = true; marcha('traslada', false); avanza(diaDe(mod(angulo(x, y), DOSPI)) - E.dia); },
-    suelta() { E.agarrada = false; sucio = true; },
+    mueve(x, y) { E.traslada = false; avanza(diaDe(mod(angulo(x, y), DOSPI)) - E.dia); },
   });
 
   /* ---------- Escena 2: el globo de cerca, con el Sol siempre a la izquierda ---------- */
-  const globo = lienzo($('#globo'), () => { sucio = true; });
+  const globo = lienzo(lienzos.globo, alCambiar);
   const medGlobo = () => ({ x: globo.w * 0.56, y: globo.h / 2 + 4, r: Math.min(globo.h * 0.36, globo.w * 0.33) });
 
   function paralelo(ctx, G, b, lat, estilo) {
@@ -189,7 +132,7 @@
     const G = medGlobo(), e = E.eje * G2R;
     const n = [-Math.sin(e) * Math.sin(c.lambda), Math.cos(e), Math.sin(e) * Math.cos(c.lambda)];
     const s = [-1, 0, 0], b = base(n, s);
-    ctx.fillStyle = '#0b1433'; ctx.fillRect(0, 0, w, h);
+    ctx.fillStyle = '#080c18'; ctx.fillRect(0, 0, w, h);
     pintaEstrellas(ctx, campo, w, h, 0.8);
 
     /* Rayos de Sol */
@@ -205,7 +148,7 @@
     rotulo(ctx, 'Luz del Sol', 10, G.y - G.r - 16, { tam: 14, color: '#ffd95e', alinea: 'left' });
 
     eje(ctx, G.x, G.y, G.r, n, 1.22, 5, 'detras');
-    Globo.pinta(ctx, G.x, G.y, G.r, Globo.textura('tierra'), { n, s, giro: c.H - E.lugar.lon * G2R, noche: 0.2 });
+    pinta(ctx, G.x, G.y, G.r, textura('tierra'), { n, s, giro: c.H - E.lugar.lon * G2R, noche: 0.2 });
     paralelo(ctx, G, b, 0, 'rgba(255,255,255,.6)');
     if (E.lugar.id !== 'polo') paralelo(ctx, G, b, c.lat, true);
     eje(ctx, G.x, G.y, G.r, n, 1.22, 5, 'delante');
@@ -227,14 +170,13 @@
   arrastre(globo.canvas, {
     toca(x, y) { const G = medGlobo(); return Math.hypot(x - G.x, y - G.y) < G.r; },
     mueve(x, y, dx) {
-      E.agarrada = true; marcha('gira', false);
-      E.ut = mod(E.ut + dx / medGlobo().r / Math.PI * 12, 24); sucio = true;
+      E.gira = false;
+      E.ut = mod(E.ut + dx / medGlobo().r / Math.PI * 12, 24);
     },
-    suelta() { E.agarrada = false; sucio = true; },
   });
 
   /* ---------- Escena 3: el cielo visto desde el suelo ---------- */
-  const suelo = lienzo($('#suelo'), () => { sucio = true; });
+  const suelo = lienzo(lienzos.suelo, alCambiar);
   const mezcla = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * limita(t, 0, 1)));
   const rgb = c => `rgb(${c.join(',')})`;
   const tramo = (paradas, x) => {
@@ -355,128 +297,8 @@
     rotulo(ctx, polo ? 'El Sol da vueltas alrededor' : lado < 0 ? 'Mirando al sur' : 'Mirando al norte', cx, h - 16, { tam: 13 });
   }
 
-  /* ---------- Textos ---------- */
-  function explica(c) {
-    const L = E.lugar, dec = c.dec / G2R;
-    if (E.eje < 3) return ['Sin estaciones', 'Con el eje recto, el Sol hace el mismo camino por el cielo todos los días del año. No hay verano ni invierno.'];
-    if (L.id === 'quito') return ['Aquí no hay cuatro estaciones', 'Quito está casi en el ecuador, en la mitad de la Tierra. El Sol sube mucho todo el año y los días duran siempre unas 12 horas.'];
-    if (L.id === 'polo') {
-      if (dec > 0.3) return ['De día las 24 horas', 'El Polo Norte está inclinado hacia el Sol. Aunque la Tierra gire, aquí el Sol no se pone.'];
-      if (dec < -0.3) return ['De noche las 24 horas', 'El Polo Norte está inclinado hacia el lado contrario al Sol. Aunque la Tierra gire, aquí no sale el Sol.'];
-      return ['El Sol está en el horizonte', 'Aquí solo hay un amanecer y un atardecer en todo el año, y uno de ellos es ahora.'];
-    }
-    const mitad = L.lat > 0 ? 'norte' : 'sur';
-    return [`${ESTACIONES[c.estacion]} en ${L.en}`, [
-      'Cada día el Sol sube un poco más y hay más horas de luz. Empieza a hacer calor.',
-      `La mitad ${mitad} de la Tierra está inclinada hacia el Sol. El Sol sube mucho y los días son largos: hace calor.`,
-      'Cada día el Sol sube un poco menos y hay menos horas de luz. Empieza a refrescar.',
-      `La mitad ${mitad} de la Tierra está inclinada hacia el lado contrario al Sol. El Sol sube poco y los días son cortos: hace frío.`,
-    ][c.estacion]];
-  }
-
-  const pon = (s, t) => { const e = $(s); if (e.textContent !== t) e.textContent = t; };
-  function textos(c) {
-    const [titulo, porque] = explica(c);
-    pon('#estacion', titulo); pon('#porque', porque);
-    pon('#suelo-titulo', `El cielo desde ${E.lugar.ciudad}: ${c.altura > 0 ? 'es de día' : 'es de noche'}`);
-    const min = Math.round(c.horasLuz * 60);
-    pon('#luz', `${Math.floor(min / 60)} h${min % 60 ? ` ${min % 60} min` : ''}`);
-    pon('#altura', c.mediodia > 0 ? `${numero(c.mediodia)}° (lo máximo es 90°)` : 'No sale');
-    $('#tramo').style.left = `${(12 - c.horasLuz / 2) / 24 * 100}%`;
-    $('#tramo').style.width = `${c.horasLuz / 24 * 100}%`;
-    $('#aguja').style.left = `${c.hora / 24 * 100}%`;
-    pon('#dia-txt', fecha(E.dia)); pon('#hora-txt', reloj(c.hora));
-    $('#dia').value = Math.floor(E.dia); $('#dia').setAttribute('aria-valuetext', fecha(E.dia));
-    $('#hora').value = c.hora * 60; $('#hora').setAttribute('aria-valuetext', reloj(c.hora));
-    $('#eje').value = E.eje;
-    pon('#eje-txt', `${numero(E.eje, 1)}°`);
-    $('#b-eje').disabled = Math.abs(E.eje - EJE_REAL) < 0.05;
-  }
-
-  /* ---------- Misiones ---------- */
-  const quieta = s => !s.gira && !s.traslada && !s.agarrada;
-  const reto = misiones($('#misiones'), [
-    { texto: 'Gira la Tierra y párala cuando en Madrid sea de noche.',
-      pista: 'Elige Madrid y arrastra el globo grande hasta que el punto rojo quede en la parte oscura.',
-      logro: 'Cuando tu lado de la Tierra no mira al Sol, es de noche. Eso lo hace la rotación.',
-      prueba: s => quieta(s) && s.lugar.id === 'espana' && s.altura < -0.02 },
-    { texto: 'Mueve la Tierra alrededor del Sol y párala cuando en España sea verano.',
-      pista: 'Arrastra la Tierra pequeña por su camino hasta el 21 de junio.',
-      logro: 'En verano, la mitad norte está inclinada hacia el Sol.',
-      prueba: s => quieta(s) && s.lugar.id === 'espana' && s.eje >= 3 && s.estacion === 1 },
-    { texto: 'Es verano en España. ¿Qué estación es a la vez en Argentina? Viaja hasta allí sin cambiar el día.',
-      pista: 'Pon un día de verano en España, como el 10 de julio, y pulsa Buenos Aires.',
-      logro: 'Es invierno: cuando la mitad norte se inclina hacia el Sol, la mitad sur se inclina hacia el otro lado.',
-      prueba: s => quieta(s) && s.lugar.id === 'argentina' && s.eje >= 3 && s.estacion === 3 },
-    { texto: 'Busca un día en el que en el Polo Norte no se haga de noche.',
-      pista: 'Elige el Polo Norte y mueve la Tierra hasta que el norte se incline hacia el Sol.',
-      logro: 'Se llama sol de medianoche. En el Polo Norte el Sol está medio año sin ponerse.',
-      prueba: s => quieta(s) && s.lugar.id === 'polo' && s.dec > 0.02 },
-    { texto: 'Pon la inclinación a 0° y da una vuelta entera al Sol. ¿Cambian las estaciones?',
-      pista: 'Baja la inclinación hasta 0° y pulsa «Dar la vuelta». Fíjate en las horas de luz.',
-      logro: 'Nada cambia: sin inclinación no hay estaciones. ¡Ese es el secreto!',
-      alEmpezar: () => { recorrido = 0; },
-      prueba: s => s.eje < 1 && s.recorrido >= 360 },
-    { texto: 'Con la inclinación real, busca en España un día en el que haya las mismas horas de luz que de noche.',
-      pista: 'Tienen que ser 12 horas de luz. Pasa dos veces al año, en marzo y en septiembre.',
-      logro: 'Ese día se llama equinoccio, que quiere decir «noche igual».',
-      prueba: s => quieta(s) && s.lugar.id === 'espana' && Math.abs(s.eje - EJE_REAL) < 2 && Math.abs(s.horasLuz - 12) < 0.12 },
-  ]);
-
-  /* ---------- Mandos ---------- */
-  function avanza(d) {
-    /* d puede cruzar el fin de año al arrastrar */
-    if (d > 182) d -= 365; else if (d < -182) d += 365;
-    E.dia = mod(E.dia + d, 365);
-    recorrido = E.eje < 1 ? recorrido + Math.abs(d) : 0;
-    sucio = true;
-  }
-  function marcha(cual, si) {
-    E[cual] = si; sucio = true;
-    $('#b-ano').textContent = E.traslada ? 'Parar' : 'Dar la vuelta';
-    $('#b-giro').textContent = E.gira ? 'Parar' : 'Girar';
-  }
-  $('#b-ano').addEventListener('click', () => marcha('traslada', !E.traslada));
-  $('#b-giro').addEventListener('click', () => marcha('gira', !E.gira));
-
-  LUGARES.forEach(l => {
-    const b = document.createElement('button');
-    b.type = 'button'; b.className = 'boton suave'; b.textContent = l.boton;
-    b.addEventListener('click', () => { E.lugar = l; marcaLugar(); sucio = true; });
-    $('#lugares').append(b);
-  });
-  const marcaLugar = () => [...$('#lugares').children].forEach((b, i) => b.setAttribute('aria-pressed', LUGARES[i] === E.lugar));
-
-  /* Mientras se mueve un mando, las misiones esperan a que se suelte */
-  for (const [id, cual, aplica] of [
-    ['#dia', 'traslada', v => avanza(v - Math.floor(E.dia))],
-    ['#hora', 'gira', v => { E.ut = mod(v / 60 - E.lugar.lon / 15, 24); }],
-    ['#eje', null, v => { E.eje = v; if (v >= 1) recorrido = 0; }],
-  ]) {
-    const mando = $(id);
-    mando.addEventListener('input', () => {
-      const v = Number(mando.value);
-      E.agarrada = true;
-      if (cual) marcha(cual, false);
-      aplica(v); sucio = true;
-    });
-    mando.addEventListener('change', () => { E.agarrada = false; sucio = true; });
-  }
-  $('#b-eje').addEventListener('click', () => { E.eje = EJE_REAL; recorrido = 0; sucio = true; });
-
-  marcaLugar(); marcha('gira', false); marcha('traslada', false);
-
-  bucle(dt => {
-    if (E.gira) {
-      E.ut += dt * 24 / 10;            /* un día en 10 segundos */
-      if (E.ut >= 24) { E.ut -= 24; if (!E.traslada && !E.agarrada) avanza(1); }
-      sucio = true;
-    }
-    if (E.traslada && !E.agarrada) avanza(dt * 365 / 24); /* un año en 24 segundos */
-    if (!sucio) return;
-    sucio = false;
-    const c = calcula();
-    pintaOrbita(c); pintaGlobo(c); pintaSuelo(c); textos(c);
-    reto.comprueba({ ...E, ...c, recorrido });
-  });
-})();
+  return {
+    pinta(c) { pintaOrbita(c); pintaGlobo(c); pintaSuelo(c); },
+    suelta() { orbita.suelta(); globo.suelta(); suelo.suelta(); },
+  };
+}

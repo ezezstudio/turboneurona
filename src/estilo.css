@@ -1,0 +1,49 @@
+/* Andika es una letra pensada para quien está aprendiendo a leer. */
+:root { color-scheme: light; --p-font-family: "Andika", sans-serif; }
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 17px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 1rem/1.5 "Andika", sans-serif; color: var(--p-surface-800); background: #fff; }
+button, input { font-family: inherit; }
+h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
+h1 { font-size: 1.6rem; line-height: 1.2; text-wrap: balance; }
+h2 { font-size: 1.2rem; line-height: 1.3; }
+a { color: var(--p-primary-color); }
+canvas { display: block; width: 100%; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.p-button, .p-togglebutton { min-height: 44px; }
+
+.p-tab { font-size: 1rem; }
+.p-message-success { color: var(--p-green-800); }
+.p-message-warn { color: var(--p-yellow-900); }
+.p-message-info { color: var(--p-blue-800); }
+
+.barra {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px;
+  padding: 8px 28px; border-bottom: 1px solid var(--p-surface-200);
+}
+.barra .marca { font-weight: 700; font-size: 1.1rem; color: var(--p-surface-900); text-decoration: none; }
+.barra nav a { text-decoration: none; }
+.barra nav { display: flex; flex-wrap: wrap; margin-right: -12px; }
+
+/* Estructura de todos los simuladores: escena grande y columna lateral */
+.simulador { display: grid; grid-template-columns: minmax(0, 1fr) 380px; max-width: 1560px; margin: 0 auto; }
+.simulador > .escena { min-width: 0; padding: 20px 28px 32px; }
+.simulador > .lateral { min-width: 0; padding: 12px 28px 32px 24px; border-left: 1px solid var(--p-surface-200); }
+.titular { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; margin-bottom: 14px; }
+.simulador .p-tabpanels { padding: 20px 0 0; }
+.simulador .p-tab { flex: 1; padding-inline: 8px; }
+.nota { color: var(--p-surface-600); }
+.datos div { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; border-bottom: 1px solid var(--p-surface-200); }
+.datos dt { color: var(--p-surface-600); }
+.datos dd { font-weight: 700; text-align: right; }
+
+@media (max-width: 1080px) {
+  .simulador { grid-template-columns: minmax(0, 1fr); }
+  .simulador > .lateral { border-left: 0; border-top: 1px solid var(--p-surface-200); padding: 12px 28px 32px; }
+}
+@media (max-width: 640px) {
+  html { font-size: 16px; }
+  .barra { padding: 8px 16px; }
+  .barra nav .p-button { padding-inline: 10px; }
+  .simulador > .escena { padding: 14px 16px 20px; }
+  .simulador > .lateral { padding: 8px 16px 32px; }
+}
