@@ -22,7 +22,8 @@ export const MATERIAS = [
     'fracciones', 'recta', 'porcentajes', 'negativos', 'multiplicar', 'division', 'primos', 'balanza',
     'area', 'angulos', 'pi', 'cuerpos', 'volumen', 'simetria', 'coordenadas', 'escalas',
     'unidades', 'tienda', 'reloj', 'media', 'probabilidad']],
-  ['Lengua', ['lengua'], ['oraciones']],
+  ['Lengua', ['lengua'], [
+    'oraciones', 'conjugar', 'palabras', 'tildes', 'sinonimos', 'coma', 'detective', 'hecho', 'poesia', 'historias']],
   ['Historia y sociedad', ['sociales'], ['tiempo']],
 ].map(([nombre, areas, ids]) => ({ nombre, areas, simuladores: ids.map(id => ({ id, cursos: CURSOS[`./${id}/cursos.js`], ...FICHAS[`./${id}/index.js`] })) }));
 export const SIMULADORES = MATERIAS.flatMap(m => m.simuladores);
