@@ -54,7 +54,7 @@ useReloj(dt => { if (E.anda) E.angulo = (E.angulo + dt * 24) % 360; });
 
     <template #principal>
       <div aria-live="polite"><h2 class="lema">{{ titulo }}</h2><p>{{ porque }}</p></div>
-      <Datos :filas="[['Parte iluminada que vemos', `${c.visible} %`], ['Vuelta completa', 'Unos 29 días y medio']]" />
+      <Datos :filas="[['Parte iluminada que vemos', c.eclipse?.tipo === 'luna' ? 'Está en la sombra' : `${c.visible} %`], ['Vuelta completa', 'Unos 29 días y medio']]" />
     </template>
     <template #mas>
       <h2>La Luna no tiene luz propia</h2>
