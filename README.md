@@ -1,6 +1,6 @@
 # Simuladores de Primaria
 
-Web estática con simuladores interactivos para niños y niñas de 4.º a 6.º de primaria. Está hecha con [Vue 3](https://vuejs.org), [PrimeVue 4](https://v4.primevue.org) y Vite; los dibujos son canvas 2D, sin librerías.
+Web estática con simuladores interactivos para niños y niñas de 4.º a 6.º de primaria. Está hecha con [Vue 3](https://vuejs.org), [PrimeVue 4](https://v4.primevue.org) y Vite; los dibujos son canvas 2D o SVG, sin librerías.
 
 ## Uso
 
@@ -16,13 +16,15 @@ El `index.html` de la raíz es el código fuente: si se abre con doble clic, lle
 
 ## Estructura
 
-- `src/simuladores/catalogo.js`: los simuladores, por materias. La portada y las rutas salen de aquí.
-- `src/simuladores/<tema>/`: una carpeta por simulador, con su página, su modelo (las cuentas, sin nada de dibujo), sus escenas y sus misiones.
+- `src/simuladores/catalogo.js`: en qué materia y en qué orden va cada simulador. La portada y las rutas salen de aquí.
+- `src/simuladores/<tema>/`: una carpeta por simulador, con su ficha (`index.js`: título, curso, texto y dibujo de la portada), su página, su modelo (las cuentas, sin nada de dibujo), sus escenas y sus misiones.
 - `src/componentes/`: piezas comunes.
   - `Simulador.vue`: la página entera, con título, escena, pestañas y misiones. Comprueba las misiones sola.
   - `Escena.vue`: canvas que se repinta cuando cambian los datos que usa, con arrastre y clic.
+  - `Tablero.vue`: lo mismo para dibujos SVG con piezas que se arrastran.
   - `Deslizador.vue`, `Opciones.vue`, `Paso.vue` y `Datos.vue`: mandos y tabla de datos.
-- `src/motor/`: planetas iluminados (`globo.js`), utilidades de canvas (`lienzo.js`) y de Vue (`usos.js`: reloj de animación, ancho de un elemento, plurales).
+  - Las de `index.js` se pueden usar en cualquier página sin importarlas.
+- `src/motor/`: planetas iluminados (`globo.js`), utilidades de canvas (`lienzo.js`), dibujos sencillos para la portada (`dibujo.js`) y de Vue (`usos.js`: reloj de animación, ancho de un elemento, plurales).
 - `src/tema.js` y `src/estilo.css`: tema de PrimeVue y estilo general.
 
 ## Añadir un simulador
@@ -38,9 +40,10 @@ El `index.html` de la raíz es el código fuente: si se abre con doble clic, lle
    ```
 
 2. Define sus misiones: `{ texto, pista, logro, prueba(estado) }`. Con `alInstante` no esperan a que todo esté quieto; con `deTocar` avisan si se toca lo que no es.
-3. Añádelo a su materia en `catalogo.js`, con una función `dibujo(ctx, w, h)` para la portada.
+3. Crea su `index.js` con `{ titulo, curso, pagina, texto, dibujo }`. `lamina()`, de `motor/dibujo.js`, ayuda con el dibujo.
+4. Añade el nombre de la carpeta a su materia en `catalogo.js`.
 
-El simulador más sencillo para copiar es `luna/`; si no usa canvas, `area/` u `oraciones/`.
+El simulador más sencillo para copiar es `luna/`; con SVG, `multiplicar/`; sin dibujo, `tienda/`.
 
 ## Dependencias
 

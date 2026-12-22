@@ -23,7 +23,7 @@ function interviene(cambio) {
   P.value = { ...P.value, ...cambio };
   E.ultimo = E.mes;
   if (P.value.conejos > 0 && P.value.zorros > 0) E.huboZorros = true;
-  E.maxZorros = P.value.zorros;
+  E.maxZorros = Math.max(E.maxZorros, P.value.zorros);
   apunta();
 }
 function apunta() { historia.value = [...historia.value.filter(p => p.mes > E.mes - 121), { mes: E.mes, ...P.value }]; }

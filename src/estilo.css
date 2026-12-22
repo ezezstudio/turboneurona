@@ -62,3 +62,17 @@ svg text { font-family: "Andika", sans-serif; }
   .opciones > * { flex: 1 1 auto; }
   .simulador > .lateral { padding: 8px 16px 32px; }
 }
+
+/* Dibujos SVG de los simuladores */
+.lienzo { display: block; width: 100%; max-height: calc(100vh - 300px); min-height: 240px; user-select: none; -webkit-user-select: none; }
+.lienzo [role="button"] { cursor: pointer; }
+.asa { fill: #fff; stroke: var(--p-primary-color); cursor: grab; }
+.cifra { font-size: 2rem; font-weight: 700; line-height: 1.25; font-variant-numeric: tabular-nums; }
+.cuentas p { margin-top: 6px; font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) {
+  .lienzo { min-height: 0; }
+  /* En pantallas pequeñas, los rótulos de los dibujos anchos crecen sobre su propio punto de anclaje */
+  .lienzo.grande text { transform: scale(1.45); transform-box: fill-box; transform-origin: 0 65%; }
+  .lienzo.grande text[text-anchor="middle"] { transform-origin: 50% 65%; }
+  .lienzo.grande text[text-anchor="end"] { transform-origin: 100% 65%; }
+}

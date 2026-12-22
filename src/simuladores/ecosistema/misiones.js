@@ -5,8 +5,8 @@ export const MISIONES = [
     logro: 'Sin conejos, los zorros se quedan sin comida y desaparecen.', prueba: s => s.conejos === 0 && s.zorros === 0 && s.huboZorros },
   { texto: 'Los zorros no comen plantas. Aun así, ¿les afecta una sequía? Baja la lluvia y espera.', pista: 'Empieza de nuevo y pon la lluvia por debajo de la mitad.', alInstante: true,
     logro: 'Sí les afecta: menos lluvia, menos plantas, menos conejos y menos zorros. Todo está conectado.', prueba: s => s.lluvia <= 50 && s.zorros < 5 && s.huboZorros && s.sinTocar >= 6 },
-  { texto: 'Suelta muchos zorros de golpe, hasta tener más de 50. ¿Qué pasa después?', pista: 'Pulsa varias veces «Añadir zorros» y mira las gráficas.', alInstante: true,
-    logro: 'Primero casi acaban con los conejos. Luego pasan hambre y ellos también disminuyen.', prueba: s => s.maxZorros > 50 && s.zorros < 20 && s.sinTocar >= 6 },
+  { texto: 'Suelta muchos zorros de golpe, hasta tener más de 40. ¿Qué pasa después?', pista: 'Pon pausa, pulsa varias veces «Añadir zorros», continúa y mira las gráficas.', alInstante: true,
+    logro: 'Primero casi acaban con los conejos. Luego pasan hambre y ellos también disminuyen.', prueba: s => s.maxZorros > 40 && s.zorros < 20 && s.sinTocar >= 6 },
   { texto: 'Consigue que plantas, conejos y zorros vivan juntos 10 años sin que toques nada.', pista: 'Empieza de nuevo, con lluvia normal, y ten paciencia. Puedes ir más rápido.', alInstante: true,
     logro: 'Es un ecosistema en equilibrio: las poblaciones suben y bajan, pero ninguna desaparece.', prueba: s => s.sinTocar >= 120 && s.plantas > 50 && s.conejos > 5 && s.zorros > 2 },
 ];
