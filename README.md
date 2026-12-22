@@ -14,17 +14,31 @@ npm run build    # genera la web en dist/
 
 ## Estructura
 
-- `src/simuladores/catalogo.js`: la lista de simuladores. La portada, el menú y las rutas salen de aquí.
-- `src/simuladores/<tema>/`: una carpeta por simulador (página, escenas, misiones e imagen de portada).
-- `src/componentes/`: piezas comunes (`Misiones.vue`, `Deslizador.vue`).
-- `src/motor/`: dibujo de planetas iluminados y utilidades de canvas.
+- `src/simuladores/catalogo.js`: los simuladores, por materias. La portada y las rutas salen de aquí.
+- `src/simuladores/<tema>/`: una carpeta por simulador, con su página, su modelo (las cuentas, sin nada de dibujo), sus escenas y sus misiones.
+- `src/componentes/`: piezas comunes.
+  - `Simulador.vue`: la página entera, con título, escena, pestañas y misiones. Comprueba las misiones sola.
+  - `Escena.vue`: canvas que se repinta cuando cambian los datos que usa, con arrastre y clic.
+  - `Deslizador.vue`, `Opciones.vue`, `Paso.vue` y `Datos.vue`: mandos y tabla de datos.
+- `src/motor/`: planetas iluminados (`globo.js`), utilidades de canvas (`lienzo.js`) y de Vue (`usos.js`: reloj de animación, ancho de un elemento, plurales).
 - `src/tema.js` y `src/estilo.css`: tema de PrimeVue y estilo general.
 
 ## Añadir un simulador
 
-1. Crea `src/simuladores/<tema>/` con su componente Vue. Usa las clases `simulador`, `escena` y `lateral` para la estructura.
-2. Define sus misiones: `{ texto, pista, logro, prueba(estado) }`, y muéstralas con `<Misiones>`.
-3. Añádelo a `catalogo.js`.
+1. Crea `src/simuladores/<tema>/Tema.vue` a partir de `<Simulador>`:
+
+   ```vue
+   <Simulador titulo="Mi tema" :misiones="MISIONES" :estado="() => ({ ...E })">
+     <Escena :pinta="(ctx, w, h) => dibuja(ctx, w, h, E)" />
+     <template #principal>Lo que se explica en la primera pestaña</template>
+     <template #mas>Saber más (opcional)</template>
+   </Simulador>
+   ```
+
+2. Define sus misiones: `{ texto, pista, logro, prueba(estado) }`. Con `alInstante` no esperan a que todo esté quieto; con `deTocar` avisan si se toca lo que no es.
+3. Añádelo a su materia en `catalogo.js`, con una función `dibujo(ctx, w, h)` para la portada.
+
+El simulador más sencillo para copiar es `luna/`; si no usa canvas, `area/` u `oraciones/`.
 
 ## Dependencias
 

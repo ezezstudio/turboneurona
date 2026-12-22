@@ -23,6 +23,7 @@ export const MISIONES = [
   { texto: 'Pon la inclinación a 0° y da una vuelta entera al Sol. ¿Cambian las estaciones?',
     pista: 'Baja la inclinación hasta 0° y pulsa «Dar la vuelta». Fíjate en las horas de luz.',
     logro: 'Nada cambia: sin inclinación no hay estaciones. ¡Ese es el secreto!',
+    alInstante: true,
     prueba: s => s.eje < 1 && s.recorrido >= 360 },
   { texto: 'Con la inclinación real, busca en España un día en el que haya las mismas horas de luz que de noche.',
     pista: 'Tienen que ser 12 horas de luz. Pasa dos veces al año, en marzo y en septiembre.',

@@ -1,17 +1,13 @@
 <script setup>
 import Button from 'primevue/button';
-import { SIMULADORES } from './simuladores/catalogo.js';
 </script>
 
 <template>
-  <header class="barra">
+  <header class="cabecera">
     <router-link to="/" class="marca">Simuladores de Primaria</router-link>
-    <nav aria-label="Simuladores">
-      <router-link v-for="s in SIMULADORES" :key="s.id" v-slot="{ href, navigate, isActive }" :to="`/${s.id}`" custom>
-        <Button as="a" :href="href" :label="s.titulo" :severity="isActive ? undefined : 'secondary'" text
-          :aria-current="isActive ? 'page' : undefined" @click="navigate" />
-      </router-link>
-    </nav>
+    <router-link v-if="$route.path !== '/'" v-slot="{ href, navigate }" to="/" custom>
+      <Button as="a" :href="href" label="Ver todos" icon="pi pi-th-large" severity="secondary" text @click="navigate" />
+    </router-link>
   </header>
   <router-view />
 </template>

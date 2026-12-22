@@ -1,16 +1,14 @@
 <script setup>
-import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue';
+import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue';
 import Button from 'primevue/button';
 import InputNumber from 'primevue/inputnumber';
 import SelectButton from 'primevue/selectbutton';
-import Tab from 'primevue/tab';
-import TabList from 'primevue/tablist';
-import TabPanel from 'primevue/tabpanel';
-import TabPanels from 'primevue/tabpanels';
-import Tabs from 'primevue/tabs';
+import Datos from '../../componentes/Datos.vue';
+import Opciones from '../../componentes/Opciones.vue';
+import Simulador from '../../componentes/Simulador.vue';
 import Deslizador from '../../componentes/Deslizador.vue';
-import Misiones from '../../componentes/Misiones.vue';
 import { bucle, calma, numero } from '../../motor/lienzo.js';
+import { plural } from '../../motor/usos.js';
 import { LEYENDAS, PLANETAS, VELOCIDADES } from './planetas.js';
 import { MISIONES } from './misiones.js';
 import { creaEscena } from './escena.js';
@@ -23,12 +21,11 @@ const VISTAS = [
 const estado = reactive({ vista: 'orbitas', elegido: 'tierra', uaVisibles: 31 });
 /* El tiempo cambia en cada fotograma: fuera de lo reactivo */
 const tiempo = { dias: 0, giro: 0 };
-const andando = ref(!calma), paso = ref(3), lupa = ref(0), edad = ref(8), reloj = ref(''), pestana = ref('planeta');
-const cielo = ref(), retrato = ref(), misiones = ref();
+const andando = ref(!calma), paso = ref(3), lupa = ref(0), edad = ref(8), reloj = ref('');
+const cielo = ref(), retrato = ref(), sim = ref();
 
 const planeta = computed(() => PLANETAS.find(p => p.id === estado.elegido));
 const deNombre = p => p.id === 'tierra' ? 'la Tierra' : p.nombre;
-const plural = (n, uno, varios) => `${numero(n)} ${n === 1 ? uno : varios}`;
 const duracion = d => d < 700 ? `${numero(d)} días` : `${numero(d / 365.25)} años`;
 
 const velocidadTexto = computed(() => {
@@ -63,13 +60,8 @@ const edadTexto = computed(() => {
 
 function elige(id) {
   estado.elegido = id;
-  if (pestana.value !== 'misiones') return;
-  /* En «Distancias reales» la misión es otra: ahí tocar un planeta no es responder */
-  if (!misiones.value.comprueba({ tocado: id, ...estado }) && estado.vista !== 'distancias') {
-    misiones.value.corrige(`Has tocado ${deNombre(planeta.value)}. No es la respuesta: prueba con otro.`);
-  }
+  sim.value.responde({ tocado: id }, `Has tocado ${deNombre(planeta.value)}. No es la respuesta: prueba con otro.`);
 }
-
 /* Se escucha el clic, y no el cambio de valor, para que volver a tocar el
    planeta ya elegido también cuente como respuesta a una misión. */
 function pulsa(ev) {
@@ -78,9 +70,6 @@ function pulsa(ev) {
 }
 
 watch(lupa, t => { estado.uaVisibles = 31 * Math.pow(1.7 / 31, t / 100); });
-watch(() => [estado.vista, estado.uaVisibles, pestana.value], () => nextTick(() => {
-  if (pestana.value === 'misiones') misiones.value?.comprueba({ tocado: null, ...estado });
-}));
 
 let sucio = true, escena, para;
 watch(estado, () => { sucio = true; });
@@ -107,53 +96,40 @@ onBeforeUnmount(() => { para(); escena.suelta(); });
 </script>
 
 <template>
-  <main class="simulador">
-    <section class="escena">
-      <div class="titular">
-        <h1>El sistema solar</h1>
-        <SelectButton v-model="estado.vista" :options="VISTAS" option-label="nombre" option-value="id" :allow-empty="false" aria-label="Qué quieres ver" />
-      </div>
+  <Simulador ref="sim" titulo="El sistema solar" pestana="Planeta" :misiones="MISIONES" :estado="() => ({ ...estado })">
+    <template #titular><Opciones v-model="estado.vista" :opciones="VISTAS" etiqueta="Qué quieres ver" /></template>
 
-      <canvas ref="cielo" class="cielo" role="img" aria-label="Los ocho planetas alrededor del Sol. Debajo puedes elegir cada planeta."></canvas>
+    <canvas ref="cielo" class="cielo" role="img" aria-label="Los ocho planetas alrededor del Sol. Debajo puedes elegir cada planeta."></canvas>
 
-      <SelectButton class="planetas" :model-value="estado.elegido" :options="PLANETAS" option-label="nombre" option-value="id"
+    <SelectButton class="planetas" :model-value="estado.elegido" :options="PLANETAS" option-label="nombre" option-value="id"
         aria-label="Elige un planeta" :allow-empty="false" @click="pulsa">
-        <template #option="{ option }">
-          <span class="opcion"><i :style="{ background: option.color }"></i>{{ option.nombre }}</span>
-        </template>
-      </SelectButton>
+      <template #option="{ option }">
+        <span class="opcion"><i :style="{ background: option.color }"></i>{{ option.nombre }}</span>
+      </template>
+    </SelectButton>
 
-      <div v-if="estado.vista !== 'tamanos'" class="mandos">
-        <Button :icon="andando ? 'pi pi-pause' : 'pi pi-play'" :label="andando ? 'Pausa' : 'Seguir'" @click="andando = !andando" />
-        <span class="reloj">{{ reloj }}</span>
-        <Deslizador v-model="paso" nombre="Velocidad" :valor="velocidadTexto" :min="0" :max="6" />
-        <Deslizador v-if="estado.vista === 'distancias'" v-model="lupa" nombre="Lupa" :valor="lupaTexto" :min="0" :max="100" />
-      </div>
-      <p class="nota">{{ LEYENDAS[estado.vista] }}</p>
-    </section>
+    <div v-if="estado.vista !== 'tamanos'" class="mandos">
+      <Button :icon="andando ? 'pi pi-pause' : 'pi pi-play'" :label="andando ? 'Pausa' : 'Seguir'" @click="andando = !andando" />
+      <span class="reloj">{{ reloj }}</span>
+      <Deslizador v-model="paso" nombre="Velocidad" :valor="velocidadTexto" :min="0" :max="6" />
+      <Deslizador v-if="estado.vista === 'distancias'" v-model="lupa" nombre="Lupa" :valor="lupaTexto" :min="0" :max="100" />
+    </div>
+    <p class="nota">{{ LEYENDAS[estado.vista] }}</p>
 
-    <aside class="lateral">
-      <Tabs v-model:value="pestana">
-        <TabList><Tab value="planeta">Planeta</Tab><Tab value="misiones">Misiones</Tab></TabList>
-        <TabPanels>
-          <TabPanel value="planeta">
-            <div class="cabeza"><canvas ref="retrato" aria-hidden="true"></canvas><h2>{{ planeta.nombre }}</h2></div>
-            <p class="dato">{{ planeta.dato }}</p>
-            <dl class="datos"><div v-for="[a, b] in datos" :key="a"><dt>{{ a }}</dt><dd>{{ b }}</dd></div></dl>
-            <div class="edad">
-              <label for="edad">¿Cuántos años tienes?</label>
-              <InputNumber v-model="edad" input-id="edad" :min="1" :max="120" show-buttons button-layout="horizontal" :input-style="{ width: '3.5rem', textAlign: 'center' }">
-                <template #incrementicon><span class="pi pi-plus" /></template>
-                <template #decrementicon><span class="pi pi-minus" /></template>
-              </InputNumber>
-              <p aria-live="polite">{{ edadTexto }}</p>
-            </div>
-          </TabPanel>
-          <TabPanel value="misiones"><Misiones ref="misiones" :lista="MISIONES" /></TabPanel>
-        </TabPanels>
-      </Tabs>
-    </aside>
-  </main>
+    <template #principal>
+          <div class="cabeza"><canvas ref="retrato" aria-hidden="true"></canvas><h2>{{ planeta.nombre }}</h2></div>
+          <p class="dato">{{ planeta.dato }}</p>
+          <Datos :filas="datos" />
+          <div class="edad">
+            <label for="edad">¿Cuántos años tienes?</label>
+            <InputNumber v-model="edad" input-id="edad" :min="1" :max="120" show-buttons button-layout="horizontal" :input-style="{ width: '3.5rem', textAlign: 'center' }">
+              <template #incrementicon><span class="pi pi-plus" /></template>
+              <template #decrementicon><span class="pi pi-minus" /></template>
+            </InputNumber>
+            <p aria-live="polite">{{ edadTexto }}</p>
+          </div>
+    </template>
+  </Simulador>
 </template>
 
 <style scoped>

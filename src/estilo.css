@@ -12,17 +12,16 @@ canvas { display: block; width: 100%; touch-action: manipulation; user-select: n
 .p-button, .p-togglebutton { min-height: 44px; }
 
 .p-tab { font-size: 1rem; }
-.p-message-success { color: var(--p-green-800); }
-.p-message-warn { color: var(--p-yellow-900); }
-.p-message-info { color: var(--p-blue-800); }
+.p-message.p-message-success { color: var(--p-green-800); }
+.p-message.p-message-warn { color: var(--p-yellow-900); }
+.p-message.p-message-info { color: var(--p-blue-800); }
 
-.barra {
+.cabecera {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px;
-  padding: 8px 28px; border-bottom: 1px solid var(--p-surface-200);
+  min-height: 60px; padding: 8px 28px; border-bottom: 1px solid var(--p-surface-200);
 }
-.barra .marca { font-weight: 700; font-size: 1.1rem; color: var(--p-surface-900); text-decoration: none; }
-.barra nav a { text-decoration: none; }
-.barra nav { display: flex; flex-wrap: wrap; margin-right: -12px; }
+.cabecera .marca { font-weight: 700; font-size: 1.1rem; color: var(--p-surface-900); text-decoration: none; }
+.cabecera .p-button { text-decoration: none; margin-right: -12px; }
 
 /* Estructura de todos los simuladores: escena grande y columna lateral */
 .simulador { display: grid; grid-template-columns: minmax(0, 1fr) 380px; max-width: 1560px; margin: 0 auto; }
@@ -31,6 +30,20 @@ canvas { display: block; width: 100%; touch-action: manipulation; user-select: n
 .titular { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; margin-bottom: 14px; }
 .simulador .p-tabpanels { padding: 20px 0 0; }
 .simulador .p-tab { flex: 1; padding-inline: 8px; }
+.simulador .datos { margin-top: 14px; }
+.simulador h2 { font-size: 1.05rem; margin-bottom: 8px; }
+.simulador h2.lema { font-size: 1.5rem; }
+.simulador .mas p { margin-bottom: 20px; }
+.lamina { border-radius: 6px; }
+.opciones { flex-wrap: wrap; }
+/* Fila de mandos bajo una escena */
+.mandos { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; margin-top: 16px; }
+.mandos > .deslizador { flex: 1 1 200px; }
+.pila { display: grid; gap: 14px; justify-items: start; margin-top: 22px; }
+.pila > .deslizador { width: 100%; }
+/* Dos escenas, una al lado de la otra */
+.doble { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
+svg text { font-family: "Andika", sans-serif; }
 .nota { color: var(--p-surface-600); }
 .datos div { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; border-bottom: 1px solid var(--p-surface-200); }
 .datos dt { color: var(--p-surface-600); }
@@ -40,10 +53,12 @@ canvas { display: block; width: 100%; touch-action: manipulation; user-select: n
   .simulador { grid-template-columns: minmax(0, 1fr); }
   .simulador > .lateral { border-left: 0; border-top: 1px solid var(--p-surface-200); padding: 12px 28px 32px; }
 }
+@media (max-width: 760px) { .doble { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) {
   html { font-size: 16px; }
-  .barra { padding: 8px 16px; }
-  .barra nav .p-button { padding-inline: 10px; }
+  .cabecera { padding: 8px 16px; }
   .simulador > .escena { padding: 14px 16px 20px; }
+  .opciones { display: flex; width: 100%; }
+  .opciones > * { flex: 1 1 auto; }
   .simulador > .lateral { padding: 8px 16px 32px; }
 }

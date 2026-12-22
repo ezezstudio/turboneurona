@@ -1,7 +1,8 @@
 <script setup>
 /* Retos que se resuelven usando el propio simulador.
-   lista = [{ texto, pista, logro, prueba(estado) -> bool, alEmpezar? }]
-   El simulador llama a comprueba(estado) cuando algo cambia. */
+   lista = [{ texto, pista, logro, prueba(estado) -> bool }]
+   Opcionales: alInstante (no espera a que todo esté quieto) y deTocar (avisa si
+   se toca lo que no es). Quien decide cuándo comprobar es Simulador.vue. */
 import { computed, ref } from 'vue';
 import Button from 'primevue/button';
 import Message from 'primevue/message';
@@ -16,7 +17,6 @@ const todas = computed(() => hechas.value.size === props.lista.length);
 
 function ir(i) {
   actual.value = i; lograda.value = false; aviso.value = null;
-  mision.value.alEmpezar?.();
 }
 function siguiente() {
   if (todas.value) hechas.value = new Set();
@@ -30,7 +30,7 @@ function comprueba(estado) {
   return true;
 }
 function corrige(texto) { if (!lograda.value) aviso.value = { tipo: 'warn', texto }; }
-defineExpose({ comprueba, corrige });
+defineExpose({ comprueba, corrige, mision });
 </script>
 
 <template>
