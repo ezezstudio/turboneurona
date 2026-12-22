@@ -4,6 +4,11 @@ const azar = (i, k) => { const v = Math.sin(i * 127.1 + k * 311.7) * 43758.5453;
 
 function conejo(ctx, x, y, l, lado, salto) {
   ctx.save(); ctx.translate(x, y - salto); ctx.scale(lado * l, l);
+  /* Patas negras: se estiran al saltar */
+  const e = salto * 0.5;
+  ctx.strokeStyle = '#111'; ctx.lineWidth = 2; ctx.lineCap = 'round'; ctx.beginPath();
+  for (const [px, f] of [[-5, -1], [-2.5, -1], [3, 1], [5.5, 1]]) { ctx.moveTo(px, -3); ctx.lineTo(px + f * e, 2.5); }
+  ctx.moveTo(-5 - e, 2.5); ctx.lineTo(-2 - e, 2.5); ctx.stroke();
   ctx.fillStyle = '#8d6f57';
   ctx.beginPath(); ctx.ellipse(0, -5, 7, 5, 0, 0, 7); ctx.fill();
   ctx.beginPath(); ctx.arc(7, -9, 3.6, 0, 7); ctx.fill();

@@ -12,7 +12,7 @@ import { MISIONES } from './misiones.js';
 import { prado } from './escena.js';
 import Curva from './Curva.vue';
 
-const RITMOS = [{ id: 2, nombre: 'Normal' }, { id: 8, nombre: 'Rápido' }];
+const RITMOS = [{ id: 2, nombre: 'Normal' }, { id: 8, nombre: 'Rápido' }, { id: 32, nombre: 'Muy rápido' }];
 const CURVAS = [{ clave: 'plantas', nombre: 'Plantas', color: '#008300' }, { clave: 'conejos', nombre: 'Conejos', color: '#2a78d6' }, { clave: 'zorros', nombre: 'Zorros', color: '#c2410c' }];
 const ANIMALES = [['conejos', 20], ['zorros', 10]];
 const P = shallowRef({ ...INICIO }), historia = shallowRef([{ mes: 0, ...INICIO }]);
@@ -55,10 +55,13 @@ const tiempo = computed(() => `${plural(Math.floor(E.mes / 12), 'año', 'años')
 
 <template>
   <Simulador titulo="Equilibrio de un ecosistema" :misiones="MISIONES" :estado="() => ({ ...P, lluvia: E.lluvia, huboZorros: E.huboZorros, maxZorros: E.maxZorros, sinTocar: E.mes - E.ultimo })">
-    <template #titular><Opciones v-model="E.ritmo" :opciones="RITMOS" etiqueta="Velocidad" /></template>
+    <template #titular>
+      <dl class="contador"><div v-for="c in CURVAS" :key="c.clave"><i :style="{ background: c.color }"></i><dt>{{ c.nombre }}</dt><dd>{{ Math.round(P[c.clave]) }}</dd></div></dl>
+    </template>
     <Escena :pinta="(...a) => prado(...a, P, E.lluvia, t)" alto="clamp(300px, calc(100vh - 380px), 520px)" :etiqueta="`Prado con ${Math.round(P.conejos)} conejos y ${Math.round(P.zorros)} zorros`" />
     <div class="mandos">
       <Button :icon="E.anda ? 'pi pi-pause' : 'pi pi-play'" :label="E.anda ? 'Pausa' : 'Continuar'" @click="E.anda = !E.anda" />
+      <div class="ritmo"><span>Paso del tiempo</span><Opciones v-model="E.ritmo" :opciones="RITMOS" etiqueta="Paso del tiempo" /></div>
       <span class="tiempo">{{ tiempo }}</span>
       <Button label="Empezar de nuevo" icon="pi pi-undo" severity="secondary" @click="reinicia" />
       <Deslizador v-model="lluvia" nombre="Lluvia" :valor="E.lluvia === 100 ? 'normal' : `${E.lluvia} % de lo normal`" :min="10" :max="150" :step="10" />
@@ -84,6 +87,11 @@ const tiempo = computed(() => `${plural(Math.floor(E.mes / 12), 'año', 'años')
 </template>
 
 <style scoped>
+.contador { display: flex; flex-wrap: wrap; gap: 6px 24px; }
+.contador div { display: flex; align-items: center; gap: 8px; }
+.contador i { width: 14px; height: 14px; border-radius: 3px; }
+.contador dd { min-width: 2.2em; font-size: 1.5rem; font-weight: 700; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.ritmo { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-weight: 700; }
 .tiempo { min-width: 9.5em; font-variant-numeric: tabular-nums; }
 .fila { display: flex; flex-wrap: wrap; gap: 8px; }
 .consejo { min-height: 7em; margin-bottom: 8px; }
