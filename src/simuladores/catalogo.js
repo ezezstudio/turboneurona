@@ -24,6 +24,6 @@ export const MATERIAS = [
     'unidades', 'tienda', 'reloj', 'media', 'probabilidad']],
   ['Lengua', ['lengua'], [
     'oraciones', 'conjugar', 'palabras', 'tildes', 'sinonimos', 'coma', 'detective', 'hecho', 'poesia', 'historias']],
-  ['Historia y sociedad', ['sociales'], ['tiempo']],
+  ['Historia, geografía y sociedad', ['sociales'], ['tiempo', 'mapa', 'excavacion', 'romana', 'medieval', 'mesa', 'piramide', 'elecciones', 'presupuesto']],
 ].map(([nombre, areas, ids]) => ({ nombre, areas, simuladores: ids.map(id => ({ id, cursos: CURSOS[`./${id}/cursos.js`], ...FICHAS[`./${id}/index.js`] })) }));
 export const SIMULADORES = MATERIAS.flatMap(m => m.simuladores);
