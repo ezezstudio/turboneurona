@@ -15,7 +15,9 @@ export const MATERIAS = [
   ['Seres vivos y cuerpo humano', ['naturales'], [
     'ecosistema', 'redes', 'fotosintesis', 'planta', 'polinizacion', 'clave', 'adaptaciones', 'microscopio',
     'reciclaje', 'invernadero', 'huella', 'corazon', 'digestion', 'esqueleto', 'sentidos', 'reaccion', 'plato']],
-  ['Materia y energía', ['naturales'], ['circuitos']],
+  ['Materia, energía y máquinas', ['naturales'], [
+    'estados', 'mezclas', 'flota', 'fuerzas', 'palancas', 'engranajes', 'circuitos', 'conductores', 'imanes',
+    'espejos', 'colores', 'sonido', 'energia']],
   ['Matemáticas', ['matematicas'], [
     'fracciones', 'recta', 'porcentajes', 'negativos', 'multiplicar', 'division', 'primos', 'balanza',
     'area', 'angulos', 'pi', 'cuerpos', 'volumen', 'simetria', 'coordenadas', 'escalas',
