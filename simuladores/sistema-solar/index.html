@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El sistema solar · Simuladores de Primaria</title>
+<meta name="description" content="Simulador del sistema solar para niños de primaria: órbitas, distancias y tamaños de los ocho planetas.">
+<link rel="icon" href="../../icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../css/comun.css">
+<link rel="stylesheet" href="sistema-solar.css">
+</head>
+<body>
+<div class="hoja">
+  <header class="cabecera">
+    <h1>El sistema solar</h1>
+    <a href="../../index.html">Ver todos los simuladores</a>
+  </header>
+
+  <main class="solar">
+    <section class="escena" aria-label="Simulador">
+      <div class="fila vistas" role="group" aria-label="Qué quieres ver">
+        <button type="button" class="boton suave" data-vista="orbitas" aria-pressed="true">Órbitas</button>
+        <button type="button" class="boton suave" data-vista="distancias" aria-pressed="false">Distancias reales</button>
+        <button type="button" class="boton suave" data-vista="tamanos" aria-pressed="false">Tamaños reales</button>
+      </div>
+
+      <div class="ventana"><canvas id="cielo" role="img" aria-label="Los ocho planetas alrededor del Sol. Debajo hay un botón para elegir cada planeta."></canvas></div>
+      <p class="leyenda" id="leyenda"></p>
+
+      <div class="planetas" id="planetas" role="group" aria-label="Elige un planeta"></div>
+
+      <div class="mandos panel">
+        <div class="fila" data-solo="orbitas distancias">
+          <button type="button" class="boton" id="pausa">Pausa</button>
+          <p class="reloj" id="reloj"></p>
+        </div>
+        <div class="deslizador" data-solo="orbitas distancias">
+          <label for="velocidad">Velocidad <output id="velocidad-txt"></output></label>
+          <input type="range" id="velocidad" min="0" max="6" step="1" value="3">
+        </div>
+        <div class="deslizador" data-solo="distancias">
+          <label for="zoom">Lupa <output id="zoom-txt"></output></label>
+          <input type="range" id="zoom" min="0" max="100" step="1" value="0">
+        </div>
+        <p data-solo="tamanos">Aquí los planetas están quietos y en fila para que puedas compararlos.</p>
+      </div>
+    </section>
+
+    <aside class="lado">
+      <section class="panel misiones" id="misiones"></section>
+      <section class="panel ficha" id="ficha" aria-live="polite"></section>
+    </aside>
+  </main>
+</div>
+<script src="../../js/comun.js"></script>
+<script src="../../js/globo.js"></script>
+<script src="sistema-solar.js"></script>
+</body>
+</html>

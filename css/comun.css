@@ -1,0 +1,88 @@
+/* Estilo común: un cuaderno de cuadros con ventanas al cielo. */
+:root {
+  color-scheme: light;
+  --letra: "Trebuchet MS", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --papel: #ffffff;
+  --cuadro: #dde9f6;
+  --tinta: #17264d;
+  --tinta-2: #4a5878;
+  --azul: #1f5fd6;
+  --azul-claro: #e6effd;
+  --amarillo: #ffc928;
+  --verde: #14784a;
+  --verde-claro: #e2f5ea;
+  --cielo: #0b1433;
+  --linea: #b9cae3;
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: 1.0625rem/1.5 var(--letra);
+  color: var(--tinta);
+  background-color: var(--papel);
+  background-size: 24px 24px;
+  background-image:
+    linear-gradient(var(--cuadro) 1px, transparent 1px),
+    linear-gradient(90deg, var(--cuadro) 1px, transparent 1px);
+}
+.hoja { max-width: 1320px; margin: 0 auto; padding: 20px 24px 48px; }
+h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
+h1 { font-size: 1.9rem; line-height: 1.15; text-wrap: balance; }
+h2 { font-size: 1.25rem; line-height: 1.25; }
+a { color: var(--azul); }
+:focus-visible { outline: 3px solid var(--azul); outline-offset: 2px; }
+canvas { display: block; width: 100%; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+
+.cabecera { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; margin-bottom: 16px; }
+.cabecera a { font-weight: 700; }
+
+.ventana { background: var(--cielo); border-radius: 12px; overflow: hidden; }
+.panel { background: var(--papel); border: 2px solid var(--linea); border-radius: 12px; padding: 16px; }
+.fila { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+.boton {
+  font: 700 1rem/1.2 var(--letra);
+  min-height: 44px; padding: 8px 16px;
+  color: #fff; background: var(--azul);
+  border: 2px solid var(--azul); border-radius: 8px;
+  cursor: pointer; touch-action: manipulation;
+}
+.boton:hover { background: #174cae; border-color: #174cae; }
+.boton.suave { background: #fff; color: var(--azul); }
+.boton.suave:hover { background: var(--azul-claro); }
+.boton[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: #fff; }
+
+.deslizador { display: grid; gap: 4px; min-width: 0; }
+.deslizador label { display: flex; justify-content: space-between; gap: 12px; font-weight: 700; }
+.deslizador output { font-weight: 400; color: var(--tinta-2); font-variant-numeric: tabular-nums; }
+input[type="range"] { width: 100%; height: 32px; margin: 0; accent-color: var(--azul); cursor: pointer; }
+input[type="number"] {
+  font: 700 1.0625rem var(--letra); color: var(--tinta);
+  width: 4.5em; min-height: 44px; padding: 4px 8px;
+  border: 2px solid var(--linea); border-radius: 8px; background: #fff;
+}
+
+/* Misiones */
+.misiones { display: grid; gap: 12px; align-content: start; }
+.pasos { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.pasos button {
+  width: 40px; height: 40px; border-radius: 50%;
+  font: 700 1rem var(--letra); color: var(--tinta);
+  background: #fff; border: 2px solid var(--linea); cursor: pointer;
+}
+.pasos button[aria-current] { border-color: var(--tinta); box-shadow: inset 0 0 0 1px var(--tinta); }
+.pasos button.hecha { background: var(--amarillo); border-color: var(--amarillo); }
+.pasos button.hecha[aria-current] { border-color: var(--tinta); }
+.mision { font-size: 1.125rem; font-weight: 700; }
+.aviso:empty { display: none; }
+.aviso { padding: 10px 12px; border-radius: 8px; background: var(--azul-claro); }
+.aviso.bien { background: var(--verde-claro); color: #0c4d2f; }
+.aviso.casi { background: #fff3cc; color: #5c4300; }
+
+@media (max-width: 640px) {
+  .hoja { padding: 14px 12px 40px; }
+  h1 { font-size: 1.5rem; }
+  .cabecera { margin-bottom: 12px; }
+}

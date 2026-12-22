@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simuladores de Primaria</title>
+<meta name="description" content="Simuladores interactivos para que niños y niñas de primaria aprendan tocando, moviendo y probando.">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/comun.css">
+<link rel="stylesheet" href="css/portada.css">
+</head>
+<body>
+<div class="hoja">
+  <header class="portada">
+    <h1>Simuladores de Primaria</h1>
+    <p>Elige uno, mueve las cosas y mira qué pasa.</p>
+  </header>
+  <main>
+    <!-- Para añadir un simulador: copia un <li>, cambia el enlace, el dibujo y los textos -->
+    <ul class="catalogo">
+      <li>
+        <a href="simuladores/sistema-solar/index.html">
+          <svg viewBox="0 0 400 220" aria-hidden="true">
+            <rect width="400" height="220" fill="#0b1433"/>
+            <g fill="#fff" opacity=".7"><circle cx="40" cy="30" r="1.4"/><circle cx="110" cy="190" r="1.2"/><circle cx="330" cy="26" r="1.6"/><circle cx="376" cy="170" r="1.2"/><circle cx="230" cy="16" r="1"/><circle cx="20" cy="130" r="1"/></g>
+            <g fill="none" stroke="#96b4eb" stroke-opacity=".55" stroke-width="1.5"><ellipse cx="200" cy="110" rx="62" ry="28"/><ellipse cx="200" cy="110" rx="110" ry="52"/><ellipse cx="200" cy="110" rx="172" ry="84"/></g>
+            <circle cx="200" cy="110" r="25" fill="#ffc928"/>
+            <circle cx="244" cy="130" r="8" fill="#c1603a"/>
+            <circle cx="104" cy="85" r="12" fill="#2b7cc9"/><path d="M96 82q6-7 11-2t-4 6-7-4z" fill="#4f9d53"/>
+            <circle cx="322" cy="51" r="21" fill="#e2ca92"/><ellipse cx="322" cy="51" rx="38" ry="9" fill="none" stroke="#bfa673" stroke-width="5" transform="rotate(-16 322 51)"/><path d="M301 51a21 21 0 0 1 42 0z" fill="#e2ca92" transform="rotate(-16 322 51)"/>
+          </svg>
+          <h2>El sistema solar</h2>
+          <p>Mira cómo los planetas dan vueltas al Sol, compara sus tamaños y descubre cuántos años tendrías en cada uno.</p>
+        </a>
+      </li>
+      <li>
+        <a href="simuladores/estaciones/index.html">
+          <svg viewBox="0 0 400 220" aria-hidden="true">
+            <defs><clipPath id="t"><circle cx="250" cy="110" r="68"/></clipPath></defs>
+            <rect width="400" height="220" fill="#0b1433"/>
+            <circle cx="0" cy="110" r="62" fill="#ffc928"/>
+            <g stroke="#ffd23f" stroke-width="4" stroke-linecap="round"><path d="M82 70h76M88 110h76M82 150h76"/></g>
+            <g transform="rotate(23.4 250 110)">
+              <path d="M250 22v176" stroke="#ff7a6b" stroke-width="6" stroke-linecap="round"/>
+              <circle cx="250" cy="110" r="68" fill="#1c74c4"/>
+              <g clip-path="url(#t)"><path d="M196 70q26-26 52-14t14 26-30 14-12 20-24-10zM238 124q24-8 38 8t-4 32-18 22-14-26zM290 66q16-4 30 10v40q-22 0-28-18z" fill="#4f9d53"/><ellipse cx="250" cy="44" rx="34" ry="9" fill="#f4f8fb"/></g>
+              <path d="M182 110q68 18 136 0" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+            </g>
+            <path d="M250 42a68 68 0 0 1 0 136z" fill="#0b1433" opacity=".68"/>
+          </svg>
+          <h2>La Tierra y las estaciones</h2>
+          <p>Gira la Tierra para hacer de noche y llévala alrededor del Sol para descubrir por qué hay verano e invierno.</p>
+        </a>
+      </li>
+    </ul>
+  </main>
+</div>
+</body>
+</html>
