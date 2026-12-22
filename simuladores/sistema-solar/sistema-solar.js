@@ -6,7 +6,7 @@
 
   /* diámetro en km · distancia en millones de km · año en días terrestres
      inclinación del eje en grados · radio = tamaño inventado de la vista Órbitas
-     Datos: fichas planetarias de la NASA (nssdc.gsfc.nasa.gov/planetary/factsheet) */
+     Datos sin cotejar uno a uno; para comprobarlos: nssdc.gsfc.nasa.gov/planetary/factsheet */
   const PLANETAS = [
     { id: 'mercurio', nombre: 'Mercurio', color: '#9a938d', diametro: 4879, distancia: 57.9, ano: 88, eje: 0, radio: 6,
       dia: '176 días', lunas: 'Ninguna', calor: 'De −180 a 430 °C', luz: '3 minutos',
