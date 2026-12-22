@@ -21,15 +21,16 @@ El `index.html` de la raíz es el código fuente: si se abre con doble clic, lle
 - `src/componentes/`: piezas comunes.
   - `Simulador.vue`: la página entera, con título, escena, pestañas y misiones. Comprueba las misiones sola.
   - `Escena.vue`: canvas que se repinta cuando cambian los datos que usa, con arrastre y clic.
-  - `Tablero.vue`: lo mismo para dibujos SVG con piezas que se arrastran.
+  - `Tablero.vue`: lo mismo para dibujos SVG con piezas que se arrastran. Con `recorta`, nada se sale del borde.
   - `Deslizador.vue`, `Opciones.vue`, `Paso.vue` y `Datos.vue`: mandos y tabla de datos.
   - `Respuesta.vue`: pregunta con botones que dice al momento si se acierta.
   - `Clasifica.vue`: fichas que se reparten en cajas, arrastrando o tocando.
   - `Climograma.vue`: gráfico de lluvia y temperatura.
+  - `Subraya.vue`: texto en el que se tocan partes para marcarlas.
   - Las de `index.js` se pueden usar en cualquier página sin importarlas.
 - `src/motor/curso.js`: curso elegido. Va en la dirección, así que se puede enlazar una actividad en un curso (`#/luna?curso=6`) o la portada ya filtrada (`#/?curso=5&materia=naturales`).
-- `src/datos/`: climas de siete lugares de España (`climas.js`) y su mapa (`espana.json`).
-- `src/motor/`: planetas iluminados (`globo.js`), utilidades de canvas (`lienzo.js`), el mapa del mundo (`mundo.js`), dibujos sencillos para la portada (`dibujo.js`) y de Vue (`usos.js`: reloj de animación, ancho de un elemento, plurales).
+- `src/datos/`: climas de siete lugares de España (`climas.js`) y su mapa (`espana.json`), y los límites de comunidades, provincias y países (`mapas.json`, que se genera con `herramientas/mapas.mjs`).
+- `src/motor/`: planetas iluminados (`globo.js`), utilidades de canvas (`lienzo.js`), el mapa del mundo (`mundo.js`), dibujos sencillos para la portada (`dibujo.js`) y de Vue (`usos.js`: reloj de animación, ancho de un elemento, plurales), y sílabas, versos y rimas en español (`silabas.js`).
 - `src/tema.js` y `src/estilo.css`: tema de PrimeVue y estilo general.
 
 ## Añadir un simulador
@@ -53,4 +54,4 @@ El simulador más sencillo para copiar es `luna/`; con SVG, `multiplicar/`; sin 
 
 ## Dependencias
 
-PrimeVue está fijado en la versión 4 (licencia MIT). La 5 cambia a una licencia propia que pide clave, así que no conviene actualizarla sin revisarla antes. Las costas de la Tierra y el mapa de España son de Natural Earth (dominio público); los datos de los climas son medias de 1991 a 2020 de AEMET, tomadas de Wikipedia, y la letra es Andika (OFL).
+PrimeVue está fijado en la versión 4 (licencia MIT). La 5 cambia a una licencia propia que pide clave, así que no conviene actualizarla sin revisarla antes. Las costas de la Tierra y el mapa de España son de Natural Earth (dominio público); los límites de comunidades y provincias, del Instituto Geográfico Nacional (CC BY 4.0), a través de es-atlas; los datos de los climas son medias de 1991 a 2020 de AEMET, tomadas de Wikipedia, y la letra es Andika (OFL).
