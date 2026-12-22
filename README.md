@@ -10,6 +10,8 @@ npm run dev      # desarrollo
 npm run build    # genera la web en dist/
 ```
 
+El `index.html` de la raíz es el código fuente: si se abre con doble clic, lleva al de `dist/`.
+
 `dist/` es la web completa: se puede subir a cualquier alojamiento estático o abrir `dist/index.html` con doble clic, también sin conexión.
 
 ## Estructura

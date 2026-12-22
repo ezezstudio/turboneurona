@@ -8,6 +8,7 @@ const scriptClasico = {
   apply: 'build',
   enforce: 'post',
   transformIndexHtml: html => html
+    .replace(/<!-- solo-fuente -->[^]*<!-- \/solo-fuente -->\n/, '')
     .replace(/<script type="module" crossorigin/g, '<script defer')
     .replace(/<link rel="stylesheet" crossorigin/g, '<link rel="stylesheet"'),
 };
