@@ -35,7 +35,7 @@ const lupa = k => 60 + k / 50 * 560; /* recuadro de los primeros 50 km */
       <g font-size="17" fill="#fff"><g v-for="[k, n] in [[4, '4 km'], [12, '12 km'], [35, '35 km']]" :key="k"><path :d="`M760 ${lupa(k)}h96`" stroke="#fff" stroke-width="2" stroke-dasharray="5 4" /><text x="862" :y="lupa(k) + 6" font-size="18">{{ n }}</text></g></g>
       <path v-if="E.km <= 50" :d="`M805 50V${lupa(E.km)}`" stroke="#e2e8f0" stroke-width="7" /><path v-else d="M805 50V620" stroke="#e2e8f0" stroke-width="7" />
     </Tablero>
-    <div class="mandos paradas"><Button v-for="[k, n] in PARADAS" :key="k" :label="n" :severity="E.km === k ? undefined : 'secondary'" @click="E.meta = k" /></div>
+    <div class="mandos"><Opciones :model-value="E.km" :opciones="PARADAS.map(([id, nombre]) => ({ id, nombre }))" etiqueta="Parada" @update:model-value="k => { E.meta = k; }" /></div>
     <div class="mandos"><Deslizador v-model="km" nombre="Profundidad" :valor="`${numero(Math.round(E.km))} km`" :min="0" :max="R" /></div>
     <template #principal>
       <h2 class="lema">{{ capa.nombre }}</h2><p>{{ capa.texto }}</p>
@@ -47,5 +47,3 @@ const lupa = k => 60 + k / 50 * 560; /* recuadro de los primeros 50 km */
     </template>
   </Simulador>
 </template>
-
-<style scoped>.paradas { gap: 8px; }</style>

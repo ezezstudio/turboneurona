@@ -54,4 +54,4 @@ function esfera(ctx, w, h) {
   </Simulador>
 </template>
 
-<style scoped>ul { list-style: none; padding: 0; margin-top: 6px; } li { padding: 5px 0; border-bottom: 1px solid var(--p-surface-200); } .hecho { color: var(--p-surface-500); text-decoration: line-through; } h2 { margin-top: 12px; } .aviso { min-height: 54px; margin-top: 14px; }</style>
+<style scoped>ul { list-style: none; padding: 0; margin-top: 6px; } li { padding: 5px 0; border-bottom: 1px solid var(--p-surface-200); } .hecho { color: var(--p-surface-500); text-decoration: line-through; } h2 { margin-top: 12px; } </style>

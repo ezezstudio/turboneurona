@@ -29,7 +29,7 @@ const sismos = computed(() => E.t < .06 ? [] : { choque: [[440, 300], [540, 330]
 
 <template>
   <Simulador titulo="Placas, volcanes y terremotos" pestana="Qué ocurre" :misiones="MISIONES" :estado="() => ({ id: E.id, t: E.t })">
-    <Opciones v-model="tipo" class="eleccion" :opciones="TIPOS" etiqueta="Cómo se mueven las placas" />
+    <Opciones v-model="tipo" :opciones="TIPOS" etiqueta="Cómo se mueven las placas" />
     <Tablero :ancho="960" :alto="480" :etiqueta="i.titulo">
       <template v-if="E.id !== 'rozan'"><rect width="960" height="480" fill="#bfe0f3" /><rect y="300" width="960" height="180" fill="#d9531e" /></template>
       <template v-if="E.id === 'choque'">
@@ -59,7 +59,7 @@ const sismos = computed(() => E.t < .06 ? [] : { choque: [[440, 300], [540, 330]
         <template v-else-if="E.id === 'separan'"><path d="M170 272H60m24 -20l-24 20l24 20" /><path d="M790 272H900m-24 -20l24 20l-24 20" /></template><template v-else><path d="M60 288H170m-24 -20l24 20l-24 20" /><path d="M900 288H790m24 -20l-24 20l24 20" /></template></g>
       <g v-for="[x, y] in sismos" :key="`${x}${y}`" :transform="`translate(${x} ${y})`"><circle r="24" fill="none" stroke="#7f1d1d" stroke-width="2.5" /><circle r="15" fill="none" stroke="#7f1d1d" stroke-width="3" /><circle r="7" fill="#7f1d1d" /></g>
     </Tablero>
-    <div class="mandos"><Button :label="E.anda ? 'Parar' : E.t >= 1 ? 'Repetir' : 'Avanzar el tiempo'" :icon="E.anda ? 'pi pi-pause' : 'pi pi-play'" @click="E.t >= 1 && (E.t = 0); E.anda = !E.anda" /><Deslizador v-model="pct" nombre="Tiempo" :valor="E.t ? plural(Math.max(1, Math.round(E.t * i.anos)), 'millón de años', 'millones de años') : 'el principio'" :min="0" :max="100" /></div>
+    <div class="mandos"><Button :label="E.anda ? 'Pausa' : E.t >= 1 ? 'Repetir' : 'Avanzar el tiempo'" :icon="E.anda ? 'pi pi-pause' : 'pi pi-play'" @click="E.t >= 1 && (E.t = 0); E.anda = !E.anda" /><Deslizador v-model="pct" nombre="Tiempo" :valor="E.t ? plural(Math.max(1, Math.round(E.t * i.anos)), 'millón de años', 'millones de años') : 'el principio'" :min="0" :max="100" /></div>
     <p class="nota">Los círculos oscuros marcan dónde hay terremotos. El dibujo no está a escala.</p>
     <template #principal><h2 class="lema">{{ i.titulo }}</h2><p>{{ i.texto }}</p><Datos :filas="[['Volcanes', i.volcan], ['Terremotos', i.sismo], ['Pasa en', i.ej]]" /></template>
     <template #mas>
@@ -68,5 +68,3 @@ const sismos = computed(() => E.t < .06 ? [] : { choque: [[440, 300], [540, 330]
     </template>
   </Simulador>
 </template>
-
-<style scoped>.eleccion { display: flex; margin-bottom: 14px; } .nota { margin-top: 10px; }</style>

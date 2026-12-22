@@ -32,7 +32,7 @@ const manos = (dx, dy) => { E.x -= dx * 60 / escala.value; E.y -= dy * 60 / esca
 <template>
   <Simulador titulo="Microscopio y células" pestana="La muestra" :misiones="MISIONES" :estado="() => ({ nitido, aumento: E.aumento, visto: [...E.visto], aciertos: E.ok.length })">
     <template #titular><Opciones v-model="aum" :opciones="AUMENTOS" etiqueta="Aumentos" /></template>
-    <div class="muestras"><Button v-for="(q, id) in M" :key="id" :label="q.nombre" :severity="E.id === id ? undefined : 'secondary'" @click="cambia(id)" /></div>
+    <Opciones :model-value="E.id" :opciones="Object.entries(M).map(([id, q]) => ({ id, nombre: q.nombre }))" etiqueta="Muestra" @update:model-value="cambia" />
     <div class="ocular"><svg viewBox="0 0 500 500" role="img" aria-label="Lo que se ve por el microscopio" @pointerdown="baja" @pointermove="mueve" @pointerup="ult = null" @pointerleave="ult = null">
       <defs><clipPath id="campo"><circle cx="250" cy="250" r="240" /></clipPath></defs>
       <g clip-path="url(#campo)"><rect width="500" height="500" :fill="E.id === 'sangre' ? '#fbf3ea' : E.id === 'boca' ? '#eef3fb' : '#f6f8ea'" />
@@ -53,4 +53,4 @@ const manos = (dx, dy) => { E.x -= dx * 60 / escala.value; E.y -= dy * 60 / esca
   </Simulador>
 </template>
 
-<style scoped>.muestras { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; } .ocular { display: flex; justify-content: center; } .ocular svg { width: min(100%, 52vh); touch-action: pan-y; cursor: move; } .flechas { display: flex; gap: 6px; } .quiz { margin-top: 20px; }</style>
+<style scoped>.ocular { display: flex; justify-content: center; } .ocular svg { width: min(100%, 52vh); touch-action: pan-y; cursor: move; } .flechas { display: flex; gap: 6px; } .quiz { margin-top: 20px; }</style>

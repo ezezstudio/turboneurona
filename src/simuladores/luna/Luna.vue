@@ -45,7 +45,7 @@ useReloj(dt => { if (E.anda) E.angulo = (E.angulo + dt * 24) % 360; });
       <div><h2>{{ c.eclipse?.tipo === 'sol' ? 'El Sol' : 'La Luna' }} desde casa</h2><Escena :pinta="(...a) => desdeCasa(...a, E, c)" :etiqueta="titulo" /></div>
     </div>
     <div class="mandos">
-      <Button :icon="E.anda ? 'pi pi-pause' : 'pi pi-play'" :label="E.anda ? 'Parar' : 'Dar la vuelta'" @click="E.anda = !E.anda" />
+      <Button :icon="E.anda ? 'pi pi-pause' : 'pi pi-play'" :label="E.anda ? 'Pausa' : 'Dar la vuelta'" @click="E.anda = !E.anda" />
       <Deslizador v-model="dia" nombre="Días desde la luna nueva" :valor="plural(Math.round(dia), 'día', 'días')" :min="0" :max="29.5" :step="0.1" />
       <Deslizador v-model="E.altura" nombre="Altura de la Luna" :valor="alturaTexto" :min="-5" :max="5" :step="0.1" />
     </div>

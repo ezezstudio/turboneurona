@@ -24,7 +24,7 @@ watch(() => E.z[1], z => { if (E.n === 3 && !E.medias.includes(z)) E.medias.push
         <path :d="r.i % 2 ? 'M22 -192A40 40 0 0 0 -22 -192m16 -3l-16 3l2 -17' : 'M-22 -192A40 40 0 0 1 22 -192m-16 -3l16 3l-2 -17'" transform="translate(0 20)" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><text y="190" text-anchor="middle" font-size="26" font-weight="700" fill="#1e293b">{{ r.z }}</text></g>
     </Tablero>
     <div class="zs"><div v-for="i in E.n" :key="i"><strong>{{ NOMBRES[i - 1] }} rueda: dientes</strong><Opciones v-model="E.z[i - 1]" :opciones="DIENTES" :etiqueta="`Dientes de la ${NOMBRES[i - 1].toLowerCase()} rueda`" /></div></div>
-    <div class="mandos"><Button :label="E.gira ? 'Parar' : 'Girar'" :icon="E.gira ? 'pi pi-pause' : 'pi pi-play'" @click="E.gira = !E.gira" /><Button label="Contar desde cero" icon="pi pi-undo" severity="secondary" @click="E.a = 0" /></div>
+    <div class="mandos"><Button :label="E.gira ? 'Pausa' : 'Girar'" :icon="E.gira ? 'pi pi-pause' : 'pi pi-play'" @click="E.gira = !E.gira" /><Button label="Contar desde cero" icon="pi pi-undo" severity="secondary" @click="E.a = 0" /></div>
     <template #principal>
       <h2 class="lema">{{ E.z[0] === ultima.z ? 'Giran igual de rápido' : ultima.z < E.z[0] ? `La última va ${numero(E.z[0] / ultima.z, 2)} veces más rápido` : `La última va ${numero(ultima.z / E.z[0], 2)} veces más despacio` }}</h2>
       <p>La primera y la última giran hacia {{ E.n === 3 ? 'el mismo lado' : 'lados contrarios' }}.</p>

@@ -24,4 +24,4 @@ function toca(i) { const q = x.value.trozos[i]; E.marcas[E.modo][i] = q.opina ? 
   </Simulador>
 </template>
 
-<style scoped>.pide { margin-bottom: 12px; font-weight: 700; } .aviso { min-height: 70px; padding-top: 14px; } .otro { margin-top: 22px; }</style>
+<style scoped>.pide { margin-bottom: 12px; font-weight: 700; } </style>

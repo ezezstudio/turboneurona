@@ -54,6 +54,5 @@ const mueve = (k, x, y) => { E[k] = k === 'ca' ? limita(Math.round((x - x0) / u.
 
 <style scoped>
 ul { list-style: none; padding: 0; margin-top: 10px; font-size: 1.1rem; } li { display: flex; align-items: center; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--p-surface-200); }
-li i { width: 22px; height: 22px; border-radius: 3px; } li b { margin-left: auto; font-variant-numeric: tabular-nums; }
-.nota { margin-top: 10px; }
+li i { width: 16px; height: 16px; border-radius: 4px; } li b { margin-left: auto; font-variant-numeric: tabular-nums; }
 </style>

@@ -123,5 +123,5 @@ function rueda(ev) { const r = caja.value.getBoundingClientRect(); zoom(ev.delta
 ul { list-style: none; padding: 0; }
 li button { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 4px 6px; font-size: 1rem; color: inherit; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--p-surface-200); cursor: pointer; }
 li button:hover { background: var(--p-surface-50); } li button[aria-pressed="true"] { background: var(--p-primary-50); }
-li i { width: 14px; height: 14px; flex: none; } li b { margin-left: auto; font-variant-numeric: tabular-nums; }
+li i { width: 16px; height: 16px; flex: none; } li b { margin-left: auto; font-variant-numeric: tabular-nums; }
 </style>

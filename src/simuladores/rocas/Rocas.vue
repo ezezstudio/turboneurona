@@ -28,7 +28,7 @@ const motas = computed(() => m.value.motas ? Array.from({ length: 46 }, (_, i) =
         <g v-if="E.ultima === 'iman'" :transform="m.iman ? 'translate(232 84)' : 'translate(262 20)'"><path d="M0 0v32a18 18 0 0 0 36 0V0H24v32a6 6 0 0 1 -12 0V0z" fill="#dc2626" /><path d="M0 0h12v10H0zM24 0h12v10H24z" fill="#e2e8f0" stroke="#64748b" /></g>
         <g v-if="E.ultima === 'vidrio'"><rect x="222" y="150" width="86" height="86" fill="#dbeafe" opacity=".85" stroke="#60a5fa" stroke-width="2" /><path v-if="m.dureza >= 6" d="M234 214L294 168" stroke="#1e3a8a" stroke-width="3" /></g>
       </svg>
-      <div class="pruebas"><Button v-for="p in PRUEBAS" :key="p.id" :label="p.nombre" :severity="E.ultima === p.id ? undefined : 'secondary'" @click="prueba(p.id)" /><p role="status">{{ E.ultima ? resultado(m, E.ultima) : 'Elige una prueba.' }}</p></div>
+      <div class="pruebas"><Button v-for="p in PRUEBAS" :key="p.id" :label="p.nombre" severity="secondary" @click="prueba(p.id)" /><p role="status">{{ E.ultima ? resultado(m, E.ultima) : 'Elige una prueba.' }}</p></div>
     </div>
     <Respuesta v-if="hechas.length" pregunta="¿Qué crees que es?" :opciones="opciones" :correcta="m.id" :clave="m.id" :explica="`${m.tipo}. ${m.uso}`" falla="No encaja con las pruebas. Mira la tabla del cuaderno." @acierto="E.nombradas.includes(m.id) || E.nombradas.push(m.id)" />
     <template #principal>
@@ -45,7 +45,7 @@ const motas = computed(() => m.value.motas ? Array.from({ length: 46 }, (_, i) =
 </template>
 
 <style scoped>
-.bandeja { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 6px; } .bandeja button { padding: 6px 2px; font-size: .85rem; color: inherit; background: none; border: 2px solid transparent; border-radius: 6px; cursor: pointer; } .bandeja button[aria-pressed="true"] { border-color: var(--p-primary-color); background: var(--p-primary-50); } .bandeja svg { display: block; width: 100%; max-height: 62px; }
+.bandeja { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 6px; } .bandeja button { padding: 6px 2px; font-size: .95rem; color: inherit; background: none; border: 2px solid transparent; border-radius: 6px; cursor: pointer; } .bandeja button[aria-pressed="true"] { border-color: var(--p-primary-color); background: var(--p-primary-50); } .bandeja svg { display: block; width: 100%; max-height: 62px; }
 .mesa { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 24px; align-items: center; margin: 16px 0; } .mesa > svg { width: 100%; max-height: 44vh; } .pruebas { display: grid; gap: 8px; } .pruebas p { min-height: 3em; font-weight: 700; font-size: 1.1rem; margin-top: 6px; }
 ul { padding-left: 1.2em; } .tabla { margin-top: 18px; } table { width: 100%; border-collapse: collapse; font-size: .95rem; } th, td { padding: 4px; text-align: left; border-bottom: 1px solid var(--p-surface-200); } tbody th { font-weight: 400; }
 @media (max-width: 640px) { .bandeja { grid-template-columns: repeat(5, minmax(0, 1fr)); } .mesa { grid-template-columns: minmax(0, 1fr); gap: 10px; } .pruebas { grid-template-columns: 1fr 1fr; } .pruebas p { grid-column: 1 / -1; } }

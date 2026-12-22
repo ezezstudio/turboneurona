@@ -34,7 +34,7 @@ const aire = computed(() => Array.from({ length: 260 }, (_, i) => { const x0 = (
       <g font-size="19" font-weight="700" fill="#1e293b"><text x="40" y="384">El aire, por</text><text x="40" y="410">dentro</text></g>
     </Tablero>
     <div class="mandos"><Deslizador v-model="E.v" nombre="Tono" :valor="`${numero(f)} Hz`" :min="0" :max="100" :step=".5" /><Deslizador v-model="E.volumen" nombre="Volumen" :valor="`${E.volumen} %`" :min="0" :max="100" :step="5" /></div>
-    <div class="mandos"><Button :label="E.suena ? 'Parar el sonido' : 'Escuchar'" :icon="E.suena ? 'pi pi-stop' : 'pi pi-volume-up'" @click="pulsa" /><Button v-for="e in EJEMPLOS" :key="e.nombre" :label="e.nombre" severity="secondary" @click="E.v = mando(e.f)" /></div>
+    <div class="mandos"><Button :label="E.suena ? 'Parar' : 'Escuchar'" :icon="E.suena ? 'pi pi-stop' : 'pi pi-volume-up'" @click="pulsa" /><Opciones :model-value="E.v" :opciones="EJEMPLOS.map(e => ({ id: mando(e.f), nombre: e.nombre }))" etiqueta="Ejemplos" @update:model-value="v => { E.v = v; }" /></div>
     <p v-if="E.suena && f > 20000" class="nota abajo">Este sonido es demasiado agudo para nuestros oídos, así que no se reproduce.</p><p v-else-if="E.suena && f < 100" class="nota abajo">Los altavoces pequeños casi no pueden hacer sonidos tan graves.</p>
     <template #principal>
       <h2 class="lema">{{ f < 20 ? 'Infrasonido' : f < 250 ? 'Sonido grave' : f <= 2000 ? 'Ni grave ni agudo' : f <= 20000 ? 'Sonido agudo' : 'Ultrasonido' }}</h2><p>Vibra {{ numero(f) }} veces por segundo.</p>

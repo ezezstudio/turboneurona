@@ -28,7 +28,7 @@ const claro = q => E.ver === 'lluvia' ? q.p[E.mes] < 85 : q.t[E.mes] > 5 && q.t[
       </g>
     </Tablero>
     <div class="mandos"><Deslizador v-model="E.mes" nombre="Mes" :valor="MESES[E.mes]" :min="0" :max="11" /></div>
-    <div class="lugares"><Button v-for="q in CIUDADES" :key="q.id" :label="q.nombre" :severity="q.id === E.id ? undefined : 'secondary'" @click="E.id = q.id" /></div>
+    <div class="mandos"><Opciones v-model="E.id" :opciones="CIUDADES" etiqueta="Lugar" /></div>
     <template #principal>
       <h2 class="lema">{{ c.nombre }}</h2><p><strong>{{ k.nombre }}.</strong> {{ k.texto }}</p>
       <Climograma :t="c.t" :p="c.p" :marca="E.mes" :titulo="`Temperatura y lluvia de ${c.nombre}`" />
@@ -43,4 +43,4 @@ const claro = q => E.ver === 'lluvia' ? q.p[E.mes] < 85 : q.t[E.mes] > 5 && q.t[
   </Simulador>
 </template>
 
-<style scoped>.lugares { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; } .plantas { margin-top: 14px; }</style>
+<style scoped>.plantas { margin-top: 14px; }</style>

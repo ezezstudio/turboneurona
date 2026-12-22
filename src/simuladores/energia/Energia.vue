@@ -34,4 +34,4 @@ function pulsa(x) { const h = Math.floor((x - 70) / 36); if (h >= 0 && h < 24) E
   </Simulador>
 </template>
 
-<style scoped>.clave { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 10px 0 0; padding: 0; list-style: none; } .clave li { display: flex; align-items: center; gap: 8px; } i { width: 18px; height: 18px; border-radius: 3px; } .rayas { background: repeating-linear-gradient(45deg, #94a3b8 0 4px, #fff 4px 8px); border: 1px solid #94a3b8; } .raya { height: 4px; background: #0f172a; } .otro { margin-top: 24px; }</style>
+<style scoped>.clave { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 10px 0 0; padding: 0; list-style: none; } .clave li { display: flex; align-items: center; gap: 8px; } i { width: 16px; height: 16px; border-radius: 4px; } .rayas { background: repeating-linear-gradient(45deg, #94a3b8 0 4px, #fff 4px 8px); border: 1px solid #94a3b8; } .raya { height: 4px; background: #0f172a; } </style>

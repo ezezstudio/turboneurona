@@ -100,7 +100,7 @@ const texto = computed(() => {
 .caja button { display: grid; justify-items: center; align-content: end; gap: 2px; min-height: 76px; padding: 6px 2px; font-size: .95rem; color: inherit; background: #fff; border: 1px solid var(--p-surface-300); border-radius: 6px; cursor: pointer; }
 .caja button:hover { background: var(--p-surface-50); }
 .caja button[aria-pressed="true"] { border-color: var(--p-primary-color); box-shadow: inset 0 0 0 1px var(--p-primary-color); background: var(--p-primary-50); }
-.caja svg { width: min(100%, 72px); height: 40px; } .caja i { font-size: 1.3rem; height: 34px; }
+.caja svg { width: min(100%, 72px); height: 40px; } .caja i { font-size: 1.25rem; height: 34px; }
 .tablero { display: block; width: 100%; max-height: calc(100vh - 290px); min-height: 280px; background: #f1f5f4; border-radius: 6px; margin-bottom: 12px; }
 .hueco { cursor: pointer; outline: none; }
 .guia { stroke: #cbd5d3; stroke-width: 4; stroke-dasharray: 2 10; stroke-linecap: round; }

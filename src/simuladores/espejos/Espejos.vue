@@ -29,7 +29,7 @@ const formaLente = computed(() => { const g = 8 + E.grosor * 5; return E.lente =
         <rect x="0" :y="n.f * 100 + 48" width="34" height="44" rx="5" fill="#e2e8f0" />
         <g v-for="(e, i) in E.espejos" :key="'e' + i" role="button" tabindex="0" :aria-label="`Girar el espejo ${i + 1}`" @click="e[2] = e[2] === '/' ? '\\' : '/'" @keydown.enter="e[2] = e[2] === '/' ? '\\' : '/'"><circle :cx="P(e[0])" :cy="e[1] * 100 + 70" r="46" fill="#7dd3fc" opacity=".16" /><path :d="e[2] === '/' ? 'M-30 30L30 -30' : 'M-30 -30L30 30'" :transform="`translate(${P(e[0])} ${e[1] * 100 + 70})`" stroke="#e0f2fe" stroke-width="11" stroke-linecap="round" /></g>
       </Tablero>
-      <div class="mandos"><Button v-for="(q, i) in NIVELES" :key="i" :label="`Nivel ${i + 1}`" :icon="E.ganados.includes(i) ? 'pi pi-check' : undefined" :severity="E.nivel === i ? undefined : 'secondary'" @click="abre(i)" /></div>
+      <div class="mandos"><Opciones :model-value="E.nivel" :opciones="NIVELES.map((_, id) => ({ id, nombre: `Nivel ${id + 1}`, hecho: E.ganados.includes(id) }))" etiqueta="Nivel" @update:model-value="abre" /></div>
     </template>
     <template v-else-if="E.modo === 'refraccion'">
       <Tablero recorta :ancho="960" :alto="480" :etiqueta="`El rayo entra con ${E.angulo} grados y sigue con ${numero(sale)}`">

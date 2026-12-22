@@ -13,7 +13,7 @@ function toca(i) { const q = x.value.trozos[i]; E.marcas[E.k][i] = q.pista ? 'bi
 
 <template>
   <Simulador titulo="Detective de textos" pestana="Tus pistas" :misiones="MISIONES" :estado="() => ({ k: E.k, pistas: pistas.length, total, resueltos: E.resueltos.slice(), limpios: E.resueltos.filter(k => !E.fallados.includes(k)).length })">
-    <div class="fila" role="group" aria-label="Caso"><Button v-for="q in TEXTOS" :key="q.id" :label="`Caso ${q.id + 1}`" :icon="E.resueltos.includes(q.id) ? 'pi pi-check' : undefined" :severity="q.id === E.k ? undefined : 'secondary'" @click="abre(q.id)" /></div>
+    <Opciones :model-value="E.k" :opciones="TEXTOS.map(q => ({ id: q.id, nombre: `Caso ${q.id + 1}`, hecho: E.resueltos.includes(q.id) }))" etiqueta="Caso" @update:model-value="abre" />
     <Subraya :trozos="x.trozos" :marcados="E.marcas[E.k]" etiqueta="Texto" @toca="toca" />
     <div role="status" class="aviso"><Message v-if="E.aviso" :severity="E.aviso.tipo">{{ E.aviso.texto }}</Message><p v-else class="nota">Toca las partes que te dan una pista.</p></div>
     <Respuesta pregunta="¿Qué tipo de texto es?" :opciones="TIPOS" :correcta="x.tipo" :explica="x.para" falla="No encaja. Vuelve a mirar las pistas." :clave="E.k" @acierto="E.resueltos.includes(E.k) || E.resueltos.push(E.k)" @fallo="E.fallados.includes(E.k) || E.fallados.push(E.k)" />
@@ -24,4 +24,4 @@ function toca(i) { const q = x.value.trozos[i]; E.marcas[E.k][i] = q.pista ? 'bi
   </Simulador>
 </template>
 
-<style scoped>.fila { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; } .aviso { min-height: 60px; padding: 12px 0; } ul { list-style: none; padding: 0; } li { margin-bottom: 12px; }</style>
+<style scoped>ul { list-style: none; padding: 0; } li { margin-bottom: 12px; }</style>

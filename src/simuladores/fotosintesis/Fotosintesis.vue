@@ -4,7 +4,7 @@ import { numero } from '../../motor/lienzo.js';
 import { useReloj } from '../../motor/usos.js';
 import { MISIONES } from './misiones.js';
 
-const E = reactive({ luz: 50, agua: 40, co2: 10, t: 0, total: 0 });
+const E = reactive({ luz: 50, agua: 40, co2: 5, t: 0, total: 0 });
 /* Manda lo que más escasea (factor limitante) */
 const ritmo = computed(() => { const m = Math.min(E.luz, E.agua, E.co2); return Math.round(100 * (1 - Math.exp(-m / 32)) / (1 - Math.exp(-100 / 32))); });
 const freno = computed(() => { const l = [['luz', E.luz], ['agua', E.agua], ['dióxido de carbono', E.co2]].sort((a, b) => a[1] - b[1]); return l[0][1] >= 95 ? 'nada, está a tope' : l[0][1] === l[1][1] ? `${l[0][0]} y ${l[1][0]}` : l[0][0]; });
@@ -37,4 +37,4 @@ const cielo = computed(() => `rgb(${[[21, 29, 58], [196, 229, 248]].reduce((a, b
   </Simulador>
 </template>
 
-<style scoped>.barra { height: 14px; margin: 6px 0 16px; background: var(--p-surface-100); border-radius: 4px; overflow: hidden; } .barra span { display: block; height: 100%; background: #3f9142; } .nota { margin-top: 14px; }</style>
+<style scoped>.barra { height: 14px; margin: 6px 0 16px; background: var(--p-surface-100); border-radius: 4px; overflow: hidden; } .barra span { display: block; height: 100%; background: #15803d; } </style>

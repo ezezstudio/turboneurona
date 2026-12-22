@@ -38,7 +38,7 @@ function otra() { sigue(Math.floor(Math.random() * gotas.length)); }
     <template #titular><Button label="Seguir a otra gota" icon="pi pi-refresh" severity="secondary" @click="otra" /></template>
     <Escena class="paisaje" :pinta="(ctx, w, h) => { cuadro; paisaje(ctx, w, h, gotas, E, E.seguida); }" alto="clamp(320px, calc(100vh - 300px), 580px)" etiqueta="Paisaje con mar, nubes y una montaña. La gota roja es la que sigues." @pulsa="toca" />
     <div class="mandos">
-      <Button :icon="E.anda ? 'pi pi-pause' : 'pi pi-play'" :label="E.anda ? 'Pausa' : 'Continuar'" @click="E.anda = !E.anda" />
+      <Button :icon="E.anda ? 'pi pi-pause' : 'pi pi-play'" :label="E.anda ? 'Pausa' : 'Seguir'" @click="E.anda = !E.anda" />
       <Deslizador v-model="E.sol" nombre="Sol" :valor="E.sol === 0 ? 'sin sol' : E.sol < 35 ? 'flojo' : E.sol < 70 ? 'normal' : 'fuerte'" :min="0" :max="100" :step="5" />
       <Deslizador v-model="E.viento" nombre="Viento" :valor="E.viento === 0 ? 'nada' : E.viento < 35 ? 'flojo' : E.viento < 70 ? 'normal' : 'fuerte'" :min="0" :max="100" :step="5" />
       <Deslizador v-model="E.temperatura" nombre="Temperatura" :valor="`${E.temperatura} °C`" :min="-15" :max="25" />
@@ -62,7 +62,7 @@ function otra() { sigue(Math.floor(Math.random() * gotas.length)); }
 .paisaje { cursor: pointer; }
 .donde { min-height: 9.5em; }
 .barra { display: grid; grid-template-columns: 7em 1fr 2em; gap: 10px; align-items: center; margin-bottom: 8px; }
-.barra i { height: 12px; background: var(--p-surface-100); border-radius: 3px; overflow: hidden; }
-.barra b { display: block; height: 100%; background: #2a78d6; border-radius: 0 3px 3px 0; }
+.barra i { height: 14px; background: var(--p-surface-100); border-radius: 4px; overflow: hidden; }
+.barra b { display: block; height: 100%; background: #2a78d6; border-radius: 0 4px 4px 0; }
 .barra span:last-child { text-align: right; font-variant-numeric: tabular-nums; }
 </style>

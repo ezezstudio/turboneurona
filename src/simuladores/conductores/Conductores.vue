@@ -14,7 +14,7 @@ useReloj(dt => { if (luce.value) E.t += dt; });
 
 <template>
   <Simulador titulo="Conductores y aislantes" pestana="Cuaderno" :misiones="MISIONES" :estado="() => ({ luce, id: E.id, si: lista(true).length, no: lista(false).length, racha: E.racha })">
-    <div class="fila" role="group" aria-label="Material"><Button v-for="q in MATERIALES" :key="q.id" :label="q.nombre" :severity="q.id === E.id ? undefined : 'secondary'" @click="pon(q.id)" /></div>
+    <Opciones :model-value="E.id" :opciones="MATERIALES.map(q => ({ ...q, hecho: q.id in E.hechos }))" etiqueta="Material" @update:model-value="pon" />
     <Tablero recorta :ancho="960" :alto="430" :etiqueta="`Circuito con ${m.nombre.toLowerCase()}. La bombilla está ${luce ? 'encendida' : 'apagada'}.`">
       <rect width="960" height="430" fill="#1e293b" />
       <g fill="none" stroke-linejoin="round" stroke="#94a3b8" stroke-width="9"><path d="M385 350H130V270M130 190V90H445M515 90H830V200" /><path d="M830 270V350H575" /><path :d="cerrado ? 'M830 200V270' : 'M830 200L880 262'" stroke="#e2e8f0" stroke-linecap="round" /></g>
@@ -28,7 +28,7 @@ useReloj(dt => { if (luce.value) E.t += dt; });
       <g fill="#fff" font-size="20" font-weight="700"><text x="180" y="237">Pila</text><text x="806" y="242" text-anchor="end">Interruptor</text><text x="480" y="414" text-anchor="middle">{{ m.nombre }}</text></g>
     </Tablero>
     <div role="status" class="dice">
-      <template v-if="!cerrado"><strong>¿Se encenderá la bombilla?</strong><Button label="Creo que sí" @click="prueba(true)" /><Button label="Creo que no" @click="prueba(false)" /></template>
+      <template v-if="!cerrado"><strong>¿Se encenderá la bombilla?</strong><Button label="Creo que sí" severity="secondary" @click="prueba(true)" /><Button label="Creo que no" severity="secondary" @click="prueba(false)" /></template>
       <p v-else><strong>{{ E.cree === !!m.conduce ? '¡Has acertado!' : 'No era eso.' }} {{ m.conduce ? 'Es conductor.' : 'Es aislante.' }}</strong> {{ m.porque }}</p>
     </div>
     <template #principal>
@@ -40,4 +40,4 @@ useReloj(dt => { if (luce.value) E.t += dt; });
   </Simulador>
 </template>
 
-<style scoped>.fila { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; } .dice { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; min-height: 70px; margin-top: 14px; } ul { margin: 0; padding-left: 20px; } .otro { margin-top: 20px; }</style>
+<style scoped>.dice { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; min-height: 70px; margin-top: 14px; } ul { margin: 0; padding-left: 20px; } </style>

@@ -73,6 +73,6 @@ onBeforeUnmount(() => clearInterval(reloj));
 
 <style scoped>
 .cifras { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 14px; }
-.cifras strong { font-size: 2.2rem; line-height: 1.1; margin-right: 6px; font-variant-numeric: tabular-nums; }
-.cuenta { font-size: 2.6rem; font-weight: 700; line-height: 1; }
+.cifras strong { font-size: 2rem; line-height: 1.1; margin-right: 6px; font-variant-numeric: tabular-nums; }
+.cuenta { font-size: 2.5rem; font-weight: 700; line-height: 1; }
 </style>

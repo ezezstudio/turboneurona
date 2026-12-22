@@ -47,5 +47,5 @@ const pon = (x, y) => { E.n = casilla(x, y) === 1 && x < 0.3 ? 0 : casilla(x, y)
 .mesa { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 40px; align-items: center; }
 dl { display: grid; gap: 22px; min-width: 190px; } dt { color: var(--p-surface-600); } dd { font-size: 2rem; font-weight: 700; line-height: 1.3; }
 .tira { display: block; width: 100%; margin: 14px 0 10px; border-radius: 4px; }
-@media (max-width: 640px) { .mesa { grid-template-columns: minmax(0, 1fr); gap: 16px; } dl { grid-template-columns: auto auto auto; } dd { font-size: 1.3rem; } }
+@media (max-width: 640px) { .mesa { grid-template-columns: minmax(0, 1fr); gap: 16px; } dl { grid-template-columns: auto auto auto; } dd { font-size: 1.25rem; } }
 </style>

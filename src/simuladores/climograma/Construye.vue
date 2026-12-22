@@ -44,4 +44,4 @@ const opciones = Object.entries(CLIMAS).map(([id, q]) => ({ id, nombre: q.nombre
   </Simulador>
 </template>
 
-<style scoped>table { width: 100%; border-collapse: collapse; margin-top: 6px; } th, td { padding: 4px 6px; text-align: right; border-bottom: 1px solid var(--p-surface-200); } th:first-child { text-align: left; } tbody th { font-weight: 400; } .ya { font-weight: 700; color: #15803d; } .ya::after { content: ' ✓'; } .clima { margin-top: 18px; } .nota { margin-top: 8px; }</style>
+<style scoped>.ya { font-weight: 700; color: #15803d; } .ya::after { content: ' ✓'; } .clima { margin-top: 18px; } </style>

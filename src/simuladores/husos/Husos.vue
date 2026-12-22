@@ -36,8 +36,8 @@ const difTexto = computed(() => { const h = Math.abs(dif.value), t = `${Math.flo
         <text :x="mapaX(q.lon)" :y="mapaY(q.lat) + (q.abajo ? 10.5 : -5.5)" text-anchor="middle" font-size="7.4" font-weight="700" fill="#fff" stroke="#0f172a" stroke-width="1.8" paint-order="stroke">{{ reloj(en(q).t) }}</text>
       </g>
     </Tablero>
-    <div class="mandos"><Button :icon="E.anda ? 'pi pi-pause' : 'pi pi-play'" :label="E.anda ? 'Parar' : 'Pasar el día'" @click="E.anda = !E.anda" /><Deslizador v-model="hora" nombre="Hora en Madrid" :valor="reloj(hora)" :min="0" :max="23.5" :step=".5" /></div>
-    <div class="lugares"><Button v-for="q in LUGARES" :key="q.id" :label="q.nombre" :severity="q.id === E.lugar ? undefined : 'secondary'" @click="E.lugar = q.id" /></div>
+    <div class="mandos"><Button :icon="E.anda ? 'pi pi-pause' : 'pi pi-play'" :label="E.anda ? 'Pausa' : 'Pasar el día'" @click="E.anda = !E.anda" /><Deslizador v-model="hora" nombre="Hora en Madrid" :valor="reloj(hora)" :min="0" :max="23.5" :step=".5" /></div>
+    <div class="mandos"><Opciones v-model="E.lugar" :opciones="LUGARES" etiqueta="Lugar" /></div>
     <template #principal>
       <h2 class="lema">{{ l.nombre }}, {{ l.pais }}</h2><p class="cifra">{{ reloj(alli.t) }} del {{ DIAS[alli.salto + 1] }}</p><p>{{ momento(alli.t) }}</p>
       <Datos :filas="[['En Madrid', `${reloj(E.madrid)} del lunes`], ['Diferencia con Madrid', difTexto]]" />
@@ -49,5 +49,3 @@ const difTexto = computed(() => { const h = Math.abs(dif.value), t = `${Math.flo
     </template>
   </Simulador>
 </template>
-
-<style scoped>.lugares { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }</style>

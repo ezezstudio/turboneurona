@@ -16,7 +16,7 @@ const ancho = t => 44 + t.length * 13.5;
 
 <template>
   <Simulador titulo="Red de sinónimos y antónimos" pestana="El camino" :misiones="MISIONES" :estado="() => ({ ganados: E.ganados.slice(), justos: E.justos.slice(), antonimos: E.camino.filter(c => c.tipo === '≠').length })">
-    <div class="fila" role="group" aria-label="Reto"><Button v-for="(r, i) in RETOS" :key="i" :label="`${r[0]} → ${r[1]}`" :icon="E.ganados.includes(i) ? 'pi pi-check' : undefined" :severity="i === E.k ? undefined : 'secondary'" @click="abre(i)" /></div>
+    <Opciones :model-value="E.k" :opciones="RETOS.map((r, id) => ({ id, nombre: `${r[0]} → ${r[1]}`, hecho: E.ganados.includes(id) }))" etiqueta="Reto" @update:model-value="abre" />
     <Tablero recorta :ancho="960" :alto="420" :etiqueta="`Estás en ${aqui}. La meta es ${meta}.`">
       <rect width="960" height="420" fill="#f0f9fb" />
       <path v-for="q in sitios" :key="'l' + q.p" :d="`M480 210L${q.x} ${q.y}`" :stroke="q.tipo === '=' ? '#0369a1' : '#c2410c'" stroke-width="5" :stroke-dasharray="q.tipo === '=' ? undefined : '14 10'" />
@@ -24,7 +24,7 @@ const ancho = t => 44 + t.length * 13.5;
       <rect :x="480 - ancho(aqui) / 2 - 16" y="172" :width="ancho(aqui) + 32" height="76" rx="8" fill="#0f172a" /><text x="480" y="219" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">{{ aqui }}</text>
     </Tablero>
     <p class="clave"><span class="si"></span> sinónimo: significa casi lo mismo <span class="no"></span> antónimo: significa lo contrario</p>
-    <div class="mandos"><Button label="Deshacer" icon="pi pi-undo" severity="secondary" :disabled="!saltos" @click="E.camino.pop()" /><Button label="Desde el principio" severity="secondary" :disabled="!saltos" @click="abre(E.k)" /></div>
+    <div class="mandos"><Button label="Deshacer" icon="pi pi-arrow-left" severity="secondary" :disabled="!saltos" @click="E.camino.pop()" /><Button label="Empezar de nuevo" icon="pi pi-undo" severity="secondary" :disabled="!saltos" @click="abre(E.k)" /></div>
     <template #principal>
       <p>Tienes que llegar a</p><h2 class="lema">{{ meta }}</h2><Message v-if="llega" severity="success">¡Has llegado en {{ plural(saltos, 'salto', 'saltos') }}! {{ saltos === menos ? 'No se puede hacer en menos.' : `Se puede en ${menos}.` }}</Message>
       <ol><li v-for="(c, i) in E.camino" :key="i"><span v-if="c.tipo" :class="c.tipo === '=' ? 'igual' : 'dif'">{{ c.tipo === '=' ? 'parecido:' : 'contrario:' }}</span> <strong>{{ c.p }}</strong></li></ol>
@@ -33,4 +33,4 @@ const ancho = t => 44 + t.length * 13.5;
   </Simulador>
 </template>
 
-<style scoped>.fila { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; } .clave { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 12px; } .clave span { width: 44px; border-top: 5px solid #0369a1; } .clave .no { border-top: 5px dashed #c2410c; margin-left: 14px; } ol { list-style: none; padding: 0; margin-top: 14px; } li { padding: 4px 0; } .igual { color: #0369a1; } .dif { color: #c2410c; }</style>
+<style scoped>.clave { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 12px; } .clave span { width: 44px; border-top: 5px solid #0369a1; } .clave .no { border-top: 5px dashed #c2410c; margin-left: 14px; } ol { list-style: none; padding: 0; margin-top: 14px; } li { padding: 4px 0; } .igual { color: #0369a1; } .dif { color: #c2410c; }</style>

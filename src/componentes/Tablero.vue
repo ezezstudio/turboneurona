@@ -3,10 +3,10 @@
    toca(x, y) devuelve qué pieza hay ahí, o null; mueve(pieza, x, y) la mueve.
    recorta: no deja que el dibujo se salga de sus límites.
    @pulsa(x, y) al tocar sin arrastrar. */
-import { onBeforeUnmount, onMounted, ref } from 'vue';
+import { onBeforeUnmount, onMounted, ref, useId } from 'vue';
 const props = defineProps({ ancho: Number, alto: Number, etiqueta: String, toca: Function, mueve: Function, recorta: Boolean });
 const emit = defineEmits(['pulsa', 'suelta']);
-const svg = ref();
+const svg = ref(), borde = useId();
 let pieza = null, movido = false;
 
 function punto(ev) {
@@ -33,5 +33,5 @@ onBeforeUnmount(() => svg.value.removeEventListener('touchstart', frena));
 
 <template>
   <svg ref="svg" class="lienzo" :class="{ grande: ancho >= 850 }" :viewBox="`0 0 ${ancho} ${alto}`" role="group" :aria-label="etiqueta"
-    @pointerdown="baja" @pointermove="mueve" @pointerup="sube" @pointercancel="sube" @click="ev => { if (!movido) emit('pulsa', ...punto(ev)); }"><svg v-if="recorta" :width="ancho" :height="alto"><slot /></svg><slot v-else /></svg>
+    @pointerdown="baja" @pointermove="mueve" @pointerup="sube" @pointercancel="sube" @click="ev => { if (!movido) emit('pulsa', ...punto(ev)); }"><template v-if="recorta"><clipPath :id="borde"><rect :width="ancho" :height="alto" rx="6" /></clipPath><g :clip-path="`url(#${borde})`"><slot /></g></template><slot v-else /></svg>
 </template>

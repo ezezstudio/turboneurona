@@ -20,7 +20,7 @@ const falta = computed(() => { const { gente, agua, comida, foro } = r.value; re
 
 <template>
   <Simulador titulo="Construye una ciudad romana" pestana="La ciudad" :misiones="MISIONES" :estado="() => ({ ...r, traida: E.agua })">
-    <Opciones v-model="E.util" :opciones="LISTA" etiqueta="Edificio" class="util" />
+    <Opciones v-model="E.util" :opciones="LISTA" etiqueta="Edificio" />
     <Tablero recorta :ancho="960" :alto="660" etiqueta="Plano de la ciudad">
       <rect width="960" height="660" fill="#b7c99a" /><path d="M0 0H84L58 70L88 128L40 190L0 210z" fill="#8f9b82" /><path d="M14 40L38 8L62 40z" fill="#f8fafc" /><circle cx="34" cy="92" r="11" fill="#38bdf8" stroke="#0369a1" stroke-width="2" />
       <rect x="108" y="28" width="832" height="616" fill="#e7dcc2" stroke="#8a6a3c" stroke-width="12" stroke-dasharray="26 7" />
@@ -29,10 +29,10 @@ const falta = computed(() => { const { gente, agua, comida, foro } = r.value; re
       <g v-for="q in parcelas" :key="q.id" role="button" tabindex="0" class="parcela" :aria-label="`Fila ${q.f + 1}, columna ${q.c + 1}: ${E.p[q.id] ? edif(E.p[q.id]).nombre : 'libre'}`" @click="toca(q)" @keydown.enter="toca(q)"><rect :x="q.x" :y="q.y" width="88" height="84" :fill="E.p[q.id] ? '#ddceaa' : '#d3dcb4'" stroke="#a8946a" /><g v-if="E.p[q.id]" :transform="`translate(${q.x + 4},${q.y + 2})`" v-html="edif(E.p[q.id]).d.replace('AGUA', E.agua ? '#38bdf8' : '#cbb98f')" /></g>
     </Tablero>
     <p class="dice" role="status">{{ E.dice }}</p>
-    <div class="mandos"><Button :label="E.agua ? 'Quitar el acueducto' : 'Construir el acueducto'" :severity="E.agua ? 'secondary' : undefined" @click="acueducto" /><Button label="Vaciar la ciudad" icon="pi pi-undo" severity="secondary" @click="Object.assign(E, { p: {}, agua: false, dice: 'Elige un edificio y toca una parcela.' })" /></div>
+    <div class="mandos"><Button :label="E.agua ? 'Quitar el acueducto' : 'Construir el acueducto'" :severity="E.agua ? 'secondary' : undefined" @click="acueducto" /><Button label="Vaciar la ciudad" icon="pi pi-trash" severity="secondary" @click="Object.assign(E, { p: {}, agua: false, dice: 'Elige un edificio y toca una parcela.' })" /></div>
     <template #principal><h2 class="lema">{{ falta[0] }}</h2><p>{{ falta[1] }}</p><Datos :filas="[['Habitantes', numero(r.gente)], ['Agua para', numero(r.agua)], ['Comida para', numero(r.comida)], ['Sitios para divertirse', `${r.ocio} de 3`]]" /></template>
     <template #mas><p class="nota">Es un plano muy simplificado. Las cantidades de gente, agua y comida son inventadas para el juego.</p></template>
   </Simulador>
 </template>
 
-<style scoped>.util { margin-bottom: 12px; } .parcela { cursor: pointer; } .parcela:hover > rect { filter: brightness(1.06); } .dice { min-height: 3em; margin-top: 12px; font-size: 1.15rem; }</style>
+<style scoped>.parcela { cursor: pointer; } .parcela:hover > rect { filter: brightness(1.06); } </style>

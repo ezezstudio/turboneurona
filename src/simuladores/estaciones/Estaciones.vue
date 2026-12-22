@@ -66,7 +66,7 @@ onBeforeUnmount(() => { para(); escenas.suelta(); });
         <h2>Traslación: la vuelta al Sol</h2>
         <canvas ref="orbita" class="alto" role="img" aria-label="La Tierra en su camino alrededor del Sol"></canvas>
         <div class="mando">
-          <Button :icon="E.traslada ? 'pi pi-pause' : 'pi pi-play'" :label="E.traslada ? 'Parar' : 'Dar la vuelta'" @click="E.traslada = !E.traslada" />
+          <Button :icon="E.traslada ? 'pi pi-pause' : 'pi pi-play'" :label="E.traslada ? 'Pausa' : 'Dar la vuelta'" @click="E.traslada = !E.traslada" />
           <Deslizador v-model="dia" nombre="Día" :valor="fecha(E.dia)" :min="0" :max="364" />
         </div>
       </div>
@@ -74,7 +74,7 @@ onBeforeUnmount(() => { para(); escenas.suelta(); });
         <h2>Rotación: el giro sobre sí misma</h2>
         <canvas ref="globo" class="alto" role="img" aria-label="La Tierra de cerca: medio globo con luz y medio a oscuras"></canvas>
         <div class="mando">
-          <Button :icon="E.gira ? 'pi pi-pause' : 'pi pi-play'" :label="E.gira ? 'Parar' : 'Girar'" @click="E.gira = !E.gira" />
+          <Button :icon="E.gira ? 'pi pi-pause' : 'pi pi-play'" :label="E.gira ? 'Pausa' : 'Girar'" @click="E.gira = !E.gira" />
           <Deslizador v-model="hora" nombre="Hora del Sol" :valor="reloj(c.hora)" :min="0" :max="1439" :step="1" />
         </div>
       </div>
@@ -122,7 +122,7 @@ canvas { border-radius: 6px; }
 .veinticuatro { position: relative; height: 18px; margin-top: 16px; border-radius: 4px; background: #24346b; overflow: hidden; }
 .veinticuatro i { position: absolute; top: 0; bottom: 0; background: #ffc928; }
 .veinticuatro b { position: absolute; top: 0; bottom: 0; width: 4px; margin-left: -2px; background: #d93a3a; box-shadow: 0 0 0 1px #fff; }
-.marcas { display: flex; justify-content: space-between; font-size: .85rem; color: var(--p-surface-600); }
+.marcas { display: flex; justify-content: space-between; font-size: .95rem; color: var(--p-surface-600); }
 .inclina { display: grid; gap: 12px; justify-items: start; margin-top: 28px; }
 .inclina h2 { margin: 0; }
 .inclina :deep(.deslizador) { width: 100%; }

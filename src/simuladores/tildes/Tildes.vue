@@ -16,13 +16,13 @@ function otra() { const q = PALABRAS.filter(p => !E.hechas.includes(p.id)); elig
 
 <template>
   <Simulador titulo="Laboratorio de tildes" pestana="Las reglas" :misiones="MISIONES" :estado="() => ({ hechas: E.hechas.map(i => PALABRAS[i]), racha: E.racha })">
-    <div class="fila" role="group" aria-label="Palabra"><Button v-for="p in PALABRAS" :key="p.id" :label="E.hechas.includes(p.id) ? p.palabra : p.sin" :icon="E.hechas.includes(p.id) ? 'pi pi-check' : undefined" :severity="p.id === E.id ? undefined : 'secondary'" size="small" @click="elige(p.id)" /></div>
+    <Opciones :model-value="E.id" :opciones="PALABRAS.map(p => ({ id: p.id, nombre: E.hechas.includes(p.id) ? p.palabra : p.sin, hecho: E.hechas.includes(p.id) }))" etiqueta="Palabra" @update:model-value="elige" />
     <div class="silabas" role="group" aria-label="Sílabas"><button v-for="(s, i) in w.sil" :key="i" type="button" :class="{ fuerte: E.paso && i === w.t }" :disabled="!!E.paso" @click="silaba(i)">{{ s }}</button></div>
     <div class="paso">
       <template v-if="E.paso === 0"><p><strong>1.</strong> ¿Qué sílaba suena más fuerte? Tócala.</p></template>
-      <template v-else-if="E.paso === 1"><p><strong>2.</strong> ¿Qué tipo de palabra es?</p><div class="fila"><Button v-for="t in TIPOS" :key="t.id" :label="t.nombre" @click="tipo(t.id)" /></div></template>
-      <template v-else-if="E.paso === 2"><p><strong>3.</strong> Termina en «{{ w.sin.at(-1) }}». ¿Lleva tilde?</p><div class="fila"><Button label="Lleva tilde" @click="tilde(true)" /><Button label="No lleva" @click="tilde(false)" /></div></template>
-      <template v-else><p class="final">{{ w.palabra }}</p><p>{{ regla(w) }}</p><div class="fila"><Button label="Otra palabra" icon="pi pi-arrow-right" @click="otra" /></div></template>
+      <template v-else-if="E.paso === 1"><p><strong>2.</strong> ¿Qué tipo de palabra es?</p><div class="fila"><Button v-for="t in TIPOS" :key="t.id" :label="t.nombre" severity="secondary" @click="tipo(t.id)" /></div></template>
+      <template v-else-if="E.paso === 2"><p><strong>3.</strong> Termina en «{{ w.sin.at(-1) }}». ¿Lleva tilde?</p><div class="fila"><Button label="Lleva tilde" severity="secondary" @click="tilde(true)" /><Button label="No lleva" severity="secondary" @click="tilde(false)" /></div></template>
+      <template v-else><p class="final">{{ w.palabra }}</p><p>{{ regla(w) }}</p><div class="fila"><Button label="Otra palabra" icon="pi pi-refresh" @click="otra" /></div></template>
       <div role="status"><Message v-if="E.fallo" severity="warn">{{ E.fallo }}</Message></div>
     </div>
     <template #principal>
@@ -33,8 +33,7 @@ function otra() { const q = PALABRAS.filter(p => !E.hechas.includes(p.id)); elig
   </Simulador>
 </template>
 
-<style scoped>
-.fila { display: flex; flex-wrap: wrap; gap: 8px; } .silabas { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 18px; } .silabas button { min-width: 100px; padding: 18px 22px; font-size: 2.4rem; font-weight: 700; line-height: 1.2; color: var(--p-surface-900); background: #fff; border: 3px solid #a16207; border-radius: 6px; cursor: pointer; } .silabas button:disabled { cursor: default; border-color: var(--p-surface-300); } .silabas button.fuerte { background: #fde047; border-color: #a16207; }
-.paso { display: grid; gap: 14px; min-height: 190px; align-content: start; font-size: 1.15rem; } .final { font-size: 2.6rem; font-weight: 700; line-height: 1.2; } dl { margin: 0; } dt { font-weight: 700; } dd { margin: 0 0 14px; }
-@media (max-width: 640px) { .silabas button { min-width: 70px; padding: 12px 14px; font-size: 1.7rem; } }
+<style scoped>.silabas { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 18px; } .silabas button { min-width: 100px; padding: 18px 22px; font-size: 2.5rem; font-weight: 700; line-height: 1.2; color: var(--p-surface-900); background: #fff; border: 3px solid #a16207; border-radius: 6px; cursor: pointer; } .silabas button:disabled { cursor: default; border-color: var(--p-surface-300); } .silabas button.fuerte { background: #fde047; border-color: #a16207; }
+.paso { display: grid; gap: 14px; min-height: 190px; align-content: start; font-size: 1.1rem; } .final { font-size: 2.5rem; font-weight: 700; line-height: 1.2; } dl { margin: 0; } dt { font-weight: 700; } dd { margin: 0 0 14px; }
+@media (max-width: 640px) { .silabas button { min-width: 70px; padding: 12px 14px; font-size: 1.5rem; } }
 </style>

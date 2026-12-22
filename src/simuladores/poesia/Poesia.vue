@@ -40,8 +40,8 @@ const nota = f => f > 0 ? 'Acaba en aguda: se suma 1.' : f < 0 ? 'Acaba en esdrÃ
 </template>
 
 <style scoped>
-.autor { margin-bottom: 12px; } .verso { display: grid; grid-template-columns: 1fr 54px 44px; gap: 6px 12px; align-items: center; margin-bottom: 14px; } .verso :deep(input) { width: 100%; font-size: 1.35rem; padding: 10px 14px; }
-.cuenta { font-size: 1.9rem; text-align: center; line-height: 1; } .letra { display: grid; place-items: center; width: 42px; height: 42px; font-weight: 700; font-size: 1.2rem; border-radius: 50%; background: var(--p-surface-100); color: var(--p-surface-700); } .l0 { background: #0369a1; color: #fff; } .l1 { background: #a21caf; color: #fff; }
+.autor { margin-bottom: 12px; } .verso { display: grid; grid-template-columns: 1fr 54px 44px; gap: 6px 12px; align-items: center; margin-bottom: 14px; } .verso :deep(input) { width: 100%; font-size: 1.25rem; padding: 10px 14px; }
+.cuenta { font-size: 2rem; text-align: center; line-height: 1; } .letra { display: grid; place-items: center; width: 42px; height: 42px; font-weight: 700; font-size: 1.25rem; border-radius: 50%; background: var(--p-surface-100); color: var(--p-surface-700); } .l0 { background: #0369a1; color: #fff; } .l1 { background: #a21caf; color: #fff; }
 .sil { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 5px; min-height: 34px; } .sil span { padding: 1px 8px; border-radius: 4px; background: var(--p-surface-100); } .sil .une { background: #fde047; } .sil em { font-style: normal; color: var(--p-surface-600); margin-left: 6px; } .par { margin: 10px 0; }
-@media (max-width: 640px) { .verso { grid-template-columns: 1fr 36px 42px; gap: 6px 8px; } .verso :deep(input) { font-size: 1.05rem; padding: 10px; } .cuenta { font-size: 1.5rem; } }
+@media (max-width: 640px) { .verso { grid-template-columns: 1fr 36px 42px; gap: 6px 8px; } .verso :deep(input) { font-size: 1.1rem; padding: 10px; } .cuenta { font-size: 1.5rem; } }
 </style>

@@ -30,7 +30,7 @@ const ALTERNA = [{ id: false, nombre: 'Normal' }, { id: true, nombre: 'Rápido' 
 
 <template>
   <Simulador titulo="Robot programable" pestana="El programa" :misiones="MISIONES" :estado="() => ({ mapa: E.mapa, llega: E.llega, ordenes: n })">
-    <Opciones v-model="E.mapa" :opciones="MAPAS" etiqueta="Mapa" class="mapas" />
+    <Opciones v-model="E.mapa" :opciones="MAPAS" etiqueta="Mapa" />
     <div class="robot">
       <Tablero recorta :ancho="8 * L" :alto="filas * L" :etiqueta="`Robot en la columna ${E.r.x + 1}, fila ${E.r.y + 1}`">
         <rect v-for="q in casillas" :key="`${q.x}-${q.y}`" :x="q.x * L + 1" :y="q.y * L + 1" :width="L - 2" :height="L - 2" :fill="q.c === '#' ? '#64748b' : '#f1f5f9'" rx="4" />
@@ -54,8 +54,8 @@ const ALTERNA = [{ id: false, nombre: 'Normal' }, { id: true, nombre: 'Rápido' 
 </template>
 
 <style scoped>
-.mapas { margin-bottom: 12px; } .robot { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(230px, 1fr); gap: 20px; align-items: start; } .cuerpo { transition: transform .28s; } .cuerpo.rapido { transition-duration: .1s; }
+.robot { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(230px, 1fr); gap: 20px; align-items: start; } .cuerpo { transition: transform .28s; } .cuerpo.rapido { transition-duration: .1s; }
 ol { display: grid; gap: 6px; padding: 0; margin: 0; list-style: none; } .prog { max-height: 430px; overflow-y: auto; } .orden { display: flex; align-items: center; gap: 10px; padding: 6px 6px 6px 12px; background: var(--p-surface-100); border-radius: 4px; } .orden span:not(.pi) { flex: 1; line-height: 1.25; } .orden label { flex: 1; } .orden button { width: 32px; height: 32px; border: 0; background: none; color: var(--p-surface-600); cursor: pointer; } select { padding: 4px; font: inherit; border: 1px solid var(--p-surface-300); border-radius: 4px; background: #fff; }
-.bucle { padding-left: 0; border-left: 5px solid #7c3aed; } .bucle > ol { margin: 6px 0 6px 16px; } .bucle > .orden { background: #ede9fe; } .ahora > .orden { background: #fde68a; } .mete { margin-left: 16px; } .donde { margin: 14px 0 8px; } .ordenes { display: flex; flex-wrap: wrap; gap: 8px; } .aviso { min-height: 60px; margin-top: 12px; }
+.bucle { padding-left: 0; border-left: 5px solid #7c3aed; } .bucle > ol { margin: 6px 0 6px 16px; } .bucle > .orden { background: #ede9fe; } .ahora > .orden { background: #fde68a; } .mete { margin-left: 16px; } .donde { margin: 14px 0 8px; } .ordenes { display: flex; flex-wrap: wrap; gap: 8px; } 
 @media (max-width: 760px) { .robot { grid-template-columns: minmax(0, 1fr); } .prog { max-height: none; } } @media (prefers-reduced-motion: reduce) { .cuerpo { transition: none; } }
 </style>

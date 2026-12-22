@@ -23,7 +23,7 @@ const yT = t => 330 - t * 6.4, yL = v => 380 - v * 9;
 
 <template>
   <Simulador titulo="Estación meteorológica" pestana="El parte" :misiones="MISIONES" :estado="() => ({ bien: { ...E.bien }, aciertos: E.aciertos, partes: E.partes })">
-    <template #titular><Button label="Otro día" icon="pi pi-calendar" severity="secondary" @click="otro" /></template>
+    <template #titular><Button label="Otro día" icon="pi pi-refresh" severity="secondary" @click="otro" /></template>
     <Tablero :ancho="960" :alto="470" etiqueta="Termómetro, pluviómetro, veleta y barómetro">
       <rect width="960" height="470" :fill="d.cielo > .6 ? '#c4ced8' : '#c5e4f6'" /><rect y="425" width="960" height="45" fill="#6ba368" />
       <g fill="#fff" :opacity="d.cielo"><path v-for="[x, y] in [[140, 40], [430, 28], [700, 44]]" :key="x" :d="`M${x} ${y}a22 22 0 0 1 42 -8a28 28 0 0 1 50 6a18 18 0 0 1 2 34h-92a17 17 0 0 1 -2 -32z`" fill="#eef2f6" /></g>
@@ -63,4 +63,4 @@ const yT = t => 330 - t * 6.4, yL = v => 380 - v * 9;
   </Simulador>
 </template>
 
-<style scoped>.parte { display: flex; flex-wrap: wrap; gap: 14px 26px; align-items: center; margin-top: 16px; } .viento { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-weight: 700; } .pron { margin-top: 20px; } .nota { margin-top: 8px; }</style>
+<style scoped>.parte { display: flex; flex-wrap: wrap; gap: 14px 26px; align-items: center; margin-top: 16px; } .viento { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-weight: 700; } .pron { margin-top: 20px; } </style>

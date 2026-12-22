@@ -55,7 +55,7 @@ const mensaje = computed(() => {
         <Datos :filas="[['Divisores', div.join(', ')], ['Cuántos son', div.length], ['Primeros múltiplos', [1, 2, 3, 4].map(k => k * E.n).join(', ') + '…']]" />
       </template>
       <template v-else>
-        <p aria-live="polite" class="aviso">{{ mensaje }}</p>
+        <p aria-live="polite" class="dice">{{ mensaje }}</p>
         <Datos :filas="[['Números sin tachar', libres.length], ['Ya usados', E.usados.join(', ') || 'ninguno']]" />
         <p v-if="libres.every(esPrimo)" class="fin"><strong>Todos los que quedan son primos.</strong></p>
       </template>
@@ -73,7 +73,6 @@ const mensaje = computed(() => {
 .criba { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 5px; }
 .criba button { min-height: 44px; padding: 0; font-size: 1.1rem; font-weight: 700; color: inherit; background: #fff; border: 1px solid var(--p-surface-300); border-radius: 4px; cursor: pointer; }
 .criba button.tachado { color: var(--p-surface-500); font-weight: 400; text-decoration: line-through; }
-.criba button.usado { color: #fff; background: #6d28d9; border-color: #6d28d9; }
-.aviso { min-height: 3em; font-size: 1.15rem; } .fin { margin-top: 14px; }
+.criba button.usado { color: #fff; background: #6d28d9; border-color: #6d28d9; }.fin { margin-top: 14px; }
 @media (max-width: 640px) { .criba { gap: 3px; } .criba button { min-height: 34px; font-size: .95rem; } }
 </style>

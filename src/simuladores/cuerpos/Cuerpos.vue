@@ -31,7 +31,7 @@ const agarra = { toca: () => true, mueve: (x, y, dx, dy) => { E.yaw += dx * 0.01
 
 <template>
   <Simulador titulo="Cuerpos geométricos" pestana="El cuerpo" :misiones="MISIONES" :estado="() => ({ cuerpo, t: E.t })">
-    <Opciones v-model="E.id" class="eleccion" :opciones="CUERPOS" etiqueta="Cuerpo" />
+    <Opciones v-model="E.id" :opciones="CUERPOS" etiqueta="Cuerpo" />
     <Escena :pinta="pinta" :agarra="agarra" alto="clamp(280px, calc(100vh - 340px), 520px)" :etiqueta="`${cuerpo.nombre}, plegado al ${pct} %`" />
     <div class="mandos"><Deslizador v-model="pct" nombre="Plegar" :valor="pct === 0 ? 'abierto' : pct === 100 ? 'cerrado' : `${pct} %`" :min="0" :max="100" /><p class="nota">Arrastra el dibujo para girarlo.</p></div>
     <template #principal>
@@ -50,6 +50,6 @@ const agarra = { toca: () => true, mueve: (x, y, dx, dy) => { E.yaw += dx * 0.01
 </template>
 
 <style scoped>
-.eleccion { display: flex; margin-bottom: 14px; }
-.leyenda { display: flex; align-items: center; gap: 8px; margin-top: 14px; } .leyenda i { width: 18px; height: 18px; border-radius: 3px; } .base { background: #eda43b; } .lado { background: #4f94cf; margin-left: 14px; }
+
+.leyenda { display: flex; align-items: center; gap: 8px; margin-top: 14px; } .leyenda i { width: 18px; height: 18px; border-radius: 4px; } .base { background: #eda43b; } .lado { background: #4f94cf; margin-left: 14px; }
 </style>

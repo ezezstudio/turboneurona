@@ -59,5 +59,5 @@ const partes = computed(() => cifras.value.map((c, i) => [c, i]).filter(([c, i])
 .tramo { opacity: 0; } .tramo:hover, .tramo:focus-visible { opacity: .18; outline: none; } .tramo.abierto { opacity: .35; }
 .raya { outline: none; } .raya:hover text, .raya:focus-visible text { text-decoration: underline; }
 table { width: 100%; margin-top: 18px; border-collapse: collapse; text-align: center; table-layout: fixed; }
-th { font-size: .85rem; } td { font-size: 1.8rem; font-weight: 700; border: 1px solid var(--p-surface-200); }
+th { font-size: .95rem; } td { font-size: 2rem; font-weight: 700; border: 1px solid var(--p-surface-200); }
 </style>

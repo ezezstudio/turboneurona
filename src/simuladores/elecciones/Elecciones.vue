@@ -37,6 +37,6 @@ const regla = computed(() => !!E.antes && r.value.escanos.some((e, i) => e > E.a
 </template>
 
 <style scoped>
-.arriba { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 24px; align-items: center; } .votos { display: grid; gap: 12px; } .lista { padding-left: 12px; border-left: 8px solid var(--c); } .tit { margin: 18px 0 8px; } .fila { display: flex; flex-wrap: wrap; gap: 8px; } table { width: 100%; border-collapse: collapse; margin-top: 10px; } th, td { padding: 6px 4px; text-align: right; border-bottom: 1px solid var(--p-surface-200); } th:first-child, td:first-child { text-align: left; } th { font-weight: 400; color: var(--p-surface-600); } td { font-weight: 700; } i { display: inline-block; width: 14px; height: 14px; margin-right: 8px; border-radius: 3px; } .coc td { font-weight: 400; } .coc .gana { font-weight: 700; background: #fef3c7; }
+.arriba { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 24px; align-items: center; } .votos { display: grid; gap: 12px; } .lista { padding-left: 12px; border-left: 8px solid var(--c); } i { display: inline-block; width: 16px; height: 16px; margin-right: 8px; border-radius: 4px; } .coc .coc .gana { font-weight: 700; background: #fef3c7; }
 @media (max-width: 760px) { .arriba { grid-template-columns: minmax(0, 1fr); } }
 </style>

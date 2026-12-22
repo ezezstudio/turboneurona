@@ -10,5 +10,5 @@ defineProps({ f: Object, grande: Boolean });
 .fraccion { display: inline-grid; justify-items: center; font-weight: 700; line-height: 1.15; vertical-align: middle; }
 .fraccion span { padding: 0 .3em; }
 .fraccion span:first-child { border-bottom: 3px solid currentColor; }
-.grande { font-size: 2.2rem; }
+.grande { font-size: 2rem; }
 </style>

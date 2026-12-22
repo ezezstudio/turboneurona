@@ -40,4 +40,4 @@ const relleno = (c, i) => E.juega && E.hechas.includes(c.id) ? '#4ade80' : E.jue
   </Simulador>
 </template>
 
-<style scoped>.pide { font-size: 1.3rem; margin-bottom: 10px; } .aviso { min-height: 60px; margin-top: 12px; } .rotulo { fill: #0f172a; paint-order: stroke; stroke: #fff; stroke-width: 5px; pointer-events: none; } g[role="button"]:hover path { filter: brightness(.94); }</style>
+<style scoped>.pide { font-size: 1.25rem; margin-bottom: 10px; } .rotulo { fill: #0f172a; paint-order: stroke; stroke: #fff; stroke-width: 5px; pointer-events: none; } g[role="button"]:hover path { filter: brightness(.94); }</style>

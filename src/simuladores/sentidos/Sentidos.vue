@@ -46,4 +46,4 @@ const pup = computed(() => 34 - E.luz * .24);
   </Simulador>
 </template>
 
-<style scoped>.pasos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; } .aviso { min-height: 58px; padding-top: 12px; } .orden { padding-left: 24px; } .orden li { padding: 6px 0; } .dato { margin: 14px 0; }</style>
+<style scoped>.pasos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; } .orden { padding-left: 24px; } .orden li { padding: 6px 0; } .dato { margin: 14px 0; }</style>

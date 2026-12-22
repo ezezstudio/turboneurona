@@ -139,7 +139,7 @@ function sube() { pincel = null; asa = null; }
 .cotas text { font-size: .5px; font-weight: 700; fill: #1e293b; text-anchor: middle; }
 .cotas text[text-anchor="end"] { text-anchor: end; } .cotas text[text-anchor="start"] { text-anchor: start; }
 .medida { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
-.medida strong { display: block; font-size: 1.6rem; line-height: 1.2; }
+.medida strong { display: block; font-size: 1.5rem; line-height: 1.2; }
 .medida span { color: var(--p-surface-600); }
 .muestra { width: 40px; height: 40px; border-radius: 4px; }
 .muestra.a { background: #ffd97a; } .muestra.p { border: 5px solid #0369a1; }

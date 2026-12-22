@@ -55,7 +55,7 @@ const analisis = computed(() => {
     <template #principal>
       <p class="escrita">{{ escribe(frase) || '…' }}</p>
       <Datos :filas="analisis" />
-      <div class="pila"><Button label="Empezar otra" icon="pi pi-undo" severity="secondary" @click="E.piezas = vacia()" /></div>
+      <div class="pila"><Button label="Empezar de nuevo" icon="pi pi-undo" severity="secondary" @click="E.piezas = vacia()" /></div>
     </template>
     <template #mas>
       <h2>¿Qué es concordar?</h2>
@@ -72,7 +72,7 @@ const analisis = computed(() => {
 .grupo > p { margin-top: 10px; padding-top: 4px; text-align: center; font-weight: 700; border-top: 3px solid; }
 .sujeto > p { color: #0369a1; } .predicado > p { color: #9a3412; }
 .hueco { --c: #64748b; flex: 1 1 auto; display: grid; gap: 2px; min-width: 112px; padding: 14px 16px 8px; color: inherit; background: #fff; border: 2px dashed var(--p-surface-300); border-radius: 6px; cursor: pointer; }
-.hueco span { font-size: 1.5rem; font-weight: 700; line-height: 1.3; } .hueco small { font-size: .85rem; color: var(--p-surface-600); }
+.hueco span { font-size: 1.5rem; font-weight: 700; line-height: 1.3; } .hueco small { font-size: .95rem; color: var(--p-surface-600); }
 .hueco.lleno { border: 2px solid var(--c); background: color-mix(in srgb, var(--c) 9%, #fff); }
 .hueco.mala { border: 2px dashed #b45309; background: #fef3c7; }
 .det { --c: #7c3aed; } .nombre, .pron { --c: #0369a1; } .adj { --c: #15803d; } .verbo { --c: #c2410c; } .comp { --c: #a16207; }

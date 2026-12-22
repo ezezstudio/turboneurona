@@ -50,7 +50,7 @@ const parte = computed(() => {
     </Tablero>
     <div class="mandos">
       <Paso v-model="E.x" nombre="Derecha (x)" :min="min" :max="max" /><Paso v-model="E.y" nombre="Arriba (y)" :min="min" :max="max" />
-      <Button :label="`Disparar a (${con(E.x)}, ${con(E.y)})`" icon="pi pi-bullseye" @click="dispara()" /><Button label="Otra partida" icon="pi pi-undo" severity="secondary" @click="nueva" />
+      <Button :label="`Disparar a (${con(E.x)}, ${con(E.y)})`" icon="pi pi-bullseye" @click="dispara()" /><Button label="Otra partida" icon="pi pi-refresh" severity="secondary" @click="nueva" />
     </div>
     <template #principal>
       <div aria-live="polite"><h2 class="lema">{{ parte[0] }}</h2><p>{{ parte[1] }}</p></div>

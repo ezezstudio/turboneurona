@@ -78,7 +78,7 @@ const toca = b => { E.encima = b.i; sim.value.responde({ tocada: b.nombre }, E.t
 
     <div class="mandos">
       <Button label="Lanzar 1" @click="lanza(1)" /><Button label="Lanzar 10" @click="lanza(10)" /><Button label="Lanzar 1.000" @click="cola += 1000" />
-      <Button label="Empezar de cero" icon="pi pi-undo" severity="secondary" @click="limpia" />
+      <Button label="Empezar de nuevo" icon="pi pi-undo" severity="secondary" @click="limpia" />
       <label class="interruptor"><ToggleSwitch v-model="E.esperado" /> Mostrar lo que se espera <i></i></label>
     </div>
 
@@ -97,12 +97,12 @@ const toca = b => { E.encima = b.i; sim.value.responde({ tocada: b.nombre }, E.t
 
 <style scoped>
 .tirada { display: flex; align-items: center; gap: 14px; min-height: 76px; margin-bottom: 10px; }
-.tirada p { margin-left: 6px; } .tirada strong { font-size: 1.3rem; }
+.tirada p { margin-left: 6px; } .tirada strong { font-size: 1.25rem; }
 .marco svg { display: block; }
 .barra { cursor: pointer; outline-offset: -4px; }
 .interruptor { display: flex; align-items: center; gap: 10px; }
 .interruptor i { width: 30px; border-top: 3px dashed #1e293b; }
-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
-th, td { text-align: right; padding: 6px 4px; border-bottom: 1px solid var(--p-surface-200); }
-th:first-child { text-align: left; } thead th { color: var(--p-surface-600); font-weight: 400; font-size: .9rem; }
+
+
+
 </style>

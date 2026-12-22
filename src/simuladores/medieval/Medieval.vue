@@ -39,4 +39,4 @@ const surcos = c => Array.from({ length: 6 }, (_, i) => 18 + i * 25);
   </Simulador>
 </template>
 
-<style scoped>.campos { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px 20px; margin: 16px 0; } .barra { display: flex; gap: 2px; height: 22px; margin: 10px 0; } .barra span { flex-basis: 0; } .parte { display: flex; align-items: center; gap: 8px; } .parte strong { margin-left: auto; } .parte i { width: 14px; height: 14px; border-radius: 3px; } .sep { margin: 12px 0; }</style>
+<style scoped>.campos { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px 20px; margin: 16px 0; } .barra { display: flex; gap: 2px; height: 22px; margin: 10px 0; } .barra span { flex-basis: 0; } .parte { display: flex; align-items: center; gap: 8px; } .parte strong { margin-left: auto; } .parte i { width: 14px; height: 14px; border-radius: 4px; } .sep { margin: 12px 0; }</style>

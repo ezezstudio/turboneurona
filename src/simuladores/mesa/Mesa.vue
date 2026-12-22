@@ -27,7 +27,7 @@ function sector(n) {
     <div v-else-if="!fin" class="zona"><h2>{{ E.puestos ? '¿Y después?' : '¿Por dónde empieza?' }}</h2><div class="botones"><Button v-for="p in quedan" :key="p.id" :label="p.nombre" severity="secondary" @click="pon(p)" /></div></div>
     <div v-else class="zona"><h2>¡Listo! {{ prod.una }} ha llegado a la mesa.</h2></div>
     <div role="status" class="aviso"><Message v-if="E.aviso" :severity="E.aviso.tipo">{{ E.aviso.texto }}</Message></div>
-    <div class="mandos"><Button label="Empezar otra vez" icon="pi pi-undo" severity="secondary" @click="abre(E.que)" /></div>
+    <div class="mandos"><Button label="Empezar de nuevo" icon="pi pi-undo" severity="secondary" @click="abre(E.que)" /></div>
     <template #principal>
       <p>{{ prod.una }} cuesta ya</p><p class="cifra">{{ euros(precio) }}</p>
       <div class="barra" aria-hidden="true"><span v-for="p in hechos" :key="p.id" :style="{ flexGrow: p.suma, background: SECTORES[p.s].color }"></span></div>
@@ -38,7 +38,7 @@ function sector(n) {
 </template>
 
 <style scoped>
-.camino { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 0; margin: 0; list-style: none; } .camino li { display: flex; flex-direction: column; min-height: 122px; padding: 12px 14px; background: var(--f, #f1f5f9); border-left: 6px solid var(--c, #94a3b8); border-radius: 4px; } .camino span { color: var(--p-surface-700); } .camino small { margin-top: auto; font-size: .95rem; font-weight: 700; color: var(--c); } .camino .vacio { align-items: center; justify-content: center; font-size: 1.6rem; color: var(--p-surface-500); background: none; border: 2px dashed var(--p-surface-300); }
-.zona { margin-top: 20px; } .botones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; } .aviso { min-height: 60px; margin-top: 14px; } .barra { display: flex; gap: 2px; height: 22px; margin: 10px 0; } .barra span { flex-basis: 0; }
+.camino { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 0; margin: 0; list-style: none; } .camino li { display: flex; flex-direction: column; min-height: 122px; padding: 12px 14px; background: var(--f, #f1f5f9); border-left: 6px solid var(--c, #94a3b8); border-radius: 4px; } .camino span { color: var(--p-surface-700); } .camino small { margin-top: auto; font-size: .95rem; font-weight: 700; color: var(--c); } .camino .vacio { align-items: center; justify-content: center; font-size: 1.5rem; color: var(--p-surface-500); background: none; border: 2px dashed var(--p-surface-300); }
+.zona { margin-top: 20px; } .botones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; } .barra { display: flex; gap: 2px; height: 22px; margin: 10px 0; } .barra span { flex-basis: 0; }
 @media (max-width: 640px) { .camino { grid-template-columns: 1fr 1fr; } }
 </style>

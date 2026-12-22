@@ -48,10 +48,10 @@ const piezas = computed(() => Object.values(E.cesta).reduce((a, b) => a + b, 0))
 <style scoped>
 .cosas { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0 28px; margin-bottom: 22px; }
 .cosas li { display: flex; align-items: center; justify-content: space-between; padding: 9px 0; border-bottom: 1px solid var(--p-surface-200); } .cosas span { display: block; color: var(--p-surface-600); }
-.cuantos { display: flex; align-items: center; gap: 10px; } .cuantos b { min-width: 1.2em; text-align: center; font-size: 1.2rem; }
+.cuantos { display: flex; align-items: center; gap: 10px; } .cuantos b { min-width: 1.2em; text-align: center; font-size: 1.25rem; }
 .monedero { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 18px; } .mostrador { min-height: 86px; padding: 12px; background: #f3e5d3; border-radius: 6px; } .vuelta { margin-top: 10px; }
 .billete, .moneda { display: grid; place-items: center; padding: 0; font-weight: 700; color: #1e293b; border: 2px solid rgb(0 0 0 / .3); } button { cursor: pointer; }
-.billete { width: 104px; height: 56px; font-size: 1.15rem; border-radius: 4px; }
-.moneda { width: 58px; height: 58px; font-size: .85rem; border-radius: 50%; background: #e8c258; }
+.billete { width: 104px; height: 56px; font-size: 1.1rem; border-radius: 4px; }
+.moneda { width: 58px; height: 58px; font-size: .95rem; border-radius: 50%; background: #e8c258; }
 .moneda[data-v="200"] { background: #e8c258; border: 7px solid #a8b2bf; } .moneda[data-v="100"] { background: #cdd4dc; border: 7px solid #d9ae3c; } .moneda[data-v="5"], .moneda[data-v="2"], .moneda[data-v="1"] { width: 50px; height: 50px; background: #d08a5c; }
 </style>

@@ -39,7 +39,7 @@ const cambia = m => { E.modo = m; E.celdas = {}; };
     </Tablero>
     <div class="mandos">
       <div class="colores" role="group" aria-label="Color"><button v-for="[c, n] in COLORES" :key="n" type="button" :aria-label="n" :aria-pressed="E.color === c" :style="{ background: c || '#fff' }" @click="E.color = c"><span v-if="!c" class="pi pi-eraser"></span></button></div>
-      <Button label="Hoja nueva" icon="pi pi-file" severity="secondary" @click="E.celdas = {}" />
+      <Button label="Borrar todo" icon="pi pi-trash" severity="secondary" @click="E.celdas = {}" />
     </div>
     <template #principal>
       <h2 class="lema">{{ TEXTO[E.modo][0] }}</h2><p>{{ TEXTO[E.modo][1] }}</p>

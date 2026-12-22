@@ -45,7 +45,7 @@ defineExpose({ comprueba, corrige, mision });
     </ol>
     <p class="texto">{{ mision.texto }}</p>
     <div role="status"><Message v-if="aviso" :severity="aviso.tipo">{{ aviso.texto }}</Message></div>
-    <Button v-if="lograda" :label="todas ? 'Empezar otra vez' : 'Siguiente misión'" @click="siguiente" />
+    <Button v-if="lograda" :label="todas ? 'Repetir las misiones' : 'Siguiente misión'" @click="siguiente" />
     <Button v-else label="Dame una pista" severity="secondary" @click="aviso = { tipo: 'info', texto: mision.pista }" />
   </div>
 </template>
@@ -54,5 +54,5 @@ defineExpose({ comprueba, corrige, mision });
 .misiones { display: grid; gap: 16px; justify-items: start; }
 ol { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 ol :deep(.p-button) { width: 44px; height: 44px; padding: 0; }
-.texto { font-size: 1.2rem; line-height: 1.45; }
+.texto { font-size: 1.25rem; line-height: 1.45; }
 </style>

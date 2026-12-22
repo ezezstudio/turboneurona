@@ -30,15 +30,24 @@ canvas { display: block; width: 100%; touch-action: manipulation; user-select: n
 .simulador { display: grid; grid-template-columns: minmax(0, 1fr) 380px; max-width: 1560px; margin: 0 auto; }
 .simulador > .escena { min-width: 0; padding: 20px 28px 32px; }
 .simulador > .lateral { min-width: 0; padding: 12px 28px 32px 24px; border-left: 1px solid var(--p-surface-200); }
-.titular { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; margin-bottom: 14px; }
+.titular { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; min-height: 48px; margin-bottom: 14px; }
 .simulador .p-tabpanels { padding: 20px 0 0; }
 .simulador .p-tab { flex: 1; padding-inline: 8px; }
 .simulador .datos { margin-top: 14px; }
 .simulador h2 { font-size: 1.05rem; margin-bottom: 8px; }
 .simulador h2.lema { font-size: 1.5rem; }
+/* Ritmo vertical de la columna lateral */
+.lateral .p-tabpanel h2:not(:first-child) { margin-top: 20px; }
+.lateral .p-tabpanel p:not(.cifra) + p:not(.cifra) { margin-top: 8px; }
+.lateral .p-tabpanel .datos:first-child { margin-top: 0; }
+.lateral :is(.datos, table, ul, ol, .barra) + p, .lateral .datos + .p-button { margin-top: 14px; }
 .simulador .mas p { margin-bottom: 20px; }
 .lamina { border-radius: 6px; }
-.opciones { flex-wrap: wrap; }
+/* Elegir una opción: siempre el mismo bloque gris con la elegida en blanco */
+.p-selectbutton.opciones { flex-wrap: wrap; background: var(--p-surface-100); border-radius: 6px; }
+.opciones .p-togglebutton { background: transparent; border-color: transparent; border-radius: 6px; }
+.escena > .opciones { margin-bottom: 14px; }
+.fila { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 /* Fila de mandos bajo una escena */
 .mandos { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; margin-top: 16px; }
 .mandos > .deslizador { flex: 1 1 200px; }
@@ -48,6 +57,19 @@ canvas { display: block; width: 100%; touch-action: manipulation; user-select: n
 .doble { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
 svg text { font-family: "Andika", sans-serif; }
 .nota { color: var(--p-surface-600); }
+.escena > .nota { margin-top: 12px; }
+/* Bajo la escena: lo que acaba de pasar (.dice) y los avisos (.aviso). Guardan su sitio para que nada salte. */
+.dice { min-height: 3em; margin-top: 14px; font-size: 1.1rem; }
+.aviso { min-height: 60px; margin-top: 14px; }
+/* Un botón o un título que abre otra parte */
+.otro { margin-top: 20px; }
+.tit { margin: 18px 0 8px; }
+/* Tablas de números */
+:where(.simulador) table { width: 100%; margin-top: 10px; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+:where(.simulador) :is(th, td) { padding: 6px 4px; text-align: right; border-bottom: 1px solid var(--p-surface-200); }
+:where(.simulador) th { font-weight: 400; color: var(--p-surface-600); }
+:where(.simulador) td { font-weight: 700; }
+:where(.simulador) :is(th, td):first-child { text-align: left; }
 .datos div { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; border-bottom: 1px solid var(--p-surface-200); }
 .datos dt { color: var(--p-surface-600); }
 .datos dd { font-weight: 700; text-align: right; }
@@ -61,7 +83,8 @@ svg text { font-family: "Andika", sans-serif; }
   html { font-size: 16px; }
   .cabecera { padding: 8px 16px; }
   .simulador > .escena { padding: 14px 16px 20px; }
-  .opciones { display: flex; width: 100%; }
+  .titular { min-height: 0; }
+  .p-selectbutton.opciones { display: flex; width: 100%; }
   .opciones > * { flex: 1 1 auto; }
   .simulador > .lateral { padding: 8px 16px 32px; }
 }

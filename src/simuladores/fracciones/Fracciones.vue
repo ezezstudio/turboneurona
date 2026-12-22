@@ -88,13 +88,13 @@ const explica = computed(() => {
 .arriba { margin: 0 0 18px; }
 .mesa { display: grid; grid-template-columns: minmax(0, 1fr) 48px minmax(0, 1fr); align-items: center; }
 .mesa.barra { grid-template-columns: minmax(0, 1fr); gap: 14px; }
-.signo { font-size: 2.4rem; font-weight: 700; text-align: center; }
+.signo { font-size: 2.5rem; font-weight: 700; text-align: center; }
 .parte { display: grid; gap: 14px; }
 .controles { display: flex; align-items: center; justify-content: center; gap: 24px; min-height: 104px; }
 .controles > .deslizador { flex: 0 1 260px; }
 .total { margin-top: 22px; }
 .resultado { display: grid; gap: 14px; }
-.cuenta { font-size: 1.4rem; text-align: center; font-weight: 700; }
+.cuenta { font-size: 1.5rem; text-align: center; font-weight: 700; }
 .lectura { margin-top: 14px; }
 @media (max-width: 640px) { .mesa { grid-template-columns: minmax(0, 1fr); gap: 8px; } .mesa .parte :deep(.pizza svg) { width: 200px; } }
 </style>

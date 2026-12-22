@@ -43,5 +43,5 @@ const veces = computed(() => { const k = valor(3) / cosa.value[0]; return k > 0.
   </Simulador>
 </template>
 
-<style scoped>.entrada { margin: 0 0 10px; } .cambio { font-size: 1.45rem; } .como { margin-top: 18px; } .escalon:focus-visible { outline: 3px solid var(--p-primary-color); } .nota { margin-top: 10px; }
+<style scoped>.entrada { margin: 0 0 10px; } .cambio { font-size: 1.5rem; } .como { margin-top: 18px; } .escalon:focus-visible { outline: 3px solid var(--p-primary-color); } 
 :deep(.lienzo) { max-height: calc(100vh - 340px); }</style>

@@ -41,4 +41,4 @@ const nota = computed(() => !difs.value.length ? 'Las dos macetas son iguales.' 
   </Simulador>
 </template>
 
-<style scoped>.macetas { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; } .cuadro { display: block; width: 100%; max-height: 42vh; border-radius: 6px; margin-top: 6px; } .dice { min-height: 48px; margin: 8px 0; font-weight: 700; } .fila { display: flex; align-items: center; gap: 8px; margin-top: 6px; flex-wrap: wrap; } .fila > span { min-width: 98px; } .justo { margin-top: 16px; } @media (max-width: 640px) { .macetas { gap: 12px; } .fila > span { min-width: 100%; } }</style>
+<style scoped>.macetas { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; } .cuadro { display: block; width: 100%; max-height: 38vh; border-radius: 6px; margin-top: 6px; } .fila { display: flex; align-items: center; gap: 8px; margin-top: 6px; flex-wrap: wrap; } .fila > span { min-width: 98px; } .justo { margin-top: 16px; } @media (max-width: 640px) { .macetas { gap: 12px; } .fila > span { min-width: 100%; } }</style>

@@ -31,7 +31,7 @@ const largo = f => f ? 26 + f * 1.45 : 0;
       <g font-size="22" font-weight="700"><text x="930" y="44" text-anchor="end" fill="#1d4ed8">Empuje: {{ E.empuje }} N</text><text x="30" y="44" fill="#b91c1c">Rozamiento: {{ E.roza }} N</text></g>
     </Tablero>
     <div class="mandos"><Deslizador v-model="E.empuje" nombre="Empuje" :valor="`${E.empuje} N`" :min="0" :max="150" :step="1" /><Deslizador v-model="E.masa" nombre="Masa de la caja" :valor="`${E.masa} kg`" :min="5" :max="20" :step="5" /></div>
-    <div class="mandos"><Button label="Soltar" icon="pi pi-stop" @click="E.empuje = 0" /><Button label="Volver al principio" icon="pi pi-undo" severity="secondary" @click="para" /></div>
+    <div class="mandos"><Button label="Soltar" icon="pi pi-stop" @click="E.empuje = 0" /><Button label="Empezar de nuevo" icon="pi pi-undo" severity="secondary" @click="para" /></div>
     <template #principal>
       <p>Velocidad</p><p class="cifra">{{ numero(E.v, 1) }} m/s</p>
       <p>{{ !E.v ? E.empuje ? 'Empujas, pero el rozamiento empuja lo mismo hacia el otro lado.' : 'Nadie la empuja.' : E.empuje > max ? E.v >= 12 ? 'Va a la velocidad máxima de este simulador.' : 'Cada vez va más deprisa.' : E.empuje === max ? 'Las fuerzas se compensan: va siempre igual.' : 'El rozamiento gana y la frena.' }}</p>

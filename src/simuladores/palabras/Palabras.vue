@@ -29,6 +29,6 @@ watch(r, q => { if (q && !E.vistas.includes(q.palabra)) E.vistas.push(q.palabra)
 
 <style scoped>
 .piezas { display: flex; flex-wrap: wrap; gap: 6px; min-height: 104px; align-items: stretch; } .pieza { display: grid; align-content: center; justify-items: center; padding: 12px 22px; color: #fff; border-radius: 6px; } .pieza span { font-size: 2rem; font-weight: 700; line-height: 1.3; } .pre { background: #7c3aed; } .raiz { background: #15803d; } .suf { background: #c2410c; }
-.sale { min-height: 66px; margin-top: 14px; } .grande { font-size: 1.3rem; } .escena > h2 { margin: 16px 0 8px; } ul { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; list-style: none; padding: 0; margin: 10px 0; } li { font-weight: 700; } .falta { color: var(--p-surface-500); }
+.sale { min-height: 66px; margin-top: 14px; } .grande { font-size: 1.25rem; } .escena > h2 { margin: 16px 0 8px; } ul { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; list-style: none; padding: 0; margin: 10px 0; } li { font-weight: 700; } .falta { color: var(--p-surface-500); }
 @media (max-width: 640px) { .pieza { padding: 10px 14px; } .pieza span { font-size: 1.5rem; } }
 </style>

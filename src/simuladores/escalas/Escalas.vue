@@ -59,6 +59,6 @@ function gira(k) { if (typeof k !== 'number') return; E.ultimo = k; if (!movido)
 </template>
 
 <style scoped>
-table { width: 100%; margin-top: 16px; border-collapse: collapse; } th, td { padding: 7px 2px; text-align: right; border-bottom: 1px solid var(--p-surface-200); } tbody th { text-align: left; font-weight: 400; } td { font-weight: 700; } thead th { font-weight: 400; color: var(--p-surface-600); }
-.punta { cursor: grab; } .nota { margin-top: 12px; }
+
+.punta { cursor: grab; } 
 </style>

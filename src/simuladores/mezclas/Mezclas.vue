@@ -23,7 +23,7 @@ const granos = computed(() => { const s = E.hay.filter(c => ['arena', 'sal', 'hi
 
 <template>
   <Simulador titulo="Mezclas y separación" pestana="La mezcla" :misiones="MISIONES" :estado="() => ({ hechas: E.hechas.slice() })">
-    <div class="fila" role="group" aria-label="Mezcla"><Button v-for="m in MEZCLAS" :key="m.id" :label="m.nombre" :icon="E.hechas.includes(m.id) ? 'pi pi-check' : undefined" :severity="m.id === E.id ? undefined : 'secondary'" @click="elige(m.id)" /></div>
+    <Opciones :model-value="E.id" :opciones="MEZCLAS.map(m => ({ id: m.id, nombre: m.nombre, hecho: E.hechas.includes(m.id) }))" etiqueta="Mezcla" @update:model-value="elige" />
     <Tablero recorta :ancho="960" :alto="400" :etiqueta="`En el vaso hay ${E.hay.map(c => COSAS[c].nombre).join(', ')}`">
       <rect width="960" height="400" fill="#eaf0f6" /><rect y="350" width="960" height="50" fill="#cbb894" />
       <g transform="translate(70 70)"><rect width="300" height="280" fill="#f8fafc" /><rect v-for="q in capas" :key="q.c" :y="q.y" width="300" :height="q.h" :fill="COSAS[q.c].color" /><circle v-for="g in granos" :key="g.i" :cx="g.x" :cy="g.y" :r="g.r" :fill="COSAS[g.c].color" stroke="#64748b" stroke-width=".8" /><path d="M0 -30V280H300V-30" fill="none" stroke="#475569" stroke-width="7" stroke-linejoin="round" /></g>
@@ -31,7 +31,7 @@ const granos = computed(() => { const s = E.hay.filter(c => ['arena', 'sal', 'hi
       <text x="450" y="60" font-size="21" font-weight="700" fill="#1e293b">Lo que ya has separado</text><text v-if="!E.sacado.length" x="450" y="100" font-size="19" fill="#475569">Todavía nada.</text>
       <g v-for="(q, i) in E.sacado" :key="i" :transform="`translate(${450 + i * 165} 240)`"><g v-if="q.vapor" fill="none" stroke="#5aa6cf" stroke-width="7" stroke-linecap="round"><path v-for="k in 3" :key="k" :d="`M${k * 34} 100q-16 -20 0 -40t0 -40`" /></g><template v-else><path d="M0 0V110H135V0" fill="#f8fafc" /><rect y="50" width="135" height="60" :fill="COSAS[q.c].color" /><path d="M0 0V110H135V0" fill="none" stroke="#475569" stroke-width="6" stroke-linejoin="round" /></template><text x="67" y="-16" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">{{ q.vapor ? 'vapor' : q.c }}</text></g>
     </Tablero>
-    <div class="fila abajo" role="group" aria-label="Método"><Button v-for="m in METODOS" :key="m.id" :label="m.nombre" severity="secondary" :disabled="lista" @click="usa(m)" /><Button v-if="E.pasos.length" label="Empezar de nuevo" icon="pi pi-undo" text @click="elige(E.id)" /></div>
+    <div class="fila abajo" role="group" aria-label="Método"><Button v-for="m in METODOS" :key="m.id" :label="m.nombre" severity="secondary" :disabled="lista" @click="usa(m)" /><Button v-if="E.pasos.length" label="Empezar de nuevo" icon="pi pi-undo" severity="secondary" @click="elige(E.id)" /></div>
     <div role="status" class="aviso"><Message v-if="E.aviso" :severity="E.aviso.tipo">{{ E.aviso.texto }}</Message></div>
     <template #principal>
       <h2 class="lema">{{ mezcla.nombre }}</h2><p><strong>{{ mezcla.tipo }}.</strong> {{ mezcla.tipo === 'Homogénea' ? 'No se distingue lo que lleva: parece una sola cosa.' : 'Se distingue a simple vista lo que lleva.' }}</p>
@@ -42,4 +42,4 @@ const granos = computed(() => { const s = E.hay.filter(c => ['arena', 'sal', 'hi
   </Simulador>
 </template>
 
-<style scoped>.fila { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; } .abajo { margin: 14px 0; } .aviso { min-height: 54px; } .otro { margin-top: 20px; } ol { margin: 0; padding-left: 22px; }</style>
+<style scoped>.abajo { margin: 14px 0; } ol { margin: 0; padding-left: 22px; }</style>

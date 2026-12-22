@@ -48,4 +48,4 @@ const duda = computed(() => { const l = sacados.value.map(obj); if (l.length < 2
   </Simulador>
 </template>
 
-<style scoped>.cuadro { cursor: pointer; } .cuadro:hover > rect:first-child { filter: brightness(1.08); } .dice { min-height: 3em; margin-top: 12px; font-size: 1.15rem; } .sep { margin-top: 16px; }</style>
+<style scoped>.cuadro { cursor: pointer; } .cuadro:hover > rect:first-child { filter: brightness(1.08); } .sep { margin-top: 16px; }</style>

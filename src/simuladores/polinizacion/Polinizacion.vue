@@ -38,5 +38,3 @@ function pulsa(x, y) { const f = E.fl.find(q => Math.hypot(q.x - x, q.y - y) < 4
     <template #mas><h2>Por qué van las abejas</h2><p>Buscan néctar y polen para comer. Al ir de flor en flor transportan el polen sin querer.</p><h2>De la flor al fruto</h2><p>Los estambres tienen el polen. Cuando llega al pistilo de otra flor de la misma especie, el ovario se convierte en fruto, con semillas dentro.</p><p class="nota">También polinizan las mariposas, algunos escarabajos, los colibríes y los murciélagos. Las tomateras se apañan casi siempre solas, y los abejorros las ayudan.</p></template>
   </Simulador>
 </template>
-
-<style scoped>.dice { min-height: 48px; margin-top: 12px; font-weight: 700; }</style>

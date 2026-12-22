@@ -52,6 +52,17 @@ El `index.html` de la raíz es el código fuente: si se abre con doble clic, lle
 
 El simulador más sencillo para copiar es `luna/`; con SVG, `multiplicar/`; sin dibujo, `tienda/`.
 
+## Lenguaje de diseño
+
+Para que todos los simuladores se parezcan:
+
+- **Elegir** una opción entre varias es siempre `Opciones` (bloque gris con la elegida en blanco). Con `hecho: true`, la opción lleva una marca. Los botones sueltos son para **hacer** cosas.
+- Solo la acción principal va en azul; las demás, con `severity="secondary"`. Las respuestas a una pregunta van todas en gris, para no dar pistas.
+- Los nombres y los iconos se repiten: «Empezar de nuevo» (`pi-undo`), «Otro…» u «Otra…» (`pi-refresh`), «Vaciar» o «Borrar» (`pi-trash`), «Pausa» en las animaciones (`pi-pause`) y «Parar» en los sonidos y el robot (`pi-stop`).
+- Tamaños de letra: .95, 1, 1.1, 1.25, 1.5, 2 y 2.5 rem. Esquinas: 6 px en paneles y escenas, 4 px en piezas pequeñas.
+- Debajo de la escena: `.nota` para las instrucciones fijas, `.dice` para lo que acaba de pasar y `.aviso` para los mensajes. Las tablas, los márgenes de la columna lateral y esas clases están en `src/estilo.css`; no hay que repetirlos en cada simulador.
+- Nada de emojis del sistema, que cambian en cada dispositivo. Los animales y las plantas sueltos salen de `Animal` (para añadir más, `herramientas/animales.mjs`).
+
 ## Dependencias
 
-PrimeVue está fijado en la versión 4 (licencia MIT). La 5 cambia a una licencia propia que pide clave, así que no conviene actualizarla sin revisarla antes. Las costas de la Tierra y el mapa de España son de Natural Earth (dominio público); los límites de comunidades y provincias, del Instituto Geográfico Nacional (CC BY 4.0), a través de es-atlas; los datos de los climas son medias de 1991 a 2020 de AEMET, tomadas de Wikipedia, y la letra es Andika (OFL).
+PrimeVue está fijado en la versión 4 (licencia MIT). La 5 cambia a una licencia propia que pide clave, así que no conviene actualizarla sin revisarla antes. Las costas de la Tierra y el mapa de España son de Natural Earth (dominio público); los límites de comunidades y provincias, del Instituto Geográfico Nacional (CC BY 4.0), a través de es-atlas; los datos de los climas son medias de 1991 a 2020 de AEMET, tomadas de Wikipedia, los dibujos de `src/datos/animales.json` son de Fluent Emoji, de Microsoft (MIT), y la letra es Andika (OFL).
