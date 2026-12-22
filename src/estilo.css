@@ -21,6 +21,9 @@ canvas { display: block; width: 100%; touch-action: manipulation; user-select: n
   min-height: 60px; padding: 8px 28px; border-bottom: 1px solid var(--p-surface-200);
 }
 .cabecera .marca { font-weight: 700; font-size: 1.1rem; color: var(--p-surface-900); text-decoration: none; }
+.cabecera .derecha { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }
+.cabecera .curso { display: flex; align-items: center; gap: 10px; }
+.cabecera .curso .opciones { width: auto; }
 .cabecera .p-button { text-decoration: none; margin-right: -12px; }
 
 /* Estructura de todos los simuladores: escena grande y columna lateral */

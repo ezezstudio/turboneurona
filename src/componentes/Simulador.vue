@@ -1,15 +1,20 @@
 <script setup>
 /* Página de un simulador: escena a la izquierda y pestañas a la derecha.
-   La última pestaña fija es «Misiones»; detrás va «Saber más» si se usa ese hueco.
+   Las pestañas «Explicación» y «Misiones» están en todos.
+   Las explicaciones del curso elegido salen de cursos.js, en la carpeta de cada simulador:
+   primero la idea, después el hueco #mas, que es para todos, y al final los detalles que se añaden en 5.º y en 6.º.
    estado() devuelve lo que necesitan las misiones; se comprueban solas cuando
    lleva un momento sin cambiar, o al instante si la misión tiene `alInstante`. */
-import { nextTick, onBeforeUnmount, ref, watch } from 'vue';
+import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue';
 import Tab from 'primevue/tab';
 import TabList from 'primevue/tablist';
 import TabPanel from 'primevue/tabpanel';
 import TabPanels from 'primevue/tabpanels';
 import Tabs from 'primevue/tabs';
+import { useRoute } from 'vue-router';
 import Misiones from './Misiones.vue';
+import { cursosDe, useCursoDe } from '../motor/curso.js';
+import { SIMULADORES } from '../simuladores/catalogo.js';
 
 const props = defineProps({
   titulo: String,
@@ -17,12 +22,21 @@ const props = defineProps({
   misiones: { type: Array, required: true },
   estado: { type: Function, required: true },
 });
+const id = useRoute().path.slice(1), ficha = computed(() => SIMULADORES.find(s => s.id === id)), curso = useCursoDe(ficha);
+const idea = computed(() => ficha.value?.cursos?.[curso.value]);
+const detalles = computed(() => [5, 6].filter(c => c <= curso.value).flatMap(c => ficha.value?.cursos?.[`mas${c}`] || []));
+const fuera = computed(() => ficha.value && !cursosDe(ficha.value.curso).includes(curso.value));
 const abierta = ref('principal'), panel = ref();
 let espera;
 
 const enMisiones = () => abierta.value === 'misiones';
 function revisa() { if (enMisiones()) panel.value?.comprueba(props.estado()); }
-watch(() => props.estado(), e => {
+/* Hay estados que se recalculan en cada fotograma sin que cambie nada */
+const llano = v => Array.isArray(v) || v?.constructor === Object;
+/* Si es el mismo objeto, puede haber cambiado por dentro: se da por distinto */
+const igual = (a, b) => a !== b ? llano(a) && llano(b) && JSON.stringify(a) === JSON.stringify(b) : typeof a !== 'object' || a === null;
+watch(() => props.estado(), (e, antes) => {
+  if (Object.keys(e).every(k => igual(e[k], antes[k]))) return;
   if (enMisiones() && panel.value?.mision.alInstante) panel.value.comprueba(e);
   clearTimeout(espera);
   espera = setTimeout(revisa, 500);
@@ -47,13 +61,17 @@ defineExpose({ responde });
       <Tabs v-model:value="abierta">
         <TabList>
           <Tab value="principal">{{ pestana }}</Tab>
+          <Tab value="mas">Explicación</Tab>
           <Tab value="misiones">Misiones</Tab>
-          <Tab v-if="$slots.mas" value="mas">Saber más</Tab>
         </TabList>
         <TabPanels>
-          <TabPanel value="principal"><slot name="principal" /></TabPanel>
+          <TabPanel value="principal"><slot name="principal" :curso="curso" /></TabPanel>
+          <TabPanel value="mas"><div class="mas">
+            <template v-if="idea"><h2 class="lema">Explicación de {{ curso }}.º</h2><p v-if="fuera" class="nota">Esta actividad está pensada sobre todo para {{ ficha.curso }}.</p><p v-for="p in idea" :key="p">{{ p }}</p></template>
+            <slot name="mas" :curso="curso" />
+            <template v-for="[t, p] in detalles" :key="t"><h2>{{ t }}</h2><p>{{ p }}</p></template>
+          </div></TabPanel>
           <TabPanel value="misiones"><Misiones ref="panel" :lista="misiones" /></TabPanel>
-          <TabPanel v-if="$slots.mas" value="mas"><div class="mas"><slot name="mas" /></div></TabPanel>
         </TabPanels>
       </Tabs>
     </aside>

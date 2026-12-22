@@ -47,7 +47,7 @@ function sube(ev) { const v = vuelo.value; vuelo.value = null; sobre.value = nul
 .ficha[aria-pressed="true"] { border-color: var(--p-primary-color); background: var(--p-primary-50); }
 .ficha.vuela { position: relative; z-index: 5; pointer-events: none; }
 .aviso { min-height: 52px; } .fin { display: flex; align-items: center; gap: 14px; font-weight: 700; }
-.cajas { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.cajas { display: grid; grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); gap: 12px; }
 .caja { min-height: 170px; padding: 12px; background: color-mix(in srgb, var(--c) 9%, #fff); border: 2px solid var(--c); border-top-width: 12px; border-radius: 6px; cursor: pointer; }
 .caja.sobre { background: color-mix(in srgb, var(--c) 28%, #fff); } .caja strong, .caja small { display: block; } .caja small { color: var(--p-surface-600); }
 .caja ul { list-style: none; padding: 0; margin-top: 8px; } .caja li { padding: 2px 0; }
