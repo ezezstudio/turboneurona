@@ -71,6 +71,7 @@ function sube() { pincel = null; asa = null; }
 <template>
   <Simulador titulo="Área y perímetro" pestana="Medidas" :misiones="MISIONES" :estado="() => ({ modo: E.modo, base: E.base, punta: E.punta, ...m })">
     <template #titular><Opciones v-model="E.modo" :opciones="MODOS" etiqueta="Figura" /></template>
+    <p class="totales" aria-live="polite"><span><i class="muestra a"></i>Área total: <strong>{{ numero(m.area, 1) }} cm²</strong></span><span><i class="muestra p"></i>Perímetro: <strong>{{ numero(m.perimetro, 1) }} cm</strong></span></p>
 
     <svg ref="svg" class="tablero" :class="E.modo" :viewBox="`0 0 ${COLS} ${FILAS}`" role="img" :aria-label="`Figura de ${numero(m.area, 1)} cuadrados de área y ${numero(m.perimetro, 1)} centímetros de perímetro`"
       @pointerdown="baja" @pointermove="mueve" @pointerup="sube" @pointercancel="sube">
@@ -124,6 +125,9 @@ function sube() { pincel = null; asa = null; }
 </template>
 
 <style scoped>
+.totales { display: flex; flex-wrap: wrap; gap: 6px 32px; margin-bottom: 12px; font-size: 1.25rem; }
+.totales span { display: flex; align-items: center; gap: 9px; } .totales strong { font-size: 1.5rem; }
+.totales .muestra { width: 24px; height: 24px; } .totales .muestra.p { border-width: 4px; }
 .tablero { display: block; width: 100%; max-height: 62vh; border: 1px solid var(--p-surface-300); border-radius: 6px; touch-action: none; user-select: none; }
 .tablero.libre { cursor: cell; }
 .rejilla { stroke: #d5dde8; stroke-width: .025; }
