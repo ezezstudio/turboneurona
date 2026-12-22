@@ -129,7 +129,21 @@ const COSTAS = feature(mapa, mapa.objects.land).features
   .filter(([borde]) => {
     const lats = borde.map(p => p[1]);
     return Math.max(...lats) - Math.min(...lats) > 4 || !borde.some((p, i) => i && Math.abs(p[0] - borde[i - 1][0]) > 180);
+  })
+  .flatMap(partida);
+/* Una tierra que cruza los 180° (Siberia) se dibuja entera a cada lado del mapa */
+function partida(poligono) {
+  let cruza = false;
+  const entera = poligono.map(borde => {
+    let suma = 0;
+    return borde.map(([x, y], i) => {
+      if (i && Math.abs(y) < 85) { const d = x - borde[i - 1][0]; if (d > 180) { suma -= 360; cruza = true; } else if (d < -180) { suma += 360; cruza = true; } }
+      return [x + suma, y];
+    });
   });
+  if (!cruza) return [poligono];
+  return [-360, 0, 360].map(m => entera.map(b => b.map(([x, y]) => [x + m, y]))).filter(p => p[0].some(q => q[0] > -180 && q[0] < 180));
+}
 
 /* Zonas secas: [longitud, latitud, radio en longitud, radio en latitud] */
 const DESIERTOS = [
@@ -260,4 +274,4 @@ function pinta(ctx, x, y, r, tex, { n, s, giro = 0, noche = 0.13 }) {
   ctx.drawImage(c, x - r, y - r, 2 * r, 2 * r);
 }
 
-export { pinta, textura, base, superficie, punto, cruz, unitario, G2R };
+export { pinta, textura, base, superficie, punto, cruz, unitario, G2R, COSTAS };

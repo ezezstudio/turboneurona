@@ -4,7 +4,11 @@
 const FICHAS = import.meta.glob('./*/index.js', { eager: true, import: 'default' });
 
 export const MATERIAS = [
-  ['Ciencias de la naturaleza', ['sistema-solar', 'estaciones', 'luna', 'agua', 'ecosistema', 'corazon', 'circuitos']],
+  ['La Tierra y el universo', [
+    'sistema-solar', 'estaciones', 'luna', 'gravedad', 'husos', 'tesoro', 'capas', 'placas', 'rocas',
+    'agua', 'estacion', 'climas', 'climograma', 'zonas', 'rio', 'relieve']],
+  ['Seres vivos y cuerpo humano', ['ecosistema', 'corazon']],
+  ['Materia y energía', ['circuitos']],
   ['Matemáticas', [
     'fracciones', 'recta', 'porcentajes', 'negativos', 'multiplicar', 'division', 'primos', 'balanza',
     'area', 'angulos', 'pi', 'cuerpos', 'volumen', 'simetria', 'coordenadas', 'escalas',
