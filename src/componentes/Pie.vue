@@ -20,9 +20,7 @@ const guias = computed(() => (nivel ? [nivel] : NIVELES));
       <router-link :to="direccion('privacidad')">Privacidad y seguridad</router-link>
     </nav>
     <p>Gratis, sin anuncios, sin cookies y sin registrar datos de nadie.</p>
-    <p>
-      Hecho por {{ sitio.autor }}. Puedes usarlo y compartirlo gratis, sin fines comerciales y diciendo de quién es.
-    </p>
+    <p>Puedes usarlo y compartirlo gratis, sin fines comerciales y diciendo que es de {{ sitio.nombre }}.</p>
     <a v-if="sitio.estudio" :href="sitio.estudio" class="estudio"><LogoEzEz /></a>
   </footer>
 </template>

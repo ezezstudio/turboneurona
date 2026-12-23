@@ -7,7 +7,7 @@ export default {
   /* Dirección completa donde se publica, por ejemplo 'https://midominio.es' o 'https://usuario.github.io/repositorio' */
   url: 'https://turboneurona.es',
   /* Dirección del repositorio, por ejemplo 'https://github.com/usuario/repositorio' */
-  repositorio: 'https://github.com/cfr1983/turboneurona',
+  repositorio: 'https://github.com/ezezstudio/turboneurona',
   /* Web de Ez Ez Studio: su logo sale en el pie y enlaza aquí. Vacía, el logo no sale. */
   estudio: 'https://www.ezezstudio.com',
   /* true si el servidor cuenta cuántas veces se abre cada página, sin apuntar la IP ni el navegador.
@@ -18,5 +18,5 @@ export default {
   recibeAvisos: false,
   /* A quién hay que mencionar al reutilizar la web. Si cambia, cámbialo también en LICENSE.md
      (primera línea) y en el apartado «Licencia» de README.md: un test avisa si no coinciden. */
-  autor: 'Carlos (cfr1983)',
+  autor: 'Ez Ez Studio',
 };

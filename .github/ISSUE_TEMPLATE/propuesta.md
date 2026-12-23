@@ -1,7 +1,7 @@
 ---
 name: Proponer un simulador
 about: Un tema que falta o que se podría contar mejor
-labels: propuesta
+labels: enhancement
 ---
 
 **Tema, nivel y curso:**

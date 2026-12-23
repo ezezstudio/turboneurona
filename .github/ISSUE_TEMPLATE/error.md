@@ -1,7 +1,7 @@
 ---
 name: Algo no va bien
 about: Un dato equivocado, una explicación confusa o algo que no funciona
-labels: error
+labels: bug
 ---
 
 <!-- Lo que escribas aquí es público. No pongas datos personales. -->

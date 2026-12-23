@@ -2,7 +2,7 @@
   "name": "turboneurona",
   "description": "Simuladores interactivos y gratuitos de Primaria, ESO y Bachillerato",
   "homepage": "https://turboneurona.es",
-  "repository": "github:cfr1983/turboneurona",
+  "repository": "github:ezezstudio/turboneurona",
   "license": "SEE LICENSE IN LICENSE.md",
   "private": true,
   "version": "0.2.0",

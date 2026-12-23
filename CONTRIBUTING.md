@@ -2,8 +2,8 @@
 
 Gracias por querer mejorar Turboneurona. No hace falta ser programador: un dato corregido o una frase más clara también ayudan.
 
-- **¿Has visto un error?** [Abre una incidencia](https://github.com/cfr1983/turboneurona/issues/new?template=error.md) con la dirección de la página.
-- **¿Echas en falta un tema?** [Abre una propuesta](https://github.com/cfr1983/turboneurona/issues/new?template=propuesta.md) antes de programarlo, para no hacerlo dos veces.
+- **¿Has visto un error?** [Abre una incidencia](https://github.com/ezezstudio/turboneurona/issues/new?template=error.md) con la dirección de la página.
+- **¿Echas en falta un tema?** [Abre una propuesta](https://github.com/ezezstudio/turboneurona/issues/new?template=propuesta.md) antes de programarlo, para no hacerlo dos veces.
 - **¿Quieres cambiar algo?** Haz un pull request. Son bienvenidos.
 
 Trata a los demás como te gustaría que trataran a tus alumnos: aquí nadie molesta por no saber.
@@ -97,7 +97,7 @@ Se puede hacer una página propia con Vue: un juego, algo en 3D o una animación
 
 ## Enviar el cambio
 
-1. Haz un [fork](https://github.com/cfr1983/turboneurona/fork) y una rama con un nombre que diga qué cambia.
+1. Haz un [fork](https://github.com/ezezstudio/turboneurona/fork) y una rama con un nombre que diga qué cambia.
 2. Un pull request, un tema. Es más fácil de revisar.
 3. Rellena la plantilla. Si cambia algo que se ve, añade capturas.
 4. Los tests se pasan solos. Si fallan, no pasa nada: se arregla y se vuelve a enviar.

@@ -1,4 +1,4 @@
-Required Notice: Copyright Carlos (cfr1983)
+Required Notice: Copyright Ez Ez Studio
 Required Notice: Turboneurona, https://turboneurona.es
 Required Notice: El logo de Ez Ez Studio (src/componentes/LogoEzEz.vue) no está incluido en esta licencia ni en la de los textos y dibujos.
 

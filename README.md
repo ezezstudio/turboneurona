@@ -21,7 +21,7 @@ No usa cookies, no registra datos de nadie y no se conecta a otros servidores. L
 Hace falta [Node](https://nodejs.org) 22.12 o posterior.
 
 ```sh
-git clone https://github.com/cfr1983/turboneurona.git
+git clone https://github.com/ezezstudio/turboneurona.git
 cd turboneurona
 npm install
 npm run dev          # para trabajar: se actualiza sola al guardar
@@ -109,7 +109,7 @@ Está en [GUIA-DE-ESTILO.md](GUIA-DE-ESTILO.md): piezas, botones, colores, letra
 
 ## Licencia
 
-El conocimiento de esta web es gratuito y tiene que seguir siéndolo. Puedes usarla, cambiarla y compartirla **sin fines comerciales** y **mencionando a su autor, Carlos (cfr1983), y la web, turboneurona.es**.
+El conocimiento de esta web es gratuito y tiene que seguir siéndolo. Puedes usarla, cambiarla y compartirla **sin fines comerciales** y **mencionando a su autor, Ez Ez Studio, y la web, turboneurona.es**.
 
 | Qué | Licencia |
 | --- | --- |

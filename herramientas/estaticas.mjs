@@ -127,7 +127,7 @@ function datosDe(pagina, { sitio, nivelDe, canonicaDe, PAGINAS }) {
     educationalLevel: `${pagina.ficha.curso} de ${nivel}`,
     about: pagina.materia.nombre,
     isAccessibleForFree: true,
-    author: { '@type': 'Person', name: sitio.autor },
+    author: { '@type': 'Organization', name: sitio.autor },
   };
   if (!url) return [recurso];
   const camino = [
