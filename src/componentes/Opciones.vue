@@ -7,9 +7,24 @@ const modelo = defineModel();
 </script>
 
 <template>
-  <SelectButton v-model="modelo" class="opciones" :options="opciones" option-label="nombre" option-value="id" :allow-empty="false" :aria-label="etiqueta">
-    <template #option="{ option }"><span v-if="option.hecho" class="pi pi-check hecho" aria-label="hecho"></span>{{ option.nombre }}</template>
+  <SelectButton
+    v-model="modelo"
+    class="opciones"
+    :options="opciones"
+    option-label="nombre"
+    option-value="id"
+    :allow-empty="false"
+    :aria-label="etiqueta"
+  >
+    <template #option="{ option }"
+      ><span v-if="option.hecho" class="pi pi-check hecho" aria-label="hecho"></span>{{ option.nombre }}</template
+    >
   </SelectButton>
 </template>
 
-<style scoped>.hecho { margin-right: 6px; color: #15803d; }</style>
+<style scoped>
+.hecho {
+  margin-right: 6px;
+  color: #15803d;
+}
+</style>

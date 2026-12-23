@@ -1,0 +1,273 @@
+# primaria
+## Ciencias de la Naturaleza
+1.º y 2.º | A. Cultura científica: la vida, el cuerpo, la materia y las fuerzas | animales partes-planta cuerpo dia-sano materiales sombras
+1.º y 2.º | B. Tecnología y digitalización | barrio robot | «robot» está pensado para 4.º a 6.º, pero sus primeros retos sirven aquí.
+3.º y 4.º | A. Cultura científica | animales planta polinizacion clave adaptaciones ecosistema estados mezclas rocas esqueleto sentidos plato dia-sano fuerzas
+3.º y 4.º | B. Tecnología y digitalización | robot palancas reciclaje
+5.º y 6.º | A. Cultura científica: seres vivos, cuerpo humano, materia y energía | redes fotosintesis microscopio clave ecosistema corazon digestion reaccion plato nacimiento flota mezclas fuerzas palancas circuitos conductores imanes espejos colores sonido calor energia invernadero huella avion
+5.º y 6.º | B. Tecnología y digitalización | robot engranajes binarios secretos internet
+## Ciencias Sociales
+1.º y 2.º | A. Sociedades y territorios: el entorno, el tiempo y las normas | barrio trafico calendario cuento sombras
+3.º y 4.º | A. Sociedades y territorios: la Tierra, el tiempo atmosférico, Madrid y el pasado | madrid sistema-solar estaciones luna agua estacion rocas mapa mesa tiempo excavacion trafico
+5.º y 6.º | A. Sociedades y territorios: universo, climas, relieve, historia e instituciones | sistema-solar gravedad husos tesoro capas placas climas climograma zonas rio relieve tiempo romana medieval mapa piramide instituciones elecciones presupuesto huella
+## Matemáticas
+1.º y 2.º | A. Números y operaciones | contar sumas tablas monedas
+1.º y 2.º | B. Medida | medir hora monedas calendario
+1.º y 2.º | C. Geometría | figuras barrio
+1.º y 2.º | D. Álgebra (patrones) | series
+1.º y 2.º | E. Estadística y probabilidad | pictograma posible
+3.º y 4.º | A. Números y operaciones | contar tablas multiplicar division recta fracciones romanos tienda
+3.º y 4.º | B. Medida | medir hora reloj unidades area
+3.º y 4.º | C. Geometría | figuras angulos simetria coordenadas area
+3.º y 4.º | D. Álgebra | series
+3.º y 4.º | E. Estadística y probabilidad | pictograma posible media
+5.º y 6.º | A. Números y operaciones | fracciones recta porcentajes negativos primos cuadrados orden-operaciones recetas tienda
+5.º y 6.º | B. Medida | unidades area volumen angulos escalas
+5.º y 6.º | C. Geometría | cuerpos volumen pi simetria coordenadas escalas
+5.º y 6.º | D. Álgebra | balanza
+5.º y 6.º | E. Estadística y probabilidad | media probabilidad
+todos | F. Actitudes y aprendizaje | | Se trabaja en las misiones de todos los simuladores: probar, equivocarse y volver a intentarlo.
+## Lengua Castellana y Literatura
+1.º y 2.º | B. Comunicación y D. Reflexión sobre la lengua | silabas letras concordancia frases cuento
+3.º y 4.º | B. Comunicación y D. Reflexión sobre la lengua | letras concordancia oraciones conjugar palabras tildes sinonimos
+5.º y 6.º | B. Comunicación y D. Reflexión sobre la lengua | oraciones conjugar palabras tildes coma detective hecho
+todos | A. Las lenguas y sus hablantes | mapa | La diversidad de lenguas se ve con detalle en ESO («Las lenguas de España»).
+todos | C. Educación literaria | cuento historias poesia | Leer cuentos y libros enteros no se puede sustituir por un simulador.
+## Lengua Extranjera: Inglés
+1.º y 2.º | A. Comunicación y D. Contenidos sintáctico-discursivos | ingles-lugar
+3.º a 6.º | A. Comunicación y D. Contenidos sintáctico-discursivos | ingles-frases
+todos | B. Plurilingüismo y C. Interculturalidad | | Hablar con otras personas y conocer sus costumbres pide clase, viajes y lecturas.
+## Educación Artística
+1.º a 6.º | I. Música y danza | instrumentos melodia ritmos | El canto y la danza se hacen con la voz y el cuerpo.
+1.º a 6.º | II. Educación plástica y visual | colores simetria perspectiva | Pintar y modelar necesita materiales de verdad.
+## Educación Física
+1.º a 6.º | A. Vida activa y saludable | dia-sano plato corazon
+1.º a 6.º | B a F. Actividad física, juego, emociones y entorno | trafico | Es práctica: solo la seguridad al ir en bici o andando tiene simulador.
+## Educación en Valores Cívicos y Éticos
+5.º y 6.º | A. Conocimiento y autonomía personal | convivencia internet
+5.º y 6.º | B. Sociedad, justicia y democracia | instituciones elecciones convivencia
+5.º y 6.º | C. Cuidado del medio ambiente | huella reciclaje
+## Segunda lengua extranjera, y Tecnología y robótica (propuestas del centro)
+5.º y 6.º | Segunda lengua extranjera | | El decreto la deja a cada centro. No hay simulador.
+todos | Pensamiento computacional, mecánica y electricidad | robot engranajes palancas circuitos binarios
+todos | Inteligencia artificial, internet de las cosas y realidad virtual | internet | Sin simulador propio: en Primaria se trabaja con equipos de verdad.
+# eso
+## Biología y Geología
+1.º | Rocas, minerales y procesos | ciclo-rocas
+1.º | La célula y los seres vivos | celula reinos
+1.º | Ecología y sostenibilidad | depredadores atmosfera
+3.º | B. Geología | epicentro
+3.º | C. Cuerpo humano | nutricion glucosa ciclo-menstrual
+3.º | D. Salud y enfermedad | epidemia
+3.º | E. Hábitos saludables | ciclo-menstrual pulso | La educación afectiva y sexual pide conversación con personas adultas.
+4.º | B. La célula | mitosis
+4.º | C. Genética y evolución | proteina mendel seleccion
+4.º | D. Geología | epicentro cortes
+4.º | E. La Tierra en el universo | habitable
+todos | A. Proyecto científico | pendulo | Las misiones piden cambiar una variable y comprobar.
+## Física y Química
+2.º | A. Destrezas científicas | pendulo densidad
+2.º | B. La materia | densidad atomo
+2.º | C. El cambio | | Los cambios físicos y químicos se explican en «Ajustar reacciones», que empieza en 3.º.
+2.º | D. La interacción | movimiento hooke
+2.º | E. La energía | montana-rusa equilibrio-termico ondas
+3.º | B. La materia | gases atomo tabla-periodica disoluciones formulacion
+3.º | C. El cambio | ajuste colisiones
+3.º | D. La interacción | movimiento hooke gravitacion cargas
+3.º | E. La energía | ohm montana-rusa
+4.º | B. La materia | gases disoluciones tabla-periodica enlace mol formulacion
+4.º | C. El cambio | ajuste colisiones mol
+4.º | D. La interacción | movimiento suma-fuerzas plano-inclinado gravitacion presion
+4.º | E. La energía | montana-rusa equilibrio-termico ondas
+## Matemáticas
+1.º | A. Números y operaciones | enteros divisores fracciones potencias proporcion
+1.º | B y C. Medida y geometría | poligonos pitagoras
+1.º | D. Álgebra | ecuaciones
+1.º | E. Estadística | azar
+2.º | A. Números y operaciones | potencias fracciones proporcion
+2.º | B y C. Medida y geometría | pitagoras semejanza volumenes movimientos
+2.º | D. Álgebra | ecuaciones identidades sistemas rectas
+2.º | E. Estadística | dispersion azar
+3.º | A. Números y operaciones | potencias interes
+3.º | B y C. Medida y geometría | pitagoras semejanza volumenes movimientos
+3.º | D. Álgebra | sucesiones ecuaciones identidades sistemas rectas parabola
+3.º | E. Estadística | dispersion azar
+4.º A y B | A. Números y operaciones | interes combinatoria
+4.º A y B | B y C. Medida y geometría | trigonometria rectas
+4.º A y B | D. Álgebra | sistemas parabola familias-funciones | La derivada de 4.º B se ve en Bachillerato («La derivada»).
+4.º A y B | E. Estadística | dispersion correlacion combinatoria
+## Geografía e Historia
+1.º | A. Geografía física y B. Retos | climas-mundo atmosfera
+1.º | C. Prehistoria y Edad Antigua | evolucion-humana civilizaciones atenas roma
+2.º | A. Demografía y urbanismo | demografia
+2.º | C. Edad Media y Edad Moderna | feudo arte-medieval viajes
+3.º | A. Actividades económicas | sectores
+3.º | C. Del Antiguo Régimen a la Primera Guerra Mundial | estados-generales fabrica guerra-1914
+3.º | D. España: de los Borbones a 1898 | siglo-xix
+4.º | A. De la Primera Guerra Mundial a la caída del bloque comunista | crac bloques
+4.º | B. España, de Alfonso XIII a hoy | espana-xx
+4.º | C. Geopolítica y globalización | bloques union-europea
+todos | Sociedades y territorios, y compromiso cívico | ley atenas estados-generales union-europea
+todos | La violencia contra los demás y contra uno mismo (Decreto 59/2024) | | Sin simulador a propósito: es un tema delicado que tiene que tratarse con el profesorado y el equipo de orientación.
+## Lengua Castellana y Literatura
+1.º a 4.º | A. Las lenguas y sus hablantes | lenguas
+1.º a 4.º | B. Comunicación | funciones-lenguaje conectores diacriticas | Hablar en público y redactar necesitan a alguien que escuche o lea.
+1.º a 4.º | C. Educación literaria | metrica recursos literatura
+1.º a 4.º | D. Reflexión sobre la lengua | categorias morfologia sintaxis compuestas
+## Lengua Extranjera (inglés) y Segunda Lengua Extranjera
+1.º a 4.º | C. Comunicación: estructuras | tenses conditionals
+1.º a 4.º | A. Plurilingüismo y B. Interculturalidad | etimologias | Conversación, escucha y cultura: en clase.
+1.º a 4.º | Alemán, francés, italiano y portugués | | Sin simulador. Son optativas y harían falta contenidos propios para cada una.
+## Tecnología y Digitalización, Tecnología y Digitalización de 4.º
+2.º | A. Resolución de problemas: estructuras, mecanismos y electricidad | estructuras transmision ohm
+2.º y 3.º | B. Comunicación y difusión de ideas | vistas
+2.º y 3.º | C. Pensamiento computacional y robótica | tortuga termostato
+2.º y 3.º | D. Digitalización del entorno personal | enganos paquetes pixeles
+3.º | A. Electrónica básica | transistor ohm
+4.º | Tecnología: electrónica, control y vivienda sostenible | transistor puertas termostato casa-solar
+4.º | Digitalización: dispositivos, seguridad y ciudadanía digital | paquetes pixeles enganos
+## Ciencias de la Computación (optativa)
+1.º y 2.º | A. Pensamiento computacional y B. Programación | tortuga ordenar
+1.º y 2.º | C. Computadores y D. Redes | pixeles paquetes
+## Educación Plástica, Visual y Audiovisual, y Expresión Artística
+1.º y 2.º | A. Patrimonio | arte-medieval
+1.º y 2.º | B. Elementos del lenguaje visual | armonias compas
+1.º y 2.º | D. Imagen y comunicación visual | pixeles
+4.º | Expresión Artística: técnicas, diseño y fotografía | armonias | Grabado, pintura y fotografía se hacen con las manos. La exposición fotográfica está en Bachillerato.
+## Música
+1.º, 3.º y 4.º | A. Escucha y percepción | acordes timbre
+1.º, 3.º y 4.º | B. Interpretación y C. Contextos | acordes | Tocar y cantar en grupo no se puede simular.
+## Educación Física
+1.º a 4.º | A y B. Vida activa y gestión de la actividad física | pulso
+1.º a 4.º | C a F. Situaciones motrices, emociones, cultura y entorno | | Es práctica física.
+## Economía y Emprendimiento, y Formación y Orientación Personal y Profesional
+4.º | Economía y Emprendimiento | negocio prestamo interes
+4.º | FOPP: conocimiento personal, orientación y búsqueda de empleo | nomina | Conocerse y elegir un camino pide orientación personal.
+## Latín y Cultura Clásica
+4.º | Latín: lengua, plurilingüismo y traducción | declinaciones etimologias
+3.º y 4.º | Cultura Clásica: mitología, sociedad y pervivencia | mitos etimologias atenas roma
+## Educación en Valores Cívicos y Éticos, y Filosofía
+2.º | Valores Cívicos y Éticos | dilemas enganos
+4.º | Filosofía (optativa) | dilemas
+## Ciclos de Grado Básico
+1.º y 2.º | Ciencias Aplicadas y Comunicación y Ciencias Sociales | proporcion fracciones potencias movimiento celula sintaxis | Sus contenidos son una selección de los de 1.º a 4.º: sirven los mismos simuladores.
+# bachillerato
+## Matemáticas I y II
+1.º | A. Números y operaciones | complejos vectores
+1.º | B. Medida: límites y derivadas | limites derivada
+1.º | C. Geometría | vectores conicas
+1.º | D. Álgebra y funciones | ondas-trigonometricas
+1.º | E. Estadística | bayes
+2.º | A. Números: matrices | matrices
+2.º | B. Medida: integrales y derivadas | integral optimizacion derivada
+2.º | C. Geometría en el espacio | planos vectores
+2.º | D. Álgebra | planos matrices
+2.º | E. Estadística | bayes normal binomial
+## Matemáticas Aplicadas a las Ciencias Sociales I y II
+1.º | Números, límites y álgebra | limites programacion-lineal inversion
+1.º | Estadística | binomial bayes
+2.º | Matrices, integral y programación lineal | matrices integral programacion-lineal optimizacion
+2.º | Estadística e inferencia | normal binomial confianza
+## Matemáticas Generales
+1.º | A a E. Conteo, finanzas, grafos, funciones y estadística | grafos programacion-lineal bayes binomial inversion
+## Física y Química
+1.º | A. Enlace químico y estructura de la materia | configuracion
+1.º | B. Reacciones químicas | limitante gases-ideales hess
+1.º | C. Química orgánica | organica
+1.º | D. Cinemática | tiro circular
+1.º | E. Estática y dinámica | atwood choques
+1.º | F. Energía | hess choques
+## Física
+2.º | A. Campo gravitatorio | kepler
+2.º | B. Campo electromagnético | campo-electrico lorentz induccion
+2.º | C. Vibraciones y ondas | mas doble-rendija snell lentes
+2.º | D. Física relativista, cuántica, nuclear y de partículas | relatividad fotoelectrico desintegracion bohr
+## Química
+2.º | A. Enlace químico y estructura de la materia | bohr configuracion geometria-molecular
+2.º | B. Reacciones químicas | hess cinetica le-chatelier valoracion pila
+2.º | C. Química orgánica | isomeria
+## Biología, Geología y Ciencias Ambientales
+1.º | B. Ecología y sostenibilidad | flujo-energia
+1.º | C. Historia de la Tierra y la vida | datacion
+1.º | D. Dinámica y composición terrestres | wilson
+1.º | E. Fisiología animal | potencial
+1.º | F. Fisiología vegetal | savia
+1.º | G. Microorganismos y formas acelulares | inmunidad
+## Biología
+2.º | A. Biomoléculas y C. Biología celular | osmosis enzimas
+2.º | B. Genética molecular | mutaciones
+2.º | D. Metabolismo | enzimas respiracion
+2.º | E. Biotecnología | pcr
+2.º | F. Inmunología | inmunidad
+## Geología y Ciencias Ambientales
+2.º | B. Tectónica de placas y geodinámica interna | wilson deformaciones
+2.º | C a F. Procesos externos, minerales, rocas y capas fluidas | rios datacion | Reconocer minerales y rocas se hace con muestras en la mano.
+2.º | G. Recursos minerales y energéticos | flujo-energia
+## Ciencias Generales
+2.º | B. Un universo de materia y energía | bohr carnot
+2.º | C. El sistema Tierra | wilson datacion
+2.º | D. Biología para el siglo XXI | pcr inmunidad mutaciones
+2.º | E. Las fuerzas que nos mueven | tiro induccion
+## Tecnología e Ingeniería I y II
+1.º y 2.º | B. Materiales y fabricación | traccion
+1.º y 2.º | C. Sistemas mecánicos | carnot atwood
+1.º y 2.º | D. Sistemas eléctricos y electrónicos | rlc karnaugh
+1.º y 2.º | F. Sistemas automáticos | pid
+1.º y 2.º | A, E y G. Proyectos, informática y sostenibilidad | carnot | Los proyectos se hacen en el taller.
+## Dibujo Técnico, y Dibujo Técnico Aplicado
+1.º y 2.º | A. Fundamentos geométricos | tangencias conicas
+1.º y 2.º | B. Geometría proyectiva | diedrico axonometria perspectiva-conica
+1.º y 2.º | C. Normalización y D. Sistemas CAD | axonometria | Las normas y el CAD se practican con su propio programa.
+## Economía, Emprendimiento y Empresa
+1.º | Economía: A. Decisiones económicas y B. Microeconomía | frontera oferta-demanda elasticidad umbral
+1.º | Economía: C. Macroeconomía, D. Políticas y E. Retos | politica-economica
+1.º | Economía, Emprendimiento y Actividad Empresarial | oferta-demanda umbral
+2.º | Empresa y Diseño de Modelos de Negocio | umbral inversion
+## Geografía
+2.º | B. España, Europa y la globalización | piramides
+2.º | C. El medio físico de España | rios
+2.º | D. La ordenación del territorio | piramides plano-urbano
+## Historia del Mundo Contemporáneo
+1.º | A. Crisis del Antiguo Régimen y B. Economía | revoluciones
+1.º | C. El mundo entre dos guerras | revoluciones
+1.º | D. La Guerra Fría y E. El mundo desde los 90 | misiles independencias
+## Historia de España
+2.º | A. De la Prehistoria a los primeros Borbones | | Los hitos anteriores a 1700 están en ESO: «De la aldea al Imperio» y «La era de los descubrimientos».
+2.º | B. El siglo XIX español | constituciones turno
+2.º | C. De la crisis del 98 al fin de la dictadura | constituciones
+2.º | D. Transición y democracia | transicion constituciones
+## Historia del Arte, Fundamentos Artísticos y Movimientos Culturales
+2.º | Raíces clásicas y arte medieval | ordenes estilos
+2.º | Edad Moderna, siglo XIX y vanguardias | estilos
+## Filosofía e Historia de la Filosofía
+1.º | A. La filosofía y el ser humano, y B. Conocimiento y realidad | logica falacias
+1.º | C. Acción y creación | etica contrato
+2.º | Historia de la Filosofía: de Grecia a la posmodernidad | filosofos etica
+## Lengua Castellana y Literatura
+1.º y 2.º | A. Las lenguas y sus hablantes | | Las variedades del español se trabajan en ESO («Las lenguas de España») y con textos.
+1.º y 2.º | B. Comunicación | textos
+1.º y 2.º | C. Educación literaria | literatura
+1.º y 2.º | D. Reflexión sobre la lengua | sintaxis morfologia
+## Literatura Universal y Literatura Dramática
+1.º | Literatura Universal | universal
+2.º | Literatura Dramática | | Se lee, se comenta y se representa.
+## Latín y Griego
+1.º y 2.º | Latín: texto, traducción y plurilingüismo | latin evolucion
+1.º y 2.º | Griego: texto, traducción y plurilingüismo | griego
+1.º y 2.º | Educación literaria y legado | ordenes evolucion
+## Lengua Extranjera (inglés)
+1.º y 2.º | C. Comunicación: estructuras | transformations
+1.º y 2.º | A. Plurilingüismo y B. Interculturalidad | | Conversación, escucha y cultura: en clase.
+## Análisis Musical, Lenguaje y Práctica Musical, e Historia de la Música y de la Danza
+1.º y 2.º | Elementos, forma y lenguaje musical | cadencias
+1.º y 2.º | Géneros, estilos e historia | historia-musica
+## Artes plásticas, imagen y diseño
+1.º | Cultura Audiovisual | exposicion
+1.º y 2.º | Dibujo Artístico | claroscuro reticula
+2.º | Diseño | reticula
+1.º y 2.º | Volumen, Técnicas de Expresión Gráfico-plástica y Proyectos Artísticos | claroscuro | Son materias de taller.
+## Artes Escénicas, y Coro y Técnica Vocal
+1.º y 2.º | Todos los bloques | | Son de interpretación: voz, cuerpo y escenario.
+## Educación Física
+1.º | A y B. Vida activa y planificación | entrenamiento
+1.º | C a F. Situaciones motrices, emociones, cultura y entorno | | Es práctica física.

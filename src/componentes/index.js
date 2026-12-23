@@ -11,5 +11,21 @@ import Respuesta from './Respuesta.vue';
 import Simulador from './Simulador.vue';
 import Tablero from './Tablero.vue';
 
-const PIEZAS = { Button, Clasifica, Climograma, Datos, Deslizador, Escena, Opciones, Paso, Respuesta, Simulador, Tablero };
-export const piezas = { install(app) { for (const [nombre, pieza] of Object.entries(PIEZAS)) app.component(nombre, pieza); } };
+const PIEZAS = {
+  Button,
+  Clasifica,
+  Climograma,
+  Datos,
+  Deslizador,
+  Escena,
+  Opciones,
+  Paso,
+  Respuesta,
+  Simulador,
+  Tablero,
+};
+export const piezas = {
+  install(app) {
+    for (const [nombre, pieza] of Object.entries(PIEZAS)) app.component(nombre, pieza);
+  },
+};

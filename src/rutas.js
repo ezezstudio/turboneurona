@@ -1,24 +1,114 @@
-import { shallowReactive } from 'vue';
-import { createRouter, createWebHashHistory } from 'vue-router';
-import { SIMULADORES } from './simuladores/catalogo.js';
+/* Qué se enseña en cada dirección. La lista de páginas está en paginas.js. */
+import { h, shallowReactive } from 'vue';
+import { createRouter, createWebHashHistory, createWebHistory } from 'vue-router';
+import { PAGINAS, canonicaDe, direccion, tituloDe } from './paginas.js';
+import { cargaSimulador } from './simuladores/catalogo.js';
+import Inicio from './paginas/Inicio.vue';
 import Portada from './paginas/Portada.vue';
 
-/* Rutas con # para que funcione en cualquier alojamiento y sin servidor. */
+/* La carpeta en la que está publicada la web, que no tiene por qué ser la raíz del dominio.
+   Se deduce de dónde está el script principal, que siempre va en assets/. */
+const guion = document.querySelector('script[src*="/assets/index-"]')?.src;
+const base = guion ? new URL('..', guion).pathname : '/';
+
+/* Con doble clic no hay servidor, y la dirección va detrás de una # */
+const sinServidor = location.protocol === 'file:';
+
+/* Cada simulador se descarga al abrirlo */
+async function componenteDe(id) {
+  const { pagina, lab, taller } = await cargaSimulador(id);
+  if (pagina) return pagina();
+  if (lab) {
+    const { default: Laboratorio } = await import('./componentes/Laboratorio.vue');
+    return { render: () => h(Laboratorio, { lab }) };
+  }
+  const { default: Taller } = await import('./componentes/Taller.vue');
+  return { render: () => h(Taller, { taller }) };
+}
+const VISTAS = {
+  inicio: () => ({ component: Inicio }),
+  /* Las materias de un nivel son la misma página con otro filtro: `vista` evita que se vuelva a montar */
+  nivel: p => ({ component: Portada, props: { nivel: p.nivel, materia: 'todas' }, meta: { vista: p.nivel } }),
+  materia: p => ({ component: Portada, props: { nivel: p.nivel, materia: p.materia }, meta: { vista: p.nivel } }),
+  ayuda: p => ({ component: () => import('./paginas/Ayuda.vue'), props: { nivel: p.nivel } }),
+  simulador: p => ({ component: () => componenteDe(p.ficha.id) }),
+  colaborar: () => ({ component: () => import('./paginas/Colaborar.vue') }),
+  privacidad: () => ({ component: () => import('./paginas/Privacidad.vue') }),
+};
+
 export const rutas = createRouter({
-  history: createWebHashHistory(),
+  history: sinServidor ? createWebHashHistory() : createWebHistory(base),
   routes: [
-    { path: '/', component: Portada },
-    ...SIMULADORES.map(s => ({ path: `/${s.id}`, component: s.pagina, meta: { titulo: s.titulo } })),
-    { path: '/:resto(.*)*', redirect: '/' },
+    ...PAGINAS.map(pagina => {
+      const vista = VISTAS[pagina.tipo](pagina);
+      return {
+        ...vista,
+        path: pagina.ruta,
+        meta: { ...vista.meta, pagina, nivel: pagina.nivel, ficha: pagina.ficha },
+      };
+    }),
+    { path: '/:resto(.*)*', redirect: antigua },
   ],
-  scrollBehavior: (a, de, guardado) => a.path === de.path ? false : guardado || { top: 0 },
+  scrollBehavior(a, de, guardado) {
+    if (a.hash) return { el: a.hash };
+    if (de.matched.length && esLaMisma(a, de)) return false;
+    return guardado || { top: 0 };
+  },
 });
 
-/* La portada con los últimos filtros, para volver a ella tal como estaba */
-const guardada = () => { try { return JSON.parse(sessionStorage.getItem('portada')) || {}; } catch { return {}; } };
-export const portada = shallowReactive({ path: '/', query: guardada() });
+/* Direcciones de antes que alguien puede tener guardadas: /luna es ahora /primaria/luna/ */
+function antigua({ path, query }) {
+  const ahora = direccion('primaria', ...path.split('/'));
+  return PAGINAS.some(p => p.ruta === ahora) ? { path: ahora, query } : '/';
+}
+rutas.beforeEach(({ path, query, hash, meta }) => {
+  /* …/#/primaria/luna */
+  if (path === '/' && hash.startsWith('#/')) return hash.slice(1);
+  /* La materia iba detrás de una interrogación */
+  const { materia, ...resto } = query;
+  if (materia && (path === '/' || meta.pagina?.tipo === 'nivel'))
+    return { path: direccion(meta.nivel ?? 'primaria', materia), query: resto };
+  /* Sin la barra del final */
+  if (meta.pagina && path !== meta.pagina.ruta) return { path: meta.pagina.ruta, query };
+});
 
-rutas.afterEach(a => {
-  if (a.path === '/') { portada.query = a.query; try { sessionStorage.setItem('portada', JSON.stringify(a.query)); } catch { /* sin memoria */ } }
-  document.title = a.meta.titulo ? `${a.meta.titulo} · Simuladores de Primaria` : 'Simuladores de Primaria';
+/* Los filtros de una portada cambian la dirección, pero no la página */
+const esLaMisma = (a, de) => a.path === de.path || (!!a.meta.vista && a.meta.vista === de.meta.vista);
+
+/* Con servidor, cada enlace carga la página completa, como en una web normal. Así el registro del servidor cuenta
+   todas las visitas, sin código de estadísticas, y siempre se ve la última versión publicada. */
+rutas.beforeEach((a, de) => {
+  if (sinServidor || !de.matched.length || esLaMisma(a, de)) return;
+  location.assign(rutas.resolve(a.fullPath).href);
+  return false;
+});
+
+/* La cabecera necesita las explicaciones del simulador, para saber qué cursos ofrecer */
+rutas.beforeResolve(async ({ meta }) => {
+  if (meta.ficha) meta.ficha = await cargaSimulador(meta.ficha.id);
+});
+/* La última portada que se ha visto de cada nivel, con sus filtros, para volver a ella tal como estaba */
+const MEMORIA = 'portadas';
+function recuerda() {
+  try {
+    return JSON.parse(sessionStorage.getItem(MEMORIA)) || {};
+  } catch {
+    return {};
+  }
+}
+const vistas = shallowReactive(recuerda());
+export const portada = nivel => vistas[nivel] ?? { path: direccion(nivel) };
+
+rutas.afterEach(({ path, query, meta: { nivel, vista, pagina } }) => {
+  if (vista) {
+    vistas[nivel] = { path, query };
+    try {
+      sessionStorage.setItem(MEMORIA, JSON.stringify(vistas));
+    } catch {
+      /* Hay navegadores que no dejan guardar nada: se vuelve a la portada sin filtros */
+    }
+  }
+  document.title = tituloDe(pagina);
+  document.querySelector('meta[name=description]')?.setAttribute('content', pagina.descripcion);
+  document.querySelector('link[rel=canonical]')?.setAttribute('href', canonicaDe(pagina));
 });

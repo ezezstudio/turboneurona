@@ -6,13 +6,21 @@
 import { onBeforeUnmount, onMounted, ref, watchEffect } from 'vue';
 import { arrastre, lienzo } from '../motor/lienzo.js';
 
-const props = defineProps({ pinta: { type: Function, required: true }, etiqueta: String, agarra: Object, alto: { type: String, default: '330px' } });
+const props = defineProps({
+  pinta: { type: Function, required: true },
+  etiqueta: String,
+  agarra: Object,
+  alto: { type: String, default: '330px' },
+});
 const emit = defineEmits(['pulsa']);
-const canvas = ref(), medida = ref(0);
+const canvas = ref(),
+  medida = ref(0);
 let L;
 
 onMounted(() => {
-  const avisa = () => { medida.value++; };
+  const avisa = () => {
+    medida.value++;
+  };
   L = lienzo(canvas.value, avisa);
   document.fonts.ready.then(avisa);
   if (props.agarra) {
@@ -21,7 +29,9 @@ onMounted(() => {
       mueve: (x, y, dx, dy) => props.agarra.mueve(x, y, dx, dy, L.w, L.h),
     });
   }
-  watchEffect(() => { if (medida.value >= 0 && L.w) props.pinta(L.ctx, L.w, L.h); });
+  watchEffect(() => {
+    if (medida.value >= 0 && L.w) props.pinta(L.ctx, L.w, L.h);
+  });
 });
 onBeforeUnmount(() => L.suelta());
 
@@ -32,5 +42,12 @@ function pulsa(ev) {
 </script>
 
 <template>
-  <canvas ref="canvas" class="lamina" role="img" :aria-label="etiqueta" :style="{ height: alto }" @click="pulsa"></canvas>
+  <canvas
+    ref="canvas"
+    class="lamina"
+    role="img"
+    :aria-label="etiqueta"
+    :style="{ height: alto }"
+    @click="pulsa"
+  ></canvas>
 </template>

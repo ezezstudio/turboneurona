@@ -1,18 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Simuladores de Primaria</title>
-<meta name="description" content="Simuladores interactivos para que niños y niñas de primaria aprendan moviendo las cosas y viendo qué pasa.">
-<link rel="icon" href="./icono.svg" type="image/svg+xml">
-<!-- solo-fuente -->
-<script>/* Abierto con doble clic: aquí está el código, la web lista para usar está en dist/ */
-if (location.protocol === 'file:') location.replace('dist/index.html' + location.hash);</script>
-<!-- /solo-fuente -->
-</head>
-<body>
-<div id="app"></div>
-<script type="module" src="/src/main.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>%NOMBRE%</title>
+    <meta
+      name="description"
+      content="Simuladores interactivos de Primaria, ESO y Bachillerato para aprender moviendo las cosas y viendo qué pasa."
+    />
+    <link rel="icon" href="/icono.svg" type="image/svg+xml" />
+    <!-- solo-fuente -->
+    <script>
+      /* Abierto con doble clic: aquí está el código, la web lista para usar está en dist-local/ */
+      if (location.protocol === 'file:') location.replace('dist-local/index.html' + location.hash);
+    </script>
+    <!-- /solo-fuente -->
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>

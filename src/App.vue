@@ -3,22 +3,56 @@ import { computed } from 'vue';
 import { useRoute } from 'vue-router';
 import Button from 'primevue/button';
 import Opciones from './componentes/Opciones.vue';
-import { CURSOS, useCursoDe } from './motor/curso.js';
+import { comoOpciones, explicados, useCursoDe } from './motor/curso.js';
+import Reportar from './componentes/Reportar.vue';
+import Pie from './componentes/Pie.vue';
 import { portada } from './rutas.js';
-import { SIMULADORES } from './simuladores/catalogo.js';
+import sitio from '../sitio.config.js';
+import { nivelDe } from './simuladores/niveles.js';
 
-const ruta = useRoute(), ficha = computed(() => SIMULADORES.find(s => `/${s.id}` === ruta.path)), curso = useCursoDe(ficha);
+const ruta = useRoute(),
+  ficha = computed(() => ruta.meta.ficha),
+  nivel = computed(() => nivelDe(ruta.meta.nivel)),
+  curso = useCursoDe(ficha);
+const cursos = computed(() => comoOpciones(explicados(ficha.value)));
 </script>
 
 <template>
   <header class="cabecera">
-    <router-link :to="portada" class="marca">Simuladores de Primaria</router-link>
+    <nav aria-label="Dónde estás">
+      <router-link to="/" class="marca">{{ sitio.nombre }}</router-link><template v-if="nivel"
+        ><span class="pi pi-angle-right" aria-hidden="true"></span
+        ><router-link :to="portada(nivel.id)" class="nivel">{{ nivel.nombre }}</router-link></template
+      >
+    </nav>
     <div v-if="ficha" class="derecha">
-      <div class="curso"><span>Curso</span><Opciones v-model="curso" :opciones="CURSOS" etiqueta="Curso de las explicaciones" /></div>
-      <router-link v-slot="{ href, navigate }" :to="portada" custom>
-        <Button as="a" :href="href" label="Ver todos" icon="pi pi-th-large" severity="secondary" text @click="navigate" />
+      <div v-if="cursos.length > 1" class="curso">
+        <span>Curso</span><Opciones v-model="curso" :opciones="cursos" etiqueta="Curso de las explicaciones" />
+      </div>
+      <router-link v-slot="{ href, navigate }" :to="portada(nivel.id)" custom>
+        <Button
+          as="a"
+          :href="href"
+          label="Ver todos"
+          icon="pi pi-th-large"
+          severity="secondary"
+          text
+          @click="navigate"
+        />
       </router-link>
     </div>
+    <router-link v-else-if="nivel" v-slot="{ href, navigate }" to="/" custom
+      ><Button
+        as="a"
+        :href="href"
+        label="Cambiar de nivel"
+        icon="pi pi-sort-alt"
+        severity="secondary"
+        text
+        @click="navigate"
+    /></router-link>
   </header>
-  <router-view />
+  <router-view :key="ruta.meta.vista ?? ruta.path" />
+  <Reportar v-if="ficha" :key="ruta.path" :pagina="ruta.meta.pagina.ruta" :curso="curso" />
+  <Pie :nivel="nivel" />
 </template>

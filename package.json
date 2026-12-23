@@ -1,12 +1,25 @@
 {
-  "name": "simuladores-primaria",
+  "name": "turboneurona",
+  "description": "Simuladores interactivos y gratuitos de Primaria, ESO y Bachillerato",
+  "homepage": "https://turboneurona.es",
+  "repository": "github:cfr1983/turboneurona",
+  "license": "SEE LICENSE IN LICENSE.md",
   "private": true,
   "version": "0.2.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "build:local": "vite build --mode sin-servidor",
+    "preview": "vite preview",
+    "pretest": "vite build --logLevel error && vite build --mode sin-servidor --logLevel error",
+    "test": "node --test --test-reporter=dot \"tests/*.test.mjs\"",
+    "nuevo": "node herramientas/nuevo.mjs",
+    "compartir": "vite build --mode sin-servidor --logLevel error && node herramientas/compartir.mjs",
+    "biblioteca": "node herramientas/biblioteca.mjs",
+    "lista": "node herramientas/lista.mjs",
+    "formato": "prettier --write .",
+    "formato:revisa": "prettier --check ."
   },
   "dependencies": {
     "@fontsource/andika": "5.3.1",
@@ -20,6 +33,11 @@
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "6.1.2",
+    "prettier": "3.10.3",
     "vite": "8.4.5"
+  },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "engines": {
+    "node": ">=22.12"
   }
 }

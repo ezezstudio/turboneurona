@@ -1,0 +1,6 @@
+dist/
+dist-local/
+node_modules/
+package-lock.json
+src/datos/*.json
+*.md

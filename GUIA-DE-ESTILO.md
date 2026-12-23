@@ -1,6 +1,6 @@
 # Guía de estilo
 
-Para que cualquier página nueva parezca de la misma web. Los pasos técnicos para crear un simulador están en el [README](README.md); aquí se explica cómo tiene que verse, comportarse y hablar.
+Para que cualquier página nueva parezca de la misma web. Los pasos para crear un simulador están en [CONTRIBUTING.md](CONTRIBUTING.md); aquí se explica cómo tiene que verse, comportarse y hablar.
 
 ## En pocas palabras
 
@@ -19,12 +19,37 @@ La pone `<Simulador>`; no hay que maquetarla a mano.
 | Título (`titulo`) | El nombre, corto. A su derecha, en `#titular`, como mucho un selector. |
 | Escena (hueco principal) | El dibujo y, debajo, los mandos. |
 | Primera pestaña (`#principal`) | Lo que está pasando ahora: una idea en grande, una o dos frases y los datos. |
-| «Explicación» (`cursos.js` y `#mas`) | La teoría, distinta para 4.º, 5.º y 6.º. |
+| «Explicación» (`cursos.js` y `#mas`) | La teoría, distinta para cada curso. |
 | «Misiones» (`misiones.js`) | De 4 a 6 retos que se resuelven usando la escena. |
 
 El orden dentro de la escena es siempre el mismo: selector, si no cabe junto al título; dibujo; instrucción o mensaje; mandos. En un ordenador, el dibujo y los mandos principales deben caber sin bajar por la página.
 
+## Tres niveles, una misma web
+
+El aspecto y los botones son iguales en Primaria, ESO y Bachillerato. Lo que cambia es la profundidad:
+
+| Nivel | Qué se hace | Números y fórmulas |
+| --- | --- | --- |
+| Primaria | Tocar, ordenar y ver qué pasa | Los justos, sin fórmulas |
+| ESO | Medir, cambiar una cosa cada vez y sacar la ley | Fórmulas sencillas, con unidades y gráficas |
+| Bachillerato | Usar el modelo completo y ver dónde falla | Ecuaciones, varias variables y datos reales |
+
+Un tema que se repite tiene un simulador distinto en cada nivel. No basta con cambiar la explicación.
+
 ## Qué pieza usar
+
+Todas están, con una imagen y su código, en la [biblioteca de componentes](docs/COMPONENTES.md).
+
+Casi todo se hace con un `lab` o un `taller`, que ya usan estas piezas:
+
+| Quiero… | Uso |
+| --- | --- |
+| Mover mandos y ver un dibujo o una gráfica | `lab`, con las funciones de `motor/trazos.js` |
+| Repartir, ordenar, construir frases o analizar un texto | `taller`: `clasifica`, `ordena`, `compone`, `analiza` |
+| Preguntar, señalar en un dibujo o tomar decisiones | `taller`: `responde`, `senala`, `decide` |
+
+En una página propia:
+
 
 | Quiero… | Uso |
 | --- | --- |
@@ -91,7 +116,7 @@ La letra es Andika en todas partes. Solo se usan estos tamaños:
 | 2rem | Un número importante (`.cifra`) |
 | 2.5rem | Letras o números que son la propia escena |
 
-El título de la página mide 1.6rem y ya lo pone `<Simulador>`. En un dibujo de 960 de ancho, los rótulos van entre 18 y 24, en negrita. Si aun así se leen mal en el móvil, añade `class="grande"` al `Tablero`.
+El título de la página mide 1.6rem y ya lo pone `<Simulador>`. En un dibujo de 960 de ancho, los rótulos van entre 18 y 24, en negrita. En el móvil, los rótulos pequeños crecen solos hasta un 45 % sobre su punto de anclaje: deja aire a su alrededor y no pegues dos rótulos.
 
 ## Espacios y esquinas
 
@@ -124,6 +149,7 @@ Estas clases ya están en `src/estilo.css`. Úsalas antes de escribir estilos nu
 
 - De tú, en presente y con frases cortas: «Toca un planeta», no «El usuario deberá seleccionar un planeta».
 - Una idea por frase. Una palabra nueva se explica la primera vez que sale.
+- La web se llama «Turboneurona», en una palabra. En el código se escribe `sitio.nombre`, de `sitio.config.js`.
 - Los títulos y botones llevan mayúscula solo al principio: «Efecto invernadero».
 - El error explica qué mirar: «No encaja. Vuelve a mirar las pistas», nunca «Incorrecto».
 - El acierto cuenta algo: además de «¡Bien!», por qué.
@@ -131,7 +157,7 @@ Estas clases ya están en `src/estilo.css`. Úsalas antes de escribir estilos nu
 - Comillas «así». Sin emojis en los textos.
 - Los datos son de verdad y se comprueban antes de ponerlos.
 
-**Por curso.** En 4.º, la idea con palabras de todos los días. En 5.º se añaden los nombres correctos y la causa. En 6.º, cómo se mide o se calcula, y casos que sorprenden. Los detalles de `mas5` se ven en 5.º y 6.º; los de `mas6`, solo en 6.º.
+**Por curso.** Cada curso añade algo al anterior; no repite lo mismo con otras palabras. En Primaria, por ejemplo: en 4.º, la idea con palabras de todos los días. En 5.º se añaden los nombres correctos y la causa. En 6.º, cómo se mide o se calcula, y casos que sorprenden. Los detalles de `mas5` se ven en 5.º y 6.º; los de `mas6`, solo en 6.º.
 
 **Misiones.** Van de fácil a difícil. Cada una pide conseguir algo en la escena, no contestar de memoria. La pista ayuda sin dar la solución, y el logro explica qué se ha aprendido. Ninguna puede estar ya resuelta al entrar.
 
@@ -145,14 +171,20 @@ Estas clases ya están en `src/estilo.css`. Úsalas antes de escribir estilos nu
 
 ## Plantilla
 
-Una página completa que cumple la guía. Cópiala en `src/simuladores/<tema>/` y cambia el contenido.
+Un simulador hecho con datos se crea con `npm run nuevo -- <nivel>/<tema> "<materia>"`. Las plantillas, con cada parte explicada, están en `herramientas/plantillas/`: `lab.js` y `taller.js`. En `Laboratorio.vue` y `Taller.vue` está todo lo que admiten.
+
+En un `lab`, `muestra` es el estado que se dibuja en la portada; si no queda claro en pequeño, añade `dibujo: lamina(…)`.
+
+### Con página propia
+
+Una página completa que cumple la guía. Cópiala en `src/simuladores/<nivel>/<tema>/` y cambia el contenido.
 
 `Muelle.vue`:
 
 ```vue
 <script setup>
 import { computed, reactive } from 'vue';
-import { numero } from '../../motor/lienzo.js';
+import { numero } from '../../../motor/lienzo.js';
 import { MISIONES } from './misiones.js';
 
 const MUELLES = [{ id: 2, nombre: 'Blando' }, { id: 1, nombre: 'Duro' }];
@@ -208,10 +240,9 @@ export default {
 `index.js`:
 
 ```js
-import { lamina } from '../../motor/dibujo.js';
-import pagina from './Muelle.vue';
+import { lamina } from '../../../motor/dibujo.js';
 
-export default { titulo: 'El muelle', curso: '5.º y 6.º', pagina,
+export default { titulo: 'El muelle', curso: '5.º y 6.º', pagina: () => import('./Muelle.vue'),
   texto: 'Cuelga pesos de un muelle y descubre cuánto se estira.',
   dibujo: lamina('#eaf4fb', d => {
     d.linea([[80, 8], [90, 14], [70, 22], [90, 30], [70, 38], [80, 46]], '#64748b', 3);
@@ -225,6 +256,7 @@ export default { titulo: 'El muelle', curso: '5.º y 6.º', pagina,
 - [ ] Los botones se llaman como en la tabla, y solo el principal es azul.
 - [ ] Se ve bien a 1366 px y a 390 px de ancho, sin desplazarse hacia los lados.
 - [ ] Todas las misiones se pueden resolver y ninguna sale hecha al entrar.
+- [ ] El detalle es el de su nivel, y no repite el simulador de otro.
 - [ ] Hay explicación para cada curso y los datos están comprobados.
-- [ ] No sale ningún error en la consola.
+- [ ] `npm test` pasa sin fallos.
 - [ ] Puesta al lado de otras dos páginas, parece de la misma web.
