@@ -81,6 +81,8 @@ describe('reportar un fallo', () => {
     const [{ metodo, cabeceras, cuerpo }] = recibidos;
     assert.equal(metodo, 'POST');
     assert.deepEqual(JSON.parse(cuerpo), { pagina: '/eso/hooke/', curso: 3, fallo: 'dato-mal' });
+    /* El servidor lo usa para rechazar los avisos que vienen de otra web */
+    assert.equal(cabeceras.origin, new URL(web.url).origin);
     assert.equal(cabeceras.cookie, undefined);
     assert.equal(cabeceras.referer, undefined);
     assert.match(await texto(), /Enviado/);
