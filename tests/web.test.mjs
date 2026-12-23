@@ -65,7 +65,9 @@ const plantillaLimpia = t =>
     )
     .replace(/<div id="app">[^]*<\/div>(?=\s*<\/body>)/, '<div id="app"></div>');
 
-test('está la imagen que sale al compartir un enlace', () => assert.ok(existsSync(join(DIST, 'compartir.png'))));
+test('están los iconos y la imagen que sale al compartir un enlace', () => {
+  for (const f of ['icono.svg', 'icono-180.png', 'compartir.png']) assert.ok(existsSync(join(DIST, f)), f);
+});
 
 test('la licencia y el README llevan los nombres y la dirección de sitio.config.js', async () => {
   const { autor, nombre, url } = (await carga('/sitio.config.js')).default;
@@ -92,6 +94,7 @@ test('la biblioteca enseña todas las piezas', async () => {
     'Laboratorio',
     'Misiones',
     'Pie',
+    'Logo',
     'LogoEzEz',
     'Portadilla',
     'Reportar',

@@ -1,5 +1,5 @@
 <script setup>
-/* Pie de todas las páginas: la guía del nivel, la invitación a colaborar, la privacidad, la licencia y el logo del estudio. */
+/* Pie de todas las páginas: la guía del nivel, la invitación a colaborar, la privacidad y el logo del estudio. */
 import { computed } from 'vue';
 import { NIVELES } from '../simuladores/niveles.js';
 import { direccion } from '../paginas.js';
@@ -20,7 +20,7 @@ const guias = computed(() => (nivel ? [nivel] : NIVELES));
       <router-link :to="direccion('privacidad')">Privacidad y seguridad</router-link>
     </nav>
     <p>Gratis, sin anuncios, sin cookies y sin registrar datos de nadie.</p>
-    <p>Puedes usarlo y compartirlo gratis, sin fines comerciales y diciendo que es de {{ sitio.nombre }}.</p>
+    <p>Puedes usarlo y compartirlo gratis.</p>
     <a v-if="sitio.estudio" :href="sitio.estudio" class="estudio"><LogoEzEz /></a>
   </footer>
 </template>

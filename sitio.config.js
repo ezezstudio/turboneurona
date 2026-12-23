@@ -12,10 +12,10 @@ export default {
   estudio: 'https://www.ezezstudio.com',
   /* true si el servidor cuenta cuántas veces se abre cada página, sin apuntar la IP ni el navegador.
      Solo cambia lo que dice la página de privacidad: contar visitas se configura en el servidor. */
-  cuentaVisitas: false,
+  cuentaVisitas: true,
   /* true si el servidor recibe en /api/fallo los avisos de «Reportar un fallo» (src/motor/avisos.js).
      Con false, el botón no sale. */
-  recibeAvisos: false,
+  recibeAvisos: true,
   /* A quién hay que mencionar al reutilizar la web. Si cambia, cámbialo también en LICENSE.md
      (primera línea) y en el apartado «Licencia» de README.md: un test avisa si no coinciden. */
   autor: 'Ez Ez Studio',

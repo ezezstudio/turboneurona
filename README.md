@@ -1,5 +1,7 @@
 # Turboneurona
 
+<img src="docs/logo.png" alt="" width="480">
+
 Simuladores de Primaria, ESO y Bachillerato: [turboneurona.es](https://turboneurona.es).
 
 Más de 300 simuladores interactivos y gratuitos para aprender moviendo las cosas y viendo qué pasa. Cubren el currículo de la Comunidad de Madrid, de 1.º de Primaria a 2.º de Bachillerato: la lista completa, con el bloque que cubre cada uno, está en [SIMULADORES-POR-NIVEL.md](SIMULADORES-POR-NIVEL.md).
@@ -35,7 +37,7 @@ npm test             # la compila y prueba todos los simuladores (uno o dos minu
 | `npm run nuevo -- eso/palancas "Física"` | Crea un simulador a partir de una plantilla |
 | `npm run lista` | Rehace `SIMULADORES-POR-NIVEL.md` con las fichas y `herramientas/curriculo.txt` |
 | `npm run biblioteca` | Rehace `docs/COMPONENTES.md` y sus imágenes |
-| `npm run compartir` | Rehace `public/compartir.png`, la imagen que sale al compartir un enlace |
+| `npm run compartir` | Rehace la imagen que sale al compartir un enlace y el icono para la pantalla de inicio del móvil |
 | `npm run formato` | Da formato al código |
 | `node herramientas/animales.mjs` y `node herramientas/mapas.mjs` | Generan los datos de los animales y de los mapas |
 
@@ -44,7 +46,7 @@ Está hecho con [Vue 3](https://vuejs.org), [PrimeVue 4](https://v4.primevue.org
 ## Publicarlo
 
 1. Rellena [`sitio.config.js`](sitio.config.js): nombre y dirección de la web, repositorio y a quién hay que mencionar. Los dos nombres y la dirección están además en las primeras líneas de [LICENSE.md](LICENSE.md) y en este archivo. Si no coinciden, un test avisa.
-   Si el servidor va a contar las visitas, pon además `cuentaVisitas: true`, para que la página de privacidad lo diga. Si recibe en `/api/fallo` los avisos de «Reportar un fallo», pon `recibeAvisos: true`: sin eso, el botón no sale.
+   `cuentaVisitas` y `recibeAvisos` están en `true` porque el servidor de turboneurona.es cuenta las visitas y recibe en `/api/fallo` los avisos de «Reportar un fallo». Si publicas una copia en un servidor que no lo haga, ponlos en `false`: así la página de privacidad dirá la verdad y el botón no saldrá.
 2. Ejecuta `npm run build`.
 3. Sube el contenido de `dist/` a cualquier alojamiento de páginas estáticas. Puede ir en la raíz del dominio o en una carpeta.
 4. Da de alta el mapa del sitio, `sitemap.xml`, en Google Search Console y en Bing Webmaster Tools.
@@ -122,7 +124,7 @@ Usarla en clase, en un centro educativo o en casa está permitido. Como no deja 
 
 Conserva su propia licencia:
 
-- El logo de Ez Ez Studio (`src/componentes/LogoEzEz.vue`) no se puede reutilizar. Si copias el proyecto, deja vacío `estudio` en `sitio.config.js` y no saldrá. Pon también otro nombre a tu copia, para que nadie la confunda con esta web.
+- El logo de Ez Ez Studio (`src/componentes/LogoEzEz.vue`) no se puede reutilizar. Si copias el proyecto, deja vacío `estudio` en `sitio.config.js` y no saldrá. Pon también otro nombre y otro logo a tu copia, para que nadie la confunda con esta web.
 - Vue, Vue Router, PrimeVue, PrimeIcons y topojson: MIT o similares. Sus textos completos van en `dist/licencias.txt`. PrimeVue está fijado en la versión 4: la 5 cambia a una licencia propia que pide clave, así que no conviene actualizarlo sin revisarla antes.
 - La letra es Andika, de SIL (OFL 1.1).
 - Los dibujos de `src/datos/animales.json` son de Fluent Emoji, de Microsoft (MIT).

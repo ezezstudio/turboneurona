@@ -82,10 +82,16 @@ canvas {
   border-bottom: 1px solid var(--p-surface-200);
 }
 .cabecera .marca {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
   font-weight: 700;
   font-size: 1.1rem;
   color: var(--p-surface-900);
   text-decoration: none;
+}
+.cabecera .marca svg {
+  height: 1.7em;
 }
 .cabecera nav {
   display: flex;

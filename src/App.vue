@@ -2,6 +2,7 @@
 import { computed } from 'vue';
 import { useRoute } from 'vue-router';
 import Button from 'primevue/button';
+import Logo from './componentes/Logo.vue';
 import Opciones from './componentes/Opciones.vue';
 import { comoOpciones, explicados, useCursoDe } from './motor/curso.js';
 import Reportar from './componentes/Reportar.vue';
@@ -20,7 +21,8 @@ const cursos = computed(() => comoOpciones(explicados(ficha.value)));
 <template>
   <header class="cabecera">
     <nav aria-label="Dónde estás">
-      <router-link to="/" class="marca">{{ sitio.nombre }}</router-link><template v-if="nivel"
+      <router-link to="/" class="marca"><Logo />{{ sitio.nombre }}</router-link
+      ><template v-if="nivel"
         ><span class="pi pi-angle-right" aria-hidden="true"></span
         ><router-link :to="portada(nivel.id)" class="nivel">{{ nivel.nombre }}</router-link></template
       >
