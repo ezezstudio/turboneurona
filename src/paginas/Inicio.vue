@@ -1,7 +1,7 @@
 <script setup>
 /* Primera página: se elige nivel y, si se quiere, curso. */
 import { NIVELES } from '../simuladores/niveles.js';
-import { CATALOGO, simuladoresDe } from '../simuladores/catalogo.js';
+import { CATALOGO, SIMULADORES, simuladoresDe } from '../simuladores/catalogo.js';
 import { direccion } from '../paginas.js';
 import { plural } from '../motor/usos.js';
 import Portadilla from '../componentes/Portadilla.vue';
@@ -25,10 +25,10 @@ const niveles = NIVELES.map(n => {
 <template>
   <main class="inicio">
     <h1>Elige un nivel</h1>
-    <p class="limpia">
-      Simuladores para aprender moviendo las cosas y viendo qué pasa. Gratis, sin anuncios, sin cookies y sin registro.
-      <router-link :to="direccion('privacidad')">Privacidad y seguridad</router-link>
-    </p>
+    <div class="lema">
+      <p>Monta circuitos, mueve la Luna o suelta una montaña rusa y descubre el porqué.</p>
+      <p>{{ SIMULADORES.length }} simuladores de todas las asignaturas, con retos y explicaciones para cada curso.</p>
+    </div>
     <ul>
       <li v-for="n in niveles" :key="n.id">
         <router-link :to="direccion(n.id)" class="entra"
@@ -88,12 +88,12 @@ h2 {
 p {
   color: var(--p-surface-600);
 }
-.limpia {
-  margin-top: 8px;
+.lema {
+  margin-top: 10px;
+  font-size: 1.1rem;
 }
-.limpia a {
-  display: inline-block;
-  padding: 10px 0;
+.lema p:first-child {
+  color: inherit;
 }
 .edad {
   font-weight: 700;
@@ -129,6 +129,11 @@ p {
   }
   h1 {
     font-size: 1.7rem;
+  }
+  .lema {
+    margin-top: 6px;
+    font-size: 1rem;
+    line-height: 1.4;
   }
   ul {
     margin-top: 12px;
