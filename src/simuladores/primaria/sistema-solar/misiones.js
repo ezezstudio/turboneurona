@@ -15,7 +15,7 @@ export const MISIONES = [
   },
   {
     texto: '¿Cuál es el planeta más caliente? Cuidado, tiene truco.',
-    pista: 'Mira la temperatura en la pestaña «Planeta» de cada uno. No es el más cercano al Sol.',
+    pista: 'Mira la temperatura en «Planeta» de cada uno. No es el más cercano al Sol.',
     logro: 'En Venus hace más calor que dentro de un horno.',
     deTocar: true,
     prueba: e => e.tocado === 'venus',

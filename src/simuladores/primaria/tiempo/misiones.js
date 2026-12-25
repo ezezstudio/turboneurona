@@ -37,7 +37,7 @@ export const MISIONES = [
   },
   {
     texto: 'Acércate hasta ver bien tu propia vida.',
-    pista: 'Pon tu año de nacimiento en la pestaña «Etapas» y acércate a los últimos 50 años.',
+    pista: 'Pon tu año de nacimiento en «Etapas» y acércate a los últimos 50 años.',
     logro: 'Tú también formas parte de la historia.',
     prueba: s => s.fin - s.ini <= 60 && s.ini < s.nacer && s.fin > s.nacer,
   },

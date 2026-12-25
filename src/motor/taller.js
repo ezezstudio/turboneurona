@@ -28,7 +28,7 @@ export const misiones = taller => [
   })),
   {
     texto: 'Termina una actividad sin ningún fallo.',
-    pista: 'Usa los datos de la primera pestaña antes de contestar.',
+    pista: 'Mira los datos que acompañan a la actividad antes de contestar.',
     logro: 'Has mirado antes de tocar, y se nota.',
     prueba: s => s.limpios.length > 0,
   },

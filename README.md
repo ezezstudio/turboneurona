@@ -75,7 +75,8 @@ En `dist/`, cada simulador va en su propio archivo y se descarga al abrirlo. Par
 - `docs/`: la [biblioteca de componentes](docs/COMPONENTES.md), sus imágenes y sus ejemplos (`docs/ejemplos/`). No forma parte de la web.
 - `src/componentes/`: las piezas. Están todas, con una imagen y su código, en la [biblioteca de componentes](docs/COMPONENTES.md). Las de `index.js` se pueden usar en cualquier página sin importarlas.
   - `Laboratorio.vue` y `Taller.vue` son las páginas de los simuladores hechos con datos. Al principio de cada archivo está todo lo que admiten.
-  - `Simulador.vue` es la página entera, con título, escena, pestañas y misiones. Comprueba las misiones sola.
+  - `Simulador.vue` es la página entera, con título, escena, pestañas y misiones. Comprueba las misiones sola. En pantallas estrechas, la misión va en una barra fija abajo (`BarraMision.vue`) y la explicación se abre en un panel.
+- `src/motor/misiones.js`: por qué misión se va, cuáles están hechas y qué aviso toca.
 - `src/motor/curso.js`: curso elegido. Va en la dirección, así que se puede enlazar una actividad en un curso: `/primaria/luna/?curso=6`.
 - `src/datos/`: climas de siete lugares de España (`climas.js`) y su mapa (`espana.json`), y los límites de comunidades, provincias y países (`mapas.json`, que se genera con `herramientas/mapas.mjs`).
 - `src/motor/` para los simuladores hechos con datos: dibujo en SVG y gráficas (`trazos.js`), sonido (`sonido.js`), mapas de España y de Madrid (`espana.js`), y lo que las páginas comparten con las pruebas (`laboratorio.js` y `taller.js`).
@@ -89,7 +90,7 @@ En `dist/`, cada simulador va en su propio archivo y se descarga al abrirlo. Par
 - `tests/catalogo.test.mjs`: que no falte ni sobre ninguno en los catálogos ni en `SIMULADORES-POR-NIVEL.md`, que las fichas estén completas y que las imágenes de las portadas se dibujen.
 - `tests/primaria.test.mjs`, `eso.test.mjs` y `bachillerato.test.mjs`: explicación para cada curso, dibujos sin huecos y misiones completas. En los hechos con datos, además, que las misiones de los laboratorios se puedan resolver. Las busca moviendo los mandos al azar, siempre con el mismo azar; si una solución es muy concreta, se apunta en `tests/soluciones.mjs`.
 - `tests/ordenador.test.mjs`: abre la versión de doble clic y usa cada página a 1366 px: cursos, pestañas, mandos, botones y dibujo. Falla si hay errores en la consola, huecos en los textos, algo que se sale de ancho, botones bajos o una misión hecha al entrar.
-- `tests/movil.test.mjs`: con la versión para publicar, pide cada página a un servidor por su dirección, a 390 px, y mira que cargue bien y quepa.
+- `tests/movil.test.mjs`: con la versión para publicar, pide cada página a un servidor por su dirección, a 390 px, y mira que cargue bien y quepa, que la misión se lea sin bajar y sin tapar más de un tercio de la pantalla, y que se abran la pista y la explicación.
 - `tests/web.test.mjs`: títulos y descripciones sin repetir, enlaces que existen, mapa del sitio, direcciones antiguas, cuánto código descarga una página y un ejemplo de cada pieza en la biblioteca.
 - `tests/avisos.test.mjs`: que «Reportar un fallo» envíe solo la página, el curso y la opción marcada, y diga la verdad si no llega.
 - `tests/privacidad.test.mjs`: que no haya cookies, ni datos guardados que no se cuenten, ni conexiones a otros sitios.

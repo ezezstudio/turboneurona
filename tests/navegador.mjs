@@ -34,6 +34,20 @@ const DENTRO = String.raw`window.P = {
     document.querySelectorAll('main button').forEach(b => { if (P.ve(b) && b.getBoundingClientRect().height < 40) m.push('botón bajo: «' + b.textContent.trim().slice(0, 30) + '», ' + Math.round(b.getBoundingClientRect().height) + ' px'); });
     return m;
   },
+  /* En el móvil, un simulador se entiende sin bajar: la misión se lee entera y se puede pedir la pista y la explicación */
+  async mision() {
+    const m = [], barra = document.querySelector('.barra-mision'), boton = t => [...document.querySelectorAll('main button')].find(b => b.textContent.trim() === t);
+    if (!barra) return ['sin barra de misión'];
+    const q = barra.getBoundingClientRect(), r = barra.querySelector('.reto')?.getBoundingClientRect();
+    if (!r) return ['misión hecha al entrar'];
+    if (r.top < q.top || r.bottom > innerHeight) m.push('la misión no se lee entera');
+    if (q.height > innerHeight / 3) m.push('la barra de la misión tapa ' + Math.round(q.height) + ' px');
+    if (document.querySelector('.lateral [role=tab]')) m.push('hay pestañas en el móvil');
+    boton('Pista').click(); await P.pausa(30); if (!barra.querySelector('.info')) m.push('no sale la pista');
+    boton('Explicación').click(); await P.cuando(() => document.querySelector('.panel-explicacion .mas'), 'la explicación');
+    if (document.querySelector('.panel-explicacion .mas').innerText.trim().length < 40) m.push('sin explicación');
+    return [...m, ...P.mira()];
+  },
   async usa() {
     const m = [], toca = async e => { e.click(); await P.pausa(15); }, uno = s => [...document.querySelectorAll(s)].filter(e => P.ve(e) && !e.disabled), ruta = location.hash.split('?')[0];
     const apunta = cuando => P.mira().forEach(t => m.push(t + ' (' + cuando + ')'));
@@ -126,6 +140,7 @@ export function movil() {
     const avisos = await n.js('P.mira()');
     const donde = await n.js('location.pathname');
     if (donde !== `/aula${direccion(ruta)}`) avisos.push(`acaba en ${donde}`);
+    if (SIMULADORES.has(ruta)) avisos.push(...(await n.js('P.mision()')));
     avisos.push(...(await n.js(AJENO)));
     return avisos;
   });

@@ -46,11 +46,11 @@ export default {
     ],
     [
       'Mide y apunta',
-      'Los datos están en la primera pestaña, con sus unidades. Tres o cuatro medidas bien repartidas suelen bastar para ver si crece, baja o se queda igual.',
+      'Los datos están junto al dibujo, o debajo si usas un móvil, con sus unidades. Tres o cuatro medidas bien repartidas suelen bastar para ver si crece, baja o se queda igual.',
     ],
     [
       'Busca la ley',
-      '¿Al doblar una cosa se dobla la otra? ¿Se divide entre dos? Compruébalo con la gráfica y con la fórmula de la pestaña «Explicación».',
+      '¿Al doblar una cosa se dobla la otra? ¿Se divide entre dos? Compruébalo con la gráfica y con la fórmula de «Explicación».',
     ],
     [
       'Ponte a prueba con las misiones',
@@ -65,7 +65,7 @@ export default {
     ],
     [
       'Para preparar un examen',
-      'Lee la explicación de tu curso, cierra la pestaña y explica el tema en voz alta mientras mueves el simulador. Donde te atasques, ahí tienes que repasar.',
+      'Lee la explicación de tu curso, ciérrala y explica el tema en voz alta mientras mueves el simulador. Donde te atasques, ahí tienes que repasar.',
       'Los títulos que empiezan más abajo en «Explicación» amplían el tema. No siempre entran: pregunta en clase.',
     ],
     [

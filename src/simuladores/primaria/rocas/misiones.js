@@ -25,7 +25,7 @@ export const MISIONES = [
   },
   {
     texto: 'Pon nombre a cinco muestras.',
-    pista: 'Haz las pruebas y compara con la tabla de la primera pestaña.',
+    pista: 'Haz las pruebas y compara con la tabla de «Tu cuaderno».',
     logro: '¡Ya puedes trabajar en un museo de minerales!',
     prueba: s => s.nombradas >= 5,
   },

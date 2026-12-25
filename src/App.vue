@@ -21,7 +21,8 @@ const cursos = computed(() => comoOpciones(explicados(ficha.value)));
 <template>
   <header class="cabecera">
     <nav aria-label="Dónde estás">
-      <router-link to="/" class="marca"><Logo />{{ sitio.nombre }}</router-link
+      <router-link to="/" class="marca" :aria-label="sitio.nombre"
+        ><Logo /><span>{{ sitio.nombre }}</span></router-link
       ><template v-if="nivel"
         ><span class="pi pi-angle-right" aria-hidden="true"></span
         ><router-link :to="portada(nivel.id)" class="nivel">{{ nivel.nombre }}</router-link></template
@@ -36,6 +37,8 @@ const cursos = computed(() => comoOpciones(explicados(ficha.value)));
           as="a"
           :href="href"
           label="Ver todos"
+          aria-label="Ver todos"
+          class="todos"
           icon="pi pi-th-large"
           severity="secondary"
           text

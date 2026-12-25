@@ -25,6 +25,18 @@ export function useAncho(elemento, inicial = 600) {
   return ancho;
 }
 
+/* Si la pantalla es estrecha y la página va en una sola columna. El ancho es el mismo que en estilo.css. */
+export function useEstrecha() {
+  const consulta = matchMedia('(max-width: 1080px)'),
+    estrecha = ref(consulta.matches),
+    cambia = () => {
+      estrecha.value = consulta.matches;
+    };
+  consulta.addEventListener('change', cambia);
+  onBeforeUnmount(() => consulta.removeEventListener('change', cambia));
+  return estrecha;
+}
+
 export const plural = (n, uno, varios) =>
   `${n.toLocaleString('es-ES', { useGrouping: 'always' })} ${n === 1 ? uno : varios}`;
 export const limita = (x, a, b) => Math.max(a, Math.min(b, x));

@@ -22,6 +22,15 @@ La pone `<Simulador>`; no hay que maquetarla a mano.
 | «Explicación» (`cursos.js` y `#mas`) | La teoría, distinta para cada curso. |
 | «Misiones» (`misiones.js`) | De 4 a 6 retos que se resuelven usando la escena. |
 
+En un móvil o una tableta en vertical no hay pestañas, porque quedarían debajo de todo:
+
+- La **misión** va en una barra fija abajo, siempre a la vista. Al conseguirla, la barra se pone verde y ofrece la siguiente.
+- La **explicación**, con el curso, se abre en un panel desde un botón junto al título.
+- **Lo que está pasando** queda debajo de los mandos, con el nombre de la primera pestaña como rótulo.
+- El **dibujo** se queda arriba al bajar por los mandos, si solo hay uno y ocupa menos de la mitad de la pantalla.
+
+Por eso, en los textos no se dice «la primera pestaña» ni «a la derecha»: se dice el nombre, como «Mira en «Tus datos»». Y el texto de una misión es corto, de una o dos líneas en el móvil.
+
 El orden dentro de la escena es siempre el mismo: selector, si no cabe junto al título; dibujo; instrucción o mensaje; mandos. En un ordenador, el dibujo y los mandos principales deben caber sin bajar por la página.
 
 ## Tres niveles, una misma web

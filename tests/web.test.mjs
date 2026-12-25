@@ -91,8 +91,11 @@ test('la biblioteca enseña todas las piezas', async () => {
   /* Las que forman la propia página, que no se usan sueltas */
   const armazon = [
     'Actividad',
+    'BarraMision',
+    'Explicacion',
     'Laboratorio',
     'Misiones',
+    'NumerosMision',
     'Pie',
     'Logo',
     'LogoEzEz',

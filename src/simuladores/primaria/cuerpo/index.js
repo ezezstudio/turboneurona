@@ -171,7 +171,7 @@ export default {
         ],
         mision: [
           'Encuentra los seis órganos.',
-          'Mira las pistas de la primera pestaña.',
+          'Mira lo que dice en «Pistas».',
           'Casi todos los órganos están en el tronco.',
         ],
       },

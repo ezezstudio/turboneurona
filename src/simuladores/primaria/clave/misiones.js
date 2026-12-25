@@ -19,7 +19,7 @@ export const MISIONES = [
   },
   {
     texto: 'Encuentra un animal de cinco grupos distintos.',
-    pista: 'Mira en la primera pestaña cuáles te faltan.',
+    pista: 'Mira en «Mi museo» cuáles te faltan.',
     logro: 'Una clave sirve para ordenar miles de especies con pocas preguntas.',
     prueba: s => s.grupos >= 5,
   },

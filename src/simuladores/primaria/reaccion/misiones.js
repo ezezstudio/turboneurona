@@ -19,7 +19,7 @@ export const MISIONES = [
   },
   {
     texto: 'Compara tus dos medias.',
-    pista: 'Abre la primera pestaña cuando tengas cinco intentos de cada tipo.',
+    pista: 'Mira «Tus datos» cuando tengas cinco intentos de cada tipo.',
     logro: 'Has hecho un experimento de verdad, con datos y todo.',
     prueba: s => s.simple >= 5 && s.elegir >= 5,
   },

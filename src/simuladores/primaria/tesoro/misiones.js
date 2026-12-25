@@ -25,7 +25,7 @@ export const MISIONES = [
   },
   {
     texto: 'Desentierra los seis tesoros.',
-    pista: 'Lee las pistas de la primera pestaña.',
+    pista: 'Lee lo que dice en «Pistas».',
     logro: 'Ya puedes encontrar cualquier sitio del mundo con dos números.',
     prueba: s => s.hallados.length === 6,
   },

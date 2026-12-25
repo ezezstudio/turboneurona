@@ -158,31 +158,31 @@ canvas {
   flex: 1;
   padding-inline: 8px;
 }
-.simulador .datos {
+:is(.simulador, .panel-explicacion) .datos {
   margin-top: 14px;
 }
-.simulador h2 {
+:is(.simulador, .panel-explicacion) h2 {
   font-size: 1.05rem;
   margin-bottom: 8px;
 }
-.simulador h2.lema {
+:is(.simulador, .panel-explicacion) h2.lema {
   font-size: 1.5rem;
 }
 /* Ritmo vertical de la columna lateral */
-.lateral .p-tabpanel h2:not(:first-child) {
+.lateral h2:not(:first-child) {
   margin-top: 20px;
 }
-.lateral .p-tabpanel p:not(.cifra) + p:not(.cifra) {
+.lateral p:not(.cifra) + p:not(.cifra) {
   margin-top: 8px;
 }
-.lateral .p-tabpanel .datos:first-child {
+.lateral .datos:first-child {
   margin-top: 0;
 }
 .lateral :is(.datos, table, ul, ol, .barra) + p,
 .lateral .datos + .p-button {
   margin-top: 14px;
 }
-.simulador .mas p {
+.mas p {
   margin-bottom: 20px;
 }
 .lamina {
@@ -261,25 +261,25 @@ svg text {
   margin: 18px 0 8px;
 }
 /* Tablas de números */
-:where(.simulador) table {
+:where(.simulador, .panel-explicacion) table {
   width: 100%;
   margin-top: 10px;
   border-collapse: collapse;
   font-variant-numeric: tabular-nums;
 }
-:where(.simulador) :is(th, td) {
+:where(.simulador, .panel-explicacion) :is(th, td) {
   padding: 6px 4px;
   text-align: right;
   border-bottom: 1px solid var(--p-surface-200);
 }
-:where(.simulador) th {
+:where(.simulador, .panel-explicacion) th {
   font-weight: 400;
   color: var(--p-surface-600);
 }
-:where(.simulador) td {
+:where(.simulador, .panel-explicacion) td {
   font-weight: 700;
 }
-:where(.simulador) :is(th, td):first-child {
+:where(.simulador, .panel-explicacion) :is(th, td):first-child {
   text-align: left;
 }
 .datos div {
@@ -306,6 +306,41 @@ svg text {
     border-top: 1px solid var(--p-surface-200);
     padding: 12px 28px 32px;
   }
+  /* El curso solo cambia la explicación, y se elige en su panel */
+  .cabecera .curso {
+    display: none;
+  }
+  /* Sitio para la barra de la misión */
+  body:has(.barra-mision) {
+    padding-bottom: 170px;
+  }
+  html:has(.barra-mision) {
+    scroll-padding-bottom: 170px;
+  }
+  .escena > .fijo {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    background: #fff;
+  }
+}
+.rotulo {
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: var(--p-primary-color);
+}
+.p-drawer-mask .p-drawer.panel-explicacion {
+  height: auto;
+  max-height: 85vh;
+}
+.panel-explicacion .curso {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.panel-explicacion .mas {
+  max-width: 860px;
 }
 @media (max-width: 760px) {
   .doble {
@@ -322,8 +357,20 @@ svg text {
   .simulador > .escena {
     padding: 14px 16px 20px;
   }
+  .cabecera:has(.todos) {
+    flex-wrap: nowrap;
+    gap: 8px;
+    min-height: 52px;
+    padding-block: 4px;
+  }
+  .todos .p-button-label {
+    display: none;
+  }
   .titular {
     min-height: 0;
+  }
+  .titular h1 {
+    flex: 1;
   }
   .p-selectbutton.opciones {
     display: flex;
@@ -334,6 +381,12 @@ svg text {
   }
   .simulador > .lateral {
     padding: 8px 16px 32px;
+  }
+}
+
+@media (max-width: 380px) {
+  .cabecera:has(.todos) .marca span {
+    display: none;
   }
 }
 
