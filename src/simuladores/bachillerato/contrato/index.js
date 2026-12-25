@@ -36,7 +36,7 @@ export default {
     mas1: [
       [
         'El torneo de Axelrod',
-        'En 1980, este politólogo enfrentó en un programa informático decenas de estrategias. Ganó una de las más sencillas: «ojo por ojo», que empieza cooperando y luego copia al otro.',
+        'En 1980, este politólogo enfrentó por ordenador decenas de estrategias. Ganó una de las más sencillas: «ojo por ojo», que empieza cooperando y luego copia al otro.',
       ],
       [
         'Rawls',

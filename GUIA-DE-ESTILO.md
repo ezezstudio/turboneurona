@@ -161,7 +161,7 @@ Estas clases ya están en `src/estilo.css`. Úsalas antes de escribir estilos nu
 ## Cómo se escribe
 
 - De tú, en presente y con frases cortas: «Toca un planeta», no «El usuario deberá seleccionar un planeta».
-- Español que se entienda en toda España y en Latinoamérica: «tomar», no «coger»; «teléfono», no «móvil»; «refrigerador», no «nevera»; «desempleo», no «paro». Si no hay una palabra común, se ponen las dos la primera vez: «patata o papa». Al lector se le habla de tú, nunca de «vosotros».
+- Las palabras habituales en España: «zumo», «patata», «nevera», «móvil», «paro». Sin dobles como «patata o papa», y sin expresiones que solo se usen en una región. «Coger» se evita si otro verbo suena natural, porque en buena parte de América es malsonante: «elegir», «tomar», «usar». Al lector se le habla de tú, nunca de «vosotros».
 - Los ejemplos no dependen de una ciudad o de una región. Si algo vale solo para un país, como una ley o un impuesto, se dice cuál.
 - Una idea por frase. Una palabra nueva se explica la primera vez que sale.
 - La web se llama «Turboneurona», en una palabra. En el código se escribe `sitio.nombre`, de `sitio.config.js`.

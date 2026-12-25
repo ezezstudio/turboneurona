@@ -39,7 +39,7 @@ export default {
         pide: 'Toca los días en orden. Empieza por el lunes.',
         mision: [
           'Ordena los días de la semana.',
-          'Piensa en el día que empiezan las clases.',
+          'Piensa en el día que empiezas el cole.',
           'Después del domingo vuelve a ser lunes.',
         ],
         explica: 'Y después del domingo, otra vez lunes.',
@@ -48,7 +48,7 @@ export default {
           ['Martes', ''],
           ['Miércoles', 'Está en el centro.'],
           ['Jueves', ''],
-          ['Viernes', 'Último día de clase.'],
+          ['Viernes', 'Último día de cole.'],
           ['Sábado', 'Fin de semana.'],
           ['Domingo', 'Fin de semana.'],
         ],

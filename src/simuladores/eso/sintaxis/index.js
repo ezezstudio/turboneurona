@@ -35,7 +35,7 @@ export default {
     mas4: [
       [
         'Varios valores de «se»',
-        '«Se peina» es reflexivo. «Se venden casas» es pasiva refleja. «Se vive bien aquí» es impersonal.',
+        '«Se peina» es reflexivo. «Se venden pisos» es pasiva refleja. «Se vive bien aquí» es impersonal.',
       ],
     ],
   },

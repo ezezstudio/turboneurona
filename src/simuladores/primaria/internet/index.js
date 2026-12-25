@@ -74,7 +74,7 @@ export default {
             ],
           },
           {
-            texto: '«Has ganado un teléfono. Pulsa aquí en 5 minutos.»',
+            texto: '«Has ganado un móvil. Pulsa aquí en 5 minutos.»',
             ops: [
               ['Lo cierro sin pulsar', { seg: 15 }, 'Meter prisa es un truco típico de los engaños.'],
               ['Pulso, por si acaso', { seg: -25 }, 'Se instala algo que no habías pedido.'],

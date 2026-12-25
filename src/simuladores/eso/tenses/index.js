@@ -54,7 +54,7 @@ export default {
         ],
         frases: [
           {
-            pide: 'Todos los días va a pie al colegio.',
+            pide: 'Todos los días va andando al colegio.',
             piezas: ['She', 'walks', 'to school', 'every day'],
             sobran: ['walk', 'is walking'],
             explica: 'Es un hábito, con -s en tercera persona.',
@@ -108,7 +108,7 @@ export default {
             explica: 'Lo decides en ese instante: will.',
           },
           {
-            pide: 'Vamos a visitar Dublín. Ya está todo reservado.',
+            pide: 'Vamos a visitar Dublín. Ya tenemos los billetes.',
             piezas: ['We', 'are going to', 'visit', 'Dublin'],
             sobran: ['will', 'visiting'],
             explica: 'Es un plan: going to.',

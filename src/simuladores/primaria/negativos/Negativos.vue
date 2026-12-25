@@ -31,7 +31,7 @@ useReloj(dt => {
 const cuenta = computed(
   () => E.viaje && `${con(E.viaje[0])} ${E.viaje[1] < 0 ? '−' : '+'} ${Math.abs(E.viaje[1])} = ${con(E.piso)}`,
 );
-const NOMBRES = { 0: 'Calle', '-1': 'Sótano', '-2': 'Garaje', 10: 'Azotea' };
+const NOMBRES = { 0: 'Calle', '-1': 'Trastero', '-2': 'Garaje', 10: 'Azotea' };
 const toca = (px, py) => (Math.abs(py - Y(y.value) - H / 2) < H && px > 330 && px < 570 ? 'cabina' : null);
 const arrastra = (k, px, py) => {
   const n = limita(Math.round(MAX - (py - H / 2) / H), MIN, MAX);

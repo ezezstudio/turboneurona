@@ -17,7 +17,7 @@ export default {
   ],
   mas6: [
     [
-      'Colores en la pantalla',
+      'Colores en el ordenador',
       'Cada color se guarda con tres números, de 0 a 255: cuánto rojo, cuánto verde y cuánto azul. Hay más de 16 millones de combinaciones.',
     ],
     [

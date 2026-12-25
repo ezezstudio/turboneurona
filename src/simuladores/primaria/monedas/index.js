@@ -3,7 +3,7 @@ import { numero } from '../../../motor/lienzo.js';
 
 const COSAS = [
   ['goma', 'Goma', 60],
-  ['zumo', 'Jugo', 135],
+  ['zumo', 'Zumo', 135],
   ['cuento', 'Cuento', 780],
   ['balon', 'Balón', 1250],
 ];
@@ -101,7 +101,7 @@ export default {
         s => s.cosa === 'goma' && s.justo,
       ],
       [
-        'Paga el jugo con 4 monedas.',
+        'Paga el zumo con 4 monedas.',
         'Empieza por la de 1 euro.',
         '1 €, 20, 10 y 5 céntimos: con las grandes primero usas menos.',
         s => s.cosa === 'zumo' && s.justo && s.piezas === 4,

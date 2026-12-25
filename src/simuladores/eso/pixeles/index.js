@@ -36,7 +36,7 @@ export default {
       'Una imagen vectorial no guarda píxeles, sino formas: se puede agrandar sin límite.',
     ],
     mas3: [
-      ['Una foto del teléfono', 'Con 12 millones de píxeles de 24 bits ocuparía 36 MB. En JPG se queda en unos 3 o 4.'],
+      ['Una foto de móvil', 'Con 12 millones de píxeles de 24 bits ocuparía 36 MB. En JPG se queda en unos 3 o 4.'],
     ],
   },
   lab: {

@@ -18,7 +18,7 @@ const guisante = (x, y, r, g) =>
 export default {
   titulo: 'Los guisantes de Mendel',
   curso: '4.º',
-  texto: 'Cruza plantas de guisante (arveja o chícharo) y compara lo esperado con lo que sale.',
+  texto: 'Cruza plantas y compara lo esperado con lo que sale.',
   cursos: {
     4: [
       'Cada carácter depende de dos copias de un gen, una de cada progenitor. Las versiones de un gen se llaman alelos. El alelo dominante, A, se ve aunque haya solo uno. El recesivo, a, se ve solo si hay dos.',

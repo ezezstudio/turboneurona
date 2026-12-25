@@ -48,7 +48,7 @@ export default {
         'Deshace la transformación: A⁻¹·A = I. En 2 × 2, se cambian a y d, se cambia el signo de b y c, y se divide todo entre el determinante.',
       ],
       [
-        'Gráficos de videojuegos',
+        'Gráficos por ordenador',
         'Cada giro y cada zoom de un videojuego es un producto de matrices. Las tarjetas gráficas hacen miles de millones por segundo.',
       ],
       ['El rango', 'Es cuántas columnas son linealmente independientes. Aquí, 2 si el determinante no es 0.'],

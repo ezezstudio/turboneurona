@@ -21,7 +21,7 @@ export const MISIONES = [
   {
     texto: 'Consigue una planta con flor.',
     pista: 'Agua justa, luz, buena temperatura y tierra durante 30 días.',
-    logro: 'De la flor saldrá una vaina con semillas nuevas.',
+    logro: 'De la flor saldrá una vaina con judías nuevas.',
     prueba: s => [s.a, s.b].some(p => !p.muerta && p.alto > 28),
   },
 ];

@@ -86,7 +86,7 @@ export default {
     mas2: [
       [
         'Más de cinco variables',
-        'A mano ya no se puede. Los programas usan otros métodos, como el de Quine-McCluskey, que es el que hace este simulador.',
+        'A mano ya no se puede. Los ordenadores usan otros métodos, como el de Quine-McCluskey, que es el que hace este simulador.',
       ],
     ],
   },

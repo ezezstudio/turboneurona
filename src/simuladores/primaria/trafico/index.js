@@ -10,7 +10,7 @@ const M = [
 export default {
   titulo: 'Por la calle con cuidado',
   curso: '1.º a 3.º',
-  texto: 'Ve al colegio a pie, en bici y en coche sin correr peligro.',
+  texto: 'Ve al colegio andando, en bici y en coche sin correr peligro.',
   cursos: {
     1: [
       'Para cruzar, busca un paso de cebra. Para, mira a los dos lados y escucha. Cruza cuando los coches se hayan parado.',
@@ -22,7 +22,7 @@ export default {
     ],
     3: [
       'En bici hay que llevar casco y hacerse ver. De noche, luces y ropa clara o reflectante.',
-      'Un conductor puede no verte si sales entre dos coches estacionados.',
+      'Un conductor puede no verte si sales entre dos coches aparcados.',
     ],
     mas3: [
       [
@@ -50,14 +50,14 @@ export default {
     pestana: 'Consejos',
     retos: [
       {
-        nombre: 'A pie',
+        nombre: 'Andando',
         tipo: 'decide',
         texto: ['Para, mira, escucha y cruza.'],
         medidores: M,
         meta,
         fin,
         mision: [
-          'Llega a pie al colegio sin ningún susto.',
+          'Llega andando al colegio sin ningún susto.',
           'Lo más rápido no siempre es lo más seguro.',
           'Cruzar bien solo cuesta unos segundos.',
         ],
@@ -81,7 +81,7 @@ export default {
             ops: [
               ['Voy hasta el paso de cebra', { seg: 15 }, 'Los coches esperan verte cruzar por ahí.'],
               [
-                'Cruzo entre dos coches estacionados',
+                'Cruzo entre dos coches aparcados',
                 { seg: -30 },
                 'Ningún conductor puede verte hasta que ya estás en medio.',
               ],
@@ -124,7 +124,7 @@ export default {
             ],
           },
           {
-            texto: 'Te escribe una amiga y suena el teléfono.',
+            texto: 'Te escribe una amiga y suena el móvil.',
             ops: [
               ['Paro en un sitio seguro y lo miro', { seg: 10, cal: 5 }, 'Puede esperar un minuto.'],
               ['Lo leo pedaleando', { seg: -25 }, 'Un segundo sin mirar basta para chocar.'],
@@ -133,7 +133,7 @@ export default {
           {
             texto: 'Hay mucha gente en la acera.',
             ops: [
-              ['Me bajo y voy a pie con la bici', { seg: 10, cal: 5 }, 'En la acera mandan los peatones.'],
+              ['Me bajo y voy andando con la bici', { seg: 10, cal: 5 }, 'En la acera mandan los peatones.'],
               ['Voy esquivando gente', { seg: -10, cal: -15 }, 'Alguien se asusta y casi lo atropellas.'],
             ],
           },
@@ -163,7 +163,7 @@ export default {
           ['Cuadrada azul con un paso de cebra', 'i', 'dice dónde se cruza.'],
           ['Redonda roja con una raya blanca', 'o', 'nadie puede entrar por ahí.'],
           ['Triángulo con una curva', 'p', 'hay que ir despacio.'],
-          ['Cuadrada azul con una P', 'i', 'ahí se puede estacionar.'],
+          ['Cuadrada azul con una P', 'i', 'ahí se puede aparcar.'],
         ],
       },
     ],

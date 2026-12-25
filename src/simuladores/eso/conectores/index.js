@@ -78,7 +78,7 @@ export default {
             explica: 'Estar tranquila es la consecuencia.',
           },
           {
-            cita: 'La casa es pequeña. …, tiene mucha luz.',
+            cita: 'El piso es pequeño. …, tiene mucha luz.',
             p: '¿Cuál falta?',
             ops: ['Eso sí', 'Por lo tanto', 'Es decir'],
             explica: 'Añade algo bueno frente a lo malo.',
@@ -106,7 +106,7 @@ export default {
       {
         nombre: 'Un texto en orden',
         tipo: 'ordena',
-        texto: 'El texto defiende que el colegio abra la biblioteca por las tardes.',
+        texto: 'El texto defiende que el instituto abra la biblioteca por las tardes.',
         mision: [
           'Ordena las frases de una argumentación.',
           'Los conectores te dicen qué va primero.',
@@ -115,7 +115,7 @@ export default {
         cosas: [
           ['La biblioteca debería abrir por las tardes.', 'Es la tesis.'],
           ['En primer lugar, no todo el mundo tiene en casa un sitio tranquilo.', 'Es el primer argumento.'],
-          ['Además, allí hay libros y mesas que por la tarde nadie usa.', 'Es el segundo.'],
+          ['Además, allí hay libros y ordenadores que por la tarde nadie usa.', 'Es el segundo.'],
           ['Es cierto que haría falta una persona encargada.', 'Reconoce una dificultad.'],
           ['Sin embargo, bastaría con abrir dos tardes por semana.', 'Responde a la dificultad.'],
           ['En definitiva, con poco dinero ganaríamos mucho.', 'Es la conclusión.'],

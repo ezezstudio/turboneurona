@@ -34,7 +34,7 @@ export default {
       ],
       [
         'En casa',
-        'La placa de inducción crea corrientes en el fondo de la sartén. El cargador inalámbrico hace lo mismo con el teléfono.',
+        'La placa de inducción crea corrientes en el fondo de la sartén. El cargador inalámbrico hace lo mismo con el móvil.',
       ],
     ],
   },

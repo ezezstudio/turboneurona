@@ -2,9 +2,9 @@
 export const PREGUNTAS = [
   {
     id: 'cole',
-    nombre: 'Ir a la escuela (3 km) y volver',
+    nombre: 'Ir al cole (3 km) y volver',
     op: [
-      ['pie', 'A pie o en bici', 0, 0],
+      ['pie', 'Andando o en bici', 0, 0],
       ['bus', 'En autobús', 0.5, 0],
       ['coche', 'En coche', 1, 0],
     ],
@@ -31,7 +31,7 @@ export const PREGUNTAS = [
     id: 'casa',
     nombre: 'En casa en invierno',
     op: [
-      ['jersey', 'Calefacción a 20 °C y ropa de abrigo', 2, 0],
+      ['jersey', 'Calefacción a 20 °C y jersey', 2, 0],
       ['manga', 'A 24 °C en manga corta', 3, 0],
     ],
   },
@@ -47,8 +47,8 @@ export const PREGUNTAS = [
     id: 'dientes',
     nombre: 'Al lavarte los dientes',
     op: [
-      ['cierra', 'Cierro el agua', 0, 1],
-      ['abre', 'La dejo correr', 0, 18],
+      ['cierra', 'Cierro el grifo', 0, 1],
+      ['abre', 'Lo dejo abierto', 0, 18],
     ],
   },
 ];

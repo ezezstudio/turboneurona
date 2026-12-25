@@ -9,7 +9,7 @@ export default {
   ],
   6: [
     'El código César es muy débil: solo tiene 26 claves útiles, y se pueden probar todas. Además, las letras que más se repiten lo delatan.',
-    'Hoy los teléfonos y las páginas web cifran los mensajes con claves tan largas que ni la máquina más rápida podría probarlas todas. La ciencia de los códigos se llama criptografía.',
+    'Hoy los móviles y las páginas web cifran los mensajes con claves tan largas que ni el ordenador más rápido podría probarlas todas. La ciencia de los códigos se llama criptografía.',
   ],
   mas5: [
     [

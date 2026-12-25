@@ -42,7 +42,7 @@ export default {
         ],
         preguntas: [
           c('Las flores son ___.', 'amarillas', 'amarillos', 'amarilla', '«Flores» es femenino y son varias.'),
-          c('Tengo un abrigo ___.', 'rojo', 'roja', 'rojos', '«Abrigo» es masculino y es uno.'),
+          c('Tengo un jersey ___.', 'rojo', 'roja', 'rojos', '«Jersey» es masculino y es uno.'),
           c('El agua está ___.', 'fría', 'frío', 'fríos', '«Agua» es femenino, aunque lleve «el».'),
           c(
             'Unos coches y una moto muy ___.',
@@ -71,7 +71,7 @@ export default {
         ],
         preguntas: [
           c('Los perros ___ en el parque.', 'corren', 'corre', 'corremos', 'Los perros son «ellos».'),
-          c('Mi hermana y yo ___ un pastel.', 'hacemos', 'hacen', 'hago', '«Mi hermana y yo» es «nosotros».'),
+          c('Mi hermana y yo ___ un bizcocho.', 'hacemos', 'hacen', 'hago', '«Mi hermana y yo» es «nosotros».'),
           c(
             'La gente ___ en la plaza.',
             'baila',

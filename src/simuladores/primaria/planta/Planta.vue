@@ -191,8 +191,7 @@ const nota = computed(() =>
       <h2>¿De qué se alimenta?</h2>
       <p>La planta fabrica su comida con luz, agua y aire. De la tierra solo toma agua y minerales.</p>
       <p class="nota">
-        En casa puedes probarlo con semillas de judía (frijol, alubia o poroto) y vasos de yogur. Tardan algo más o
-        menos según la semilla.
+        En casa puedes probarlo con judías y vasos de yogur. Tardan algo más o menos según la semilla.
       </p></template
     >
   </Simulador>

@@ -19,7 +19,7 @@ export const MISIONES = [
   },
   {
     texto: 'Baja el agua a menos de 60 litros.',
-    pista: 'Fíjate en la ducha y en los dientes.',
+    pista: 'Fíjate en la ducha y en el grifo.',
     logro: 'Un baño gasta lo mismo que cuatro duchas cortas.',
     prueba: s => s.agua < 60,
   },

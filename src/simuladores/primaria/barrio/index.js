@@ -142,7 +142,7 @@ export default {
         s => s.aqui === 'salud' && s.giros === 1,
       ],
       [
-        'Llega a la biblioteca caminando solo 5 calles.',
+        'Llega a la biblioteca andando solo 5 calles.',
         'Está tres calles a la derecha y dos hacia arriba.',
         'Hay varios caminos igual de cortos.',
         s => s.aqui === 'biblio' && s.pasos === 5,

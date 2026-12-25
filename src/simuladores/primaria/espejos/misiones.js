@@ -14,7 +14,7 @@ export const MISIONES = [
   {
     texto: 'Haz que un rayo entre en el agua muy inclinado.',
     pista: 'Pasa a «Refracción» y sube el ángulo por encima de 60°.',
-    logro: 'La luz se tuerce al cambiar de material. Por eso un lápiz en un vaso con agua parece roto.',
+    logro: 'La luz se tuerce al cambiar de material. Por eso una pajita en un vaso parece rota.',
     prueba: s => s.modo === 'refraccion' && s.medio === 'agua' && s.angulo >= 60,
   },
   {

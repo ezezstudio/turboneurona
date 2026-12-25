@@ -135,7 +135,7 @@ export default {
             p: '¿Y este último?',
             dibujo: cent,
             ops: ['Una zona comercial e industrial en la periferia', 'El centro histórico', 'Una ciudad jardín'],
-            explica: 'Naves grandes, estacionamientos y una autopista: se llega en coche.',
+            explica: 'Naves grandes, aparcamientos y una autovía: se llega en coche.',
           },
         ],
         mision: [
@@ -154,7 +154,7 @@ export default {
           ['Plaza mayor porticada', 'Siglos XVI y XVII'],
           ['Ensanche en cuadrícula', 'Desde 1860'],
           ['Polígonos de bloques', 'Años cincuenta a setenta'],
-          ['Urbanizaciones y centros comerciales junto a la autopista', 'Desde los años ochenta'],
+          ['Urbanizaciones y centros comerciales junto a la autovía', 'Desde los años ochenta'],
         ],
         mision: [
           'Ordena las seis.',
@@ -248,7 +248,7 @@ export default {
             texto: 'Un barrio obrero del centro se pone de moda.',
             ops: [
               [
-                'Limitar las viviendas turísticas',
+                'Limitar los pisos turísticos',
                 { v: 15, d: -5 },
                 'Los vecinos se quedan. Algunos propietarios protestan.',
               ],

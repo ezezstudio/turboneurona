@@ -14,7 +14,7 @@ export default {
     mas2: [
       [
         'Diez grados más',
-        'Con una energía de activación de unos 50 kJ/mol, subir 10 °C casi dobla la velocidad. Por eso el refrigerador conserva los alimentos.',
+        'Con una energía de activación de unos 50 kJ/mol, subir 10 °C casi dobla la velocidad. Por eso la nevera conserva los alimentos.',
       ],
       [
         'El tiempo de semirreacción',

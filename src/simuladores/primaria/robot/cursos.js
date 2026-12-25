@@ -13,7 +13,7 @@ export default {
   mas5: [
     [
       'Robots de verdad',
-      'Un robot tiene sensores, que son como sus sentidos, un cerebro electrónico que decide y motores que lo mueven. Los aspiradores automáticos notan los muebles y cambian de dirección.',
+      'Un robot tiene sensores, que son como sus sentidos, un ordenador que decide y motores que lo mueven. Los aspiradores automáticos notan los muebles y cambian de dirección.',
     ],
   ],
   mas6: [

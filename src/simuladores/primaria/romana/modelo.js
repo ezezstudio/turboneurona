@@ -25,7 +25,7 @@ export const EDIFICIOS = [
     id: 'casas',
     nombre: 'Ínsula',
     gente: 200,
-    dice: 'Un edificio de viviendas de alquiler, donde vivía casi todo el mundo. Abajo había tiendas.',
+    dice: 'Un bloque de pisos de alquiler, donde vivía casi todo el mundo. Abajo había tiendas.',
     d: `<rect x="12" y="14" width="56" height="58" fill="#e3a96f" stroke="#8a5a2c"/><path d="M8 15L16 5H64L72 15z" fill="#c8553d" stroke="#7c2d1b"/>${[21, 37].map(y => [19, 35, 51].map(x => `<rect x="${x}" y="${y}" width="10" height="10" fill="#5b4326"/>`).join('')).join('')}${arcos(57, 3, 17, 14)}`,
   },
   {

@@ -112,7 +112,7 @@ export default {
       [
         'Consigue agua a unos 40 °C para una ducha, juntando agua a más de 60 y a menos de 20.',
         'Con la misma cantidad, la final queda en medio.',
-        'Así se hace en la ducha: mezcla agua fría y caliente.',
+        'Así funciona el grifo: mezcla agua fría y caliente.',
         s => s.igual && Math.abs(s.f - 40) <= 2 && Math.max(s.a, s.b) > 60 && Math.min(s.a, s.b) < 20,
       ],
       [

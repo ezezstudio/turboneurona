@@ -12,7 +12,7 @@ export default {
     ],
     2: [
       'Prueba para la parasíntesis: quita el prefijo y quita el sufijo. Si ninguna de las dos palabras que quedan existe («rojecer», «enrojo»), es parasintética. «Inmoralidad» no lo es: existe «inmoral» y existe «moralidad».',
-      'Hay más formas de crear palabras: siglas (ONU), acrónimos (ovni, informática), acortamientos (foto) y préstamos (fútbol).',
+      'Hay más formas de crear palabras: siglas (ONU), acrónimos (ovni, informática), acortamientos (boli) y préstamos (fútbol).',
       'Al explicar una palabra: categoría, estructura, tipo y significado de cada morfema.',
     ],
     mas1: [['Interfijos', 'Piezas sin significado que unen: pan-ad-ero, polv-ar-eda.']],

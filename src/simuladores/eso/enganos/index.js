@@ -14,7 +14,7 @@ export default {
       'Una buena contraseña es larga y distinta en cada sitio. Un gestor de contraseñas te las recuerda.',
     ],
     3: [
-      'La verificación en dos pasos pide algo que sabes y algo que tienes. Nunca des a nadie un código que te llegue al teléfono.',
+      'La verificación en dos pasos pide algo que sabes y algo que tienes. Nunca des a nadie un código que te llegue al móvil.',
       'Antes de compartir una noticia, busca quién la firma, la fecha y si la cuentan otros medios.',
     ],
     4: [
@@ -61,7 +61,7 @@ export default {
         cosas: [
           ['«Tu paquete está retenido. Paga 1,99 € en correos-envios.top»', 't', 'la dirección no es la de Correos.'],
           ['«Mañana hay examen de Mates. Traed calculadora», en el grupo de clase', 'f', 'no pide nada raro.'],
-          ['«¡Has ganado un teléfono! Solo hoy»', 't', 'no se gana un sorteo en el que no has participado.'],
+          ['«¡Has ganado un móvil! Solo hoy»', 't', 'no se gana un sorteo en el que no has participado.'],
           ['«Hola, mamá, este es mi número nuevo. Necesito dinero»', 't', 'llama al número de siempre.'],
           ['Un código que llega justo después de que tú inicies sesión', 'f', 'lo has pedido tú. No lo compartas.'],
           ['«Su cuenta será bloqueada en 2 horas. Pulse aquí»', 't', 'los bancos no avisan así.'],

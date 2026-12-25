@@ -4,7 +4,7 @@ export default {
     'Con luces encendidas y apagadas se pueden escribir números. Cada luz vale una cantidad, y se suman las que están encendidas.',
   ],
   5: [
-    'Nosotros contamos con diez cifras, del 0 al 9. Las máquinas digitales usan solo dos: 0 y 1. A cada cifra se le llama bit, y a ocho juntas, byte.',
+    'Nosotros contamos con diez cifras, del 0 al 9. Los ordenadores usan solo dos: 0 y 1. A cada cifra se le llama bit, y a ocho juntas, byte.',
   ],
   6: [
     'En nuestro sistema, cada posición vale diez veces más que la de su derecha: 1, 10, 100. En el binario vale el doble: 1, 2, 4, 8, 16. Son las potencias de 2.',

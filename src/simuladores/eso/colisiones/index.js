@@ -24,7 +24,7 @@ export default {
       'No basta con chocar: hace falta una energía mínima, la energía de activación. Al calentar, más partículas llegan a ella.',
       'Un catalizador baja esa barrera y no se gasta. Las enzimas de tu cuerpo son catalizadores.',
     ],
-    mas3: [['El refrigerador', 'El frío no mata a las bacterias, pero frena las reacciones que estropean la comida.']],
+    mas3: [['La nevera', 'El frío no mata a las bacterias, pero frena las reacciones que estropean la comida.']],
     mas4: [
       [
         'El catalizador del coche',

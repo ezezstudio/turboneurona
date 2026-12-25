@@ -1,7 +1,7 @@
 import { TINTA, AZUL, VERDE, ROJO, NARANJA, MORADO, rect, circ, linea, texto } from '../../../motor/trazos.js';
 
 const N = {
-  a: [80, 240, 'Teléfono'],
+  a: [80, 240, 'Tu móvil'],
   b: [280, 110, 'R1'],
   c: [280, 370, 'R2'],
   d: [480, 240, 'R3'],
@@ -226,7 +226,7 @@ export default {
         s => s.ru && s.t > 80,
       ],
       [
-        'Deja al teléfono sin conexión cortando solo dos cables.',
+        'Deja al móvil sin conexión cortando solo dos cables.',
         'Busca el punto débil de la red: cerca de los extremos.',
         'Por eso los servicios importantes tienen varias conexiones.',
         s => !s.ru && s.n === 2,

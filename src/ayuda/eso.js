@@ -46,7 +46,7 @@ export default {
     ],
     [
       'Mide y apunta',
-      'Los datos están junto al dibujo, o debajo si usas un teléfono, con sus unidades. Tres o cuatro medidas bien repartidas suelen bastar para ver si crece, baja o se queda igual.',
+      'Los datos están junto al dibujo, o debajo si usas un móvil, con sus unidades. Tres o cuatro medidas bien repartidas suelen bastar para ver si crece, baja o se queda igual.',
     ],
     [
       'Busca la ley',

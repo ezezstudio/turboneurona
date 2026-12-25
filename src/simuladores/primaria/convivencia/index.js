@@ -67,7 +67,7 @@ export default {
             texto: 'En el recreo, dos grupos quieren el mismo campo.',
             ops: [
               ['Proponemos medio recreo cada uno', { ami: 10, jus: 20 }, 'A nadie le toca todo, pero todos juegan.'],
-              ['Llegamos antes, así que es nuestro', { ami: -15, jus: -10 }, 'El otro grupo se va molesto.'],
+              ['Llegamos antes, así que es nuestro', { ami: -15, jus: -10 }, 'El otro grupo se va enfadado.'],
               ['Nos vamos sin decir nada', { ami: 0, jus: -5 }, 'Hoy no hay pelea, pero mañana pasará lo mismo.'],
             ],
           },
@@ -109,7 +109,7 @@ export default {
           {
             texto: 'Hoy lo vuelven a hacer delante de ti.',
             ops: [
-              ['Digo: «Ya basta, no tiene gracia»', { jus: 20, ami: 5 }, 'Dos compañeros te dan la razón.'],
+              ['Digo: «Ya vale, no tiene gracia»', { jus: 20, ami: 5 }, 'Dos compañeros te dan la razón.'],
               ['Insulto al que lo dice', { jus: -10, ami: -10 }, 'Ahora hay dos peleas.'],
               ['Miro a otro lado', { jus: -10 }, 'Siguen con la broma.'],
             ],

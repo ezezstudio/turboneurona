@@ -170,8 +170,8 @@ const cuadros = computed(() => E.dib.flat().filter(Boolean).length),
     <template #mas
       ><h2>Encendido o apagado</h2>
       <p>
-        Las computadoras u ordenadores funcionan con millones de interruptores diminutos que solo pueden estar en dos
-        posiciones. Por eso usan números con solo dos cifras, 0 y 1.
+        Los ordenadores funcionan con millones de interruptores diminutos que solo pueden estar en dos posiciones. Por
+        eso usan números con solo dos cifras, 0 y 1.
       </p></template
     >
   </Simulador>

@@ -20,7 +20,7 @@ export default {
   mas6: [
     [
       'Ni una cosa ni otra',
-      'El silicio es un semiconductor: conduce solo en ciertas condiciones. Con él se fabrican los chips de los aparatos electrónicos y las placas solares.',
+      'El silicio es un semiconductor: conduce solo en ciertas condiciones. Con él se fabrican los chips de los ordenadores y las placas solares.',
     ],
   ],
 };

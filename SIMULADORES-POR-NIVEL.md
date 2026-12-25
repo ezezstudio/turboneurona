@@ -49,7 +49,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 | 1.º a 3.º | **Monedas y billetes** | Paga justo lo que cuesta cada cosa. |
 | 1.º a 3.º | **Ordena la frase** | Coloca las palabras para que la frase diga algo. |
 | 1.º a 3.º | **Pictogramas** | Pregunta en clase y cuenta las respuestas con dibujos. |
-| 1.º a 3.º | **Por la calle con cuidado** | Ve al colegio a pie, en bici y en coche sin correr peligro. |
+| 1.º a 3.º | **Por la calle con cuidado** | Ve al colegio andando, en bici y en coche sin correr peligro. |
 | 1.º a 3.º | **Saltos en la recta** | Suma y resta dando saltos por la recta de los números. |
 | 1.º a 3.º | **Unidades, decenas y centenas** | Junta cubitos de diez en diez y forma números hasta el 999. |
 | 1.º a 3.º | **Where is the cat?** | Mueve al gato y aprende a decir en inglés dónde está. |
@@ -368,7 +368,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 | 4.º | **La Unión Europea** | Quién propone, quién aprueba y cómo ha crecido. |
 | 4.º | **La zona habitable** | Pon un planeta alrededor de una estrella y busca agua líquida. |
 | 4.º | **Las declinaciones latinas** | Mira la terminación y di qué hace cada palabra. |
-| 4.º | **Los guisantes de Mendel** | Cruza plantas de guisante (arveja o chícharo) y compara lo esperado con lo que sale. |
+| 4.º | **Los guisantes de Mendel** | Cruza plantas y compara lo esperado con lo que sale. |
 | 4.º | **Mitosis y meiosis** | Ordena las fases y compara lo que sale de cada división. |
 | 4.º | **Nubes de puntos** | Mueve los puntos y mira cómo cambian la recta y la correlación. |
 | 4.º | **Pedir un préstamo** | Cambia el plazo y el interés, y mira cuánto acabas pagando. |

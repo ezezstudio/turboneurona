@@ -256,7 +256,7 @@ export default {
             dibujo: MAPA,
             p: 'Una carretera tiene que cruzar la cordillera. ¿Por dónde pasa mejor?',
             ops: ['Por la parte más baja entre dos montañas', 'Por el pico más alto', 'Da igual'],
-            explica: 'Ese paso bajo se llama puerto de montaña, paso o abra.',
+            explica: 'Ese paso bajo se llama puerto de montaña.',
           },
         ],
       },

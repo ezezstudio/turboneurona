@@ -12,7 +12,7 @@ export default {
     mas2: [
       [
         'Consecuencias',
-        'El encuentro cambió la comida de medio mundo: de América llegaron el tomate, la patata o papa, el maíz y el cacao. Pero también llevó a América guerras, trabajo forzado y enfermedades que mataron a millones de personas.',
+        'El encuentro cambió la comida de medio mundo: de América llegaron el tomate, la patata, el maíz y el cacao. Pero también llevó a América guerras, trabajo forzado y enfermedades que mataron a millones de personas.',
       ],
       [
         'Tordesillas',
@@ -119,7 +119,7 @@ export default {
           'A este intercambio se le llama colombino.',
         ],
         cosas: [
-          ['Patata o papa', 'a', 'viene de los Andes.'],
+          ['Patata', 'a', 'viene de los Andes.'],
           ['Caballo', 'e', 'allí había desaparecido hacía miles de años.'],
           ['Tomate', 'a', 'se cultivaba en México.'],
           ['Trigo', 'e', 'era el cereal del Mediterráneo.'],

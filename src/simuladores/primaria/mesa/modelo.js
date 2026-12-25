@@ -27,8 +27,8 @@ export const PRODUCTOS = [
       p('cisterna', 'Llevar la leche en un camión cisterna', 'Camionera', 3, 3),
       p('hierve', 'Calentar la leche para matar los microbios', 'Técnico de la fábrica', 2, 5),
       p('fermento', 'Añadir fermentos y envasar', 'Operaria de la fábrica', 2, 14),
-      p('frio', 'Llevar los yogures en un camión refrigerado', 'Camionero', 3, 5),
-      p('super', 'Vender en el refrigerador del supermercado', 'Reponedora', 3, 14),
+      p('frio', 'Llevar los yogures en un camión frigorífico', 'Camionero', 3, 5),
+      p('super', 'Vender en la nevera del supermercado', 'Reponedora', 3, 14),
     ],
   },
   {

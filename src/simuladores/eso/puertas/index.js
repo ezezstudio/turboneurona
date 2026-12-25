@@ -24,7 +24,7 @@ export default {
     mas4: [
       [
         'La puerta universal',
-        'Con solo puertas NAND se puede construir cualquier circuito. Una computadora u ordenador entero, por ejemplo.',
+        'Con solo puertas NAND se puede construir cualquier circuito. Un ordenador entero, por ejemplo.',
       ],
       ['Álgebra de Boole', 'AND se escribe como un producto y OR, como una suma: S = A·B + C.'],
     ],

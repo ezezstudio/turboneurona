@@ -4,7 +4,7 @@ import { numero } from '../../../motor/lienzo.js';
 const B = {
   pan: ['Pan', 0.25, 1.5, 100],
   gas: ['Gasolina', 0.4, 1.6, 80],
-  ten: ['Calzado de una marca', 2.2, 80, 60],
+  ten: ['Zapatillas de una marca', 2.2, 80, 60],
   via: ['Viaje de vacaciones', 1.6, 600, 40],
   sal: ['Sal', 0.1, 0.6, 50],
 };
@@ -105,7 +105,7 @@ export default {
         s => s.b === 'pan' && s.vi > 5,
       ],
       [
-        'Sube los ingresos de la marca de calzado al menos un 20 %.',
+        'Sube los ingresos de la marca de zapatillas al menos un 20 %.',
         'Hay otras marcas. ¿Subir o bajar?',
         'Con demanda elástica, conviene bajar. Pero ojo: ingresos no son beneficios.',
         s => s.b === 'ten' && s.vi >= 20,

@@ -36,10 +36,7 @@ export default {
         'Dos trampas',
         '«Si llueve, me mojo. Me he mojado. Luego ha llovido» no es válido: te pudo mojar un aspersor. Es la falacia de afirmar el consecuente.',
       ],
-      [
-        'Dentro de un chip',
-        'Toda la informática se basa en esto: las puertas lógicas hacen ∧, ∨ y ¬ con electricidad.',
-      ],
+      ['Los ordenadores', 'Toda la informática se basa en esto: las puertas lógicas hacen ∧, ∨ y ¬ con electricidad.'],
     ],
   },
   lab: {

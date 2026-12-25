@@ -8,7 +8,7 @@ export default {
   cursos: {
     1: [
       'El Estado puede influir en la economía. La política fiscal usa el gasto público y los impuestos, y la decide el Gobierno. La monetaria usa los tipos de interés y la cantidad de dinero: en la zona euro, la decide el Banco Central Europeo.',
-      'Son expansivas si animan la economía: más gasto, menos impuestos, tipos bajos. Bajan el desempleo, pero pueden subir los precios. Las contractivas hacen lo contrario.',
+      'Son expansivas si animan la economía: más gasto, menos impuestos, tipos bajos. Bajan el paro, pero pueden subir los precios. Las contractivas hacen lo contrario.',
       'Si se gasta más de lo que se ingresa hay déficit, y se cubre con deuda. Los intereses de esa deuda son un gasto más el año siguiente.',
     ],
     mas1: [
@@ -19,7 +19,7 @@ export default {
       ],
       [
         'La estanflación',
-        'En los años setenta, el petróleo se encareció y hubo a la vez desempleo e inflación. Las recetas de siempre no servían.',
+        'En los años setenta, el petróleo se encareció y hubo a la vez paro e inflación. Las recetas de siempre no servían.',
       ],
     ],
   },
@@ -68,7 +68,7 @@ export default {
       };
     },
     etiqueta: s =>
-      `Año ${s.y}: desempleo del ${numero(s.u, 1)} %, inflación del ${numero(s.p, 1)} % y deuda del ${numero(s.D, 0)} %`,
+      `Año ${s.y}: paro del ${numero(s.u, 1)} %, inflación del ${numero(s.p, 1)} % y deuda del ${numero(s.D, 0)} %`,
     dibuja(s) {
       const G = (x, k, M, m, t, c, z) => {
         const g = grafica({
@@ -90,7 +90,7 @@ export default {
       };
       return (
         rect(0, 0, 960, 480, '#f8fafc') +
-        G(60, 0, 32, 0, 'Desempleo', ROJO, [0, 10]) +
+        G(60, 0, 32, 0, 'Paro', ROJO, [0, 10]) +
         G(375, 1, 12, -4, 'Inflación', NARANJA, [1, 3]) +
         G(690, 2, 160, 0, 'Deuda (% del PIB)', MORADO, [0, 90])
       );
@@ -108,14 +108,14 @@ export default {
       datos: [
         ['Año', s.y],
         ['Crecimiento del último año', s.y ? `${s.pi < 0 ? '−' : ''}${numero(Math.abs(s.pi), 1)} %` : 'crisis'],
-        ['Desempleo', `${numero(s.u, 1)} %`],
+        ['Paro', `${numero(s.u, 1)} %`],
         ['Inflación', `${numero(s.p, 1)} %`],
         ['Deuda', `${numero(s.D, 0)} % del PIB`],
       ],
     }),
     misiones: [
       [
-        'Baja el desempleo del 10 %.',
+        'Baja el paro del 10 %.',
         'Anima la economía durante varios años.',
         'Más gasto o tipos bajos dan empleo. Mira a cambio de qué.',
         s => s.y > 0 && s.u < 10,
@@ -123,17 +123,17 @@ export default {
       [
         'Recalienta la economía hasta pasar del 8 % de inflación.',
         'Todo al máximo y durante años.',
-        'Cuando casi no queda desempleo, animar más solo sube los precios.',
+        'Cuando casi no queda paro, animar más solo sube los precios.',
         s => s.p > 8,
       ],
       [
         'Prueba la austeridad: recorta 3 puntos o más de gasto en plena crisis, durante dos años.',
         'Hazlo desde el principio.',
-        'El desempleo sube, y la deuda, en porcentaje, casi no mejora porque el PIB se encoge.',
+        'El paro sube, y la deuda, en porcentaje, casi no mejora porque el PIB se encoge.',
         s => s.y >= 2 && s.g <= -3 && s.u > 18,
       ],
       [
-        'Consigue el equilibrio: desempleo por debajo del 10 %, inflación entre 1 y 3,5 % y deuda por debajo de 100, después de cuatro años o más.',
+        'Consigue el equilibrio: paro por debajo del 10 %, inflación entre 1 y 3,5 % y deuda por debajo de 100, después de cuatro años o más.',
         'Anima al principio con los tipos y ve frenando a tiempo.',
         'Es lo que intenta cualquier Gobierno, y casi nunca sale a la vez.',
         s => s.y >= 4 && s.bien && s.D < 100,

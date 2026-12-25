@@ -34,7 +34,7 @@ const HACES = [
   [510, 540, 'Vas al colegio'],
   [540, 840, 'Estás en clase'],
   [840, 930, 'Comes'],
-  [930, 1140, 'Juegas y haces la tarea'],
+  [930, 1140, 'Juegas y haces deberes'],
   [1140, 1230, 'Te bañas y cenas'],
   [1230, 1290, 'Lees un cuento en la cama'],
   [1290, 1441, 'Hora de dormir'],

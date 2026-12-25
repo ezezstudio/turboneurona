@@ -47,11 +47,11 @@ export default {
     ],
     [
       'Mira qué ha pasado',
-      'Junto al dibujo, o debajo si usas un teléfono, está lo que pasa ahora mismo. En «Explicación» está el porqué, contado para tu curso.',
+      'Junto al dibujo, o debajo si usas un móvil, está lo que pasa ahora mismo. En «Explicación» está el porqué, contado para tu curso.',
     ],
     [
       'Haz las misiones',
-      'Son retos que se resuelven moviendo el dibujo. En el teléfono, la misión está siempre abajo. Si no te sale, pide una pista. Puedes hacerlas en el orden que quieras.',
+      'Son retos que se resuelven moviendo el dibujo. En el móvil, la misión está siempre abajo. Si no te sale, pide una pista. Puedes hacerlas en el orden que quieras.',
     ],
     ['Vuelve a empezar', 'El botón «Empezar de nuevo» lo deja todo como al principio.'],
   ],

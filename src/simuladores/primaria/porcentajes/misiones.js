@@ -30,7 +30,7 @@ export const MISIONES = [
     prueba: s => s.n === 20 && s.total === 50,
   },
   {
-    texto: 'Hay un 30 % de descuento en unos zapatos de 60 €. Haz que se vea cuánto te rebajan.',
+    texto: 'Hay un 30 % de descuento en unas zapatillas de 60 €. Haz que se vea cuánto te rebajan.',
     pista: 'Descuento del 30 %, cantidad de 60.',
     logro: 'Te rebajan 18 €, así que pagas 42 €.',
     prueba: s => s.n === 30 && s.total === 60,
