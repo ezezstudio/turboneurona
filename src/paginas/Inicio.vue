@@ -24,7 +24,7 @@ const niveles = NIVELES.map(n => {
 
 <template>
   <main class="inicio">
-    <h1>¿En qué nivel estás?</h1>
+    <h1>Elige un nivel</h1>
     <p class="limpia">
       Simuladores para aprender moviendo las cosas y viendo qué pasa. Gratis, sin anuncios, sin cookies y sin registro.
       <router-link :to="direccion('privacidad')">Privacidad y seguridad</router-link>
@@ -35,8 +35,10 @@ const niveles = NIVELES.map(n => {
           ><Portadilla :ficha="n.ficha" />
           <h2>{{ n.nombre }}</h2></router-link
         >
-        <p class="edad">{{ n.edad }}. {{ plural(n.total, 'simulador', 'simuladores') }}.</p>
-        <p>{{ n.texto }}</p>
+        <p class="edad">
+          {{ n.edad }}<span>. {{ plural(n.total, 'simulador', 'simuladores') }}.</span>
+        </p>
+        <p class="resumen">{{ n.texto }}</p>
         <div class="cursos" role="group" :aria-label="`Cursos de ${n.nombre}`">
           <router-link
             v-for="c in n.cursos"
@@ -120,12 +122,54 @@ p {
 .areas {
   font-size: 0.95rem;
 }
+/* En el móvil caben los tres niveles: el dibujo, pequeño, y a su lado el nombre */
 @media (max-width: 640px) {
   .inicio {
-    padding: 24px 16px 48px;
+    padding: 18px 16px 40px;
   }
   h1 {
     font-size: 1.7rem;
+  }
+  ul {
+    margin-top: 12px;
+    gap: 0;
+  }
+  li {
+    display: grid;
+    grid-template-columns: 104px 1fr;
+    column-gap: 14px;
+    padding: 14px 0;
+    border-top: 1px solid var(--p-surface-200);
+  }
+  .entra {
+    display: contents;
+  }
+  .entra .portadilla {
+    grid-row: 1 / 3;
+    align-self: start;
+    aspect-ratio: 4 / 3;
+  }
+  h2 {
+    margin: 0;
+    font-size: 1.4rem;
+  }
+  .resumen,
+  .edad span,
+  .areas {
+    display: none;
+  }
+  .edad {
+    grid-column: 2;
+    margin: 0;
+    font-weight: 400;
+  }
+  .cursos {
+    grid-column: 1 / -1;
+    margin: 10px 0 0;
+  }
+  .cursos a {
+    flex: 1;
+    min-width: 44px;
   }
 }
 </style>

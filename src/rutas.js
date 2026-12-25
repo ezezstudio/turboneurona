@@ -27,9 +27,8 @@ async function componenteDe(id) {
 }
 const VISTAS = {
   inicio: () => ({ component: Inicio }),
-  /* Las materias de un nivel son la misma página con otro filtro: `vista` evita que se vuelva a montar */
-  nivel: p => ({ component: Portada, props: { nivel: p.nivel, materia: 'todas' }, meta: { vista: p.nivel } }),
-  materia: p => ({ component: Portada, props: { nivel: p.nivel, materia: p.materia }, meta: { vista: p.nivel } }),
+  nivel: p => ({ component: Portada, props: { nivel: p.nivel } }),
+  materia: p => ({ component: Portada, props: { nivel: p.nivel, materia: p.materia } }),
   ayuda: p => ({ component: () => import('./paginas/Ayuda.vue'), props: { nivel: p.nivel } }),
   simulador: p => ({ component: () => componenteDe(p.ficha.id) }),
   colaborar: () => ({ component: () => import('./paginas/Colaborar.vue') }),
@@ -44,14 +43,15 @@ export const rutas = createRouter({
       return {
         ...vista,
         path: pagina.ruta,
-        meta: { ...vista.meta, pagina, nivel: pagina.nivel, ficha: pagina.ficha },
+        meta: { pagina, nivel: pagina.nivel, ficha: pagina.ficha },
       };
     }),
     { path: '/:resto(.*)*', redirect: antigua },
   ],
   scrollBehavior(a, de, guardado) {
     if (a.hash) return { el: a.hash };
-    if (de.matched.length && esLaMisma(a, de)) return false;
+    /* Elegir curso cambia la pantalla de una portada; en una actividad, solo la explicación */
+    if (de.matched.length && esLaMisma(a, de) && a.meta.ficha) return false;
     return guardado || { top: 0 };
   },
 });
@@ -72,8 +72,8 @@ rutas.beforeEach(({ path, query, hash, meta }) => {
   if (meta.pagina && path !== meta.pagina.ruta) return { path: meta.pagina.ruta, query };
 });
 
-/* Los filtros de una portada cambian la dirección, pero no la página */
-const esLaMisma = (a, de) => a.path === de.path || (!!a.meta.vista && a.meta.vista === de.meta.vista);
+/* El curso va detrás de una interrogación: cambia la dirección, pero no la página */
+const esLaMisma = (a, de) => a.path === de.path;
 
 /* Con servidor, cada enlace carga la página completa, como en una web normal. Así el registro del servidor cuenta
    todas las visitas, sin código de estadísticas, y siempre se ve la última versión publicada. */
@@ -87,7 +87,7 @@ rutas.beforeEach((a, de) => {
 rutas.beforeResolve(async ({ meta }) => {
   if (meta.ficha) meta.ficha = await cargaSimulador(meta.ficha.id);
 });
-/* La última portada que se ha visto de cada nivel, con sus filtros, para volver a ella tal como estaba */
+/* La última portada que se ha visto de cada nivel, con lo que se había elegido, para volver a ella tal como estaba */
 const MEMORIA = 'portadas';
 function recuerda() {
   try {
@@ -99,13 +99,13 @@ function recuerda() {
 const vistas = shallowReactive(recuerda());
 export const portada = nivel => vistas[nivel] ?? { path: direccion(nivel) };
 
-rutas.afterEach(({ path, query, meta: { nivel, vista, pagina } }) => {
-  if (vista) {
+rutas.afterEach(({ path, query, meta: { nivel, pagina } }) => {
+  if (['nivel', 'materia'].includes(pagina.tipo)) {
     vistas[nivel] = { path, query };
     try {
       sessionStorage.setItem(MEMORIA, JSON.stringify(vistas));
     } catch {
-      /* Hay navegadores que no dejan guardar nada: se vuelve a la portada sin filtros */
+      /* Hay navegadores que no dejan guardar nada: se vuelve a la portada del nivel */
     }
   }
   document.title = tituloDe(pagina);

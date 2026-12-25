@@ -357,13 +357,13 @@ svg text {
   .simulador > .escena {
     padding: 14px 16px 20px;
   }
-  .cabecera:has(.todos) {
+  .cabecera:has(.corto) {
     flex-wrap: nowrap;
     gap: 8px;
     min-height: 52px;
     padding-block: 4px;
   }
-  .todos .p-button-label {
+  .corto .p-button-label {
     display: none;
   }
   .titular {
@@ -385,7 +385,7 @@ svg text {
 }
 
 @media (max-width: 380px) {
-  .cabecera:has(.todos) .marca span {
+  .cabecera:has(.corto) .marca span {
     display: none;
   }
 }

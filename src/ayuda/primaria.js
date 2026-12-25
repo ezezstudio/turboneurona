@@ -36,7 +36,10 @@ export default {
       altura(s) ? '¡Sube! Los globos tiran más que el peso.' : 'No sube. Pon más globos o quita peso a la caja.',
   },
   pasos: [
-    ['Elige un tema', 'Entra en Primaria y toca un dibujo. Arriba puedes elegir tu curso para ver solo lo tuyo.'],
+    [
+      'Elige un tema',
+      'Entra en Primaria, elige tu curso y después una asignatura. Verás solo los simuladores de tu curso.',
+    ],
     [
       'Toca y mueve',
       'Debajo del dibujo están los mandos. Muchos dibujos también se pueden tocar o arrastrar.',

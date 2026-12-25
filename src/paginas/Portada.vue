@@ -1,101 +1,175 @@
 <script setup>
+/* La portada de un nivel. Se elige una cosa en cada pantalla: el curso, la asignatura y el simulador.
+     /primaria/                      los cursos
+     /primaria/?curso=4              las asignaturas de 4.º   (curso=todos: las de todos los cursos)
+     /primaria/lengua/?curso=4       los simuladores de Lengua de 4.º
+     /primaria/?curso=4&ver=todo     los simuladores de 4.º, de todas las asignaturas
+   Con `elige=curso` se vuelve a los cursos sin perder la asignatura. */
 import { computed, ref } from 'vue';
-import { useRoute, useRouter } from 'vue-router';
+import { useRoute } from 'vue-router';
 import InputText from 'primevue/inputtext';
 import { CATALOGO } from '../simuladores/catalogo.js';
 import { nivelDe } from '../simuladores/niveles.js';
 import { direccion } from '../paginas.js';
-import { comoOpciones, cursosDe, useCurso } from '../motor/curso.js';
+import { cursosDe, useCurso } from '../motor/curso.js';
 import { plural } from '../motor/usos.js';
 import Portadilla from '../componentes/Portadilla.vue';
 
 const props = defineProps({ nivel: String, materia: String });
-const { nivel } = props;
-const { cursos } = nivelDe(nivel),
-  { areas, materias: todas } = CATALOGO[nivel];
+const { nombre: nombreNivel, cursos } = nivelDe(props.nivel),
+  { areas, materias } = CATALOGO[props.nivel];
+const area = areas.find(a => a.id === props.materia);
 const ruta = useRoute(),
-  rutas = useRouter();
-const curso = useCurso(),
-  cursoElegido = computed({
-    get: () => curso.value ?? 0,
-    set: v => {
-      curso.value = v || null;
-    },
-  });
-/* Cada materia tiene su propia dirección, para poder guardarla */
-const materia = computed({
-  get: () => props.materia,
-  set: v => {
-    rutas.replace({ path: direccion(nivel, v !== 'todas' && v), query: ruta.query });
-  },
+  { path } = ruta,
+  curso = useCurso();
+
+const pantalla = computed(() => {
+  const { curso: pedido, ver, elige } = ruta.query;
+  if (elige === 'curso') return 'cursos';
+  if (area || ver) return 'simuladores';
+  return curso.value || pedido === 'todos' ? 'asignaturas' : 'cursos';
 });
-const titulo = computed(() => ruta.meta.pagina.titulo);
-/* Buscar sin que importen las tildes ni las mayúsculas */
+
+/* Los apartados de una asignatura con los simuladores de un curso. Sin asignatura o sin curso, los de todos. */
+const apartados = (idArea, c) =>
+  materias
+    .filter(m => !idArea || m.areas.includes(idArea))
+    .map(m => ({ ...m, simuladores: m.simuladores.filter(s => !c || cursosDe(s).includes(c)) }))
+    .filter(m => m.simuladores.length);
+const sinRepetir = lista => [...new Map(lista.flatMap(m => m.simuladores).map(s => [s.id, s])).values()];
+
+/* Cursos */
+const conCursos = computed(() =>
+  cursos.map(c => ({ c, total: sinRepetir(apartados(area?.id, c)).length })).filter(o => o.total),
+);
+
+/* Asignaturas */
+const queryCurso = computed(() => ({ curso: curso.value || undefined }));
+const deCuantas = s => new Set(materias.filter(m => m.simuladores.some(o => o.id === s.id)).flatMap(m => m.areas)).size;
+/* Cada una enseña un dibujo suyo, y no el que ya ha salido en otra */
+const asignaturas = computed(() => {
+  const usados = new Set();
+  return areas
+    .map(a => ({ ...a, lista: sinRepetir(apartados(a.id, curso.value)) }))
+    .filter(a => a.lista.length)
+    .map(a => {
+      const ficha = a.lista.find(s => deCuantas(s) === 1) ?? a.lista.find(s => !usados.has(s.id)) ?? a.lista[0];
+      usados.add(ficha.id);
+      return { ...a, ficha };
+    });
+});
+const totalCurso = computed(() => sinRepetir(apartados(null, curso.value)).length);
+
+/* Simuladores. Se buscan sin que importen las tildes ni las mayúsculas. */
 const llano = t =>
   t
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '');
 const busca = ref('');
-const materias = computed(() => {
+const buscando = computed(() => pantalla.value !== 'cursos' && !!busca.value.trim());
+const lista = computed(() => {
   const q = llano(busca.value.trim());
-  return todas
-    .filter(m => materia.value === 'todas' || m.areas.includes(materia.value))
+  return apartados(area?.id, curso.value)
     .map(m => ({
       ...m,
-      simuladores: m.simuladores.filter(
-        s =>
-          (!curso.value || cursosDe(s).includes(curso.value)) &&
-          llano(`${s.titulo} ${s.texto} ${m.nombre}`).includes(q),
-      ),
+      simuladores: m.simuladores.filter(s => llano(`${s.titulo} ${s.texto} ${m.nombre}`).includes(q)),
     }))
     .filter(m => m.simuladores.length);
 });
-const total = computed(() => new Set(materias.value.flatMap(m => m.simuladores.map(s => s.id))).size);
-const abre = s => ({ path: direccion(s.id), query: curso.value ? { curso: curso.value } : {} });
+const total = computed(() => sinRepetir(lista.value).length);
+
+const deQue = computed(() => (curso.value ? `${curso.value}.º de ${nombreNivel}` : `${nombreNivel}, todos los cursos`));
+const titulo = computed(
+  () =>
+    ({
+      cursos: 'Elige un curso',
+      asignaturas: 'Elige una asignatura',
+      simuladores: `${area?.nombre ?? 'Simuladores'} de ${curso.value ? `${curso.value}.º` : nombreNivel}`,
+    })[pantalla.value],
+);
 </script>
 
 <template>
   <main class="portada">
-    <div class="cabeza">
-      <h1>{{ titulo }}</h1>
-      <InputText v-model="busca" type="search" placeholder="Buscar un tema" aria-label="Buscar un tema" />
-    </div>
-    <div class="filtros">
-      <div>
-        <span>Curso</span
-        ><Opciones
-          v-model="cursoElegido"
-          :opciones="[{ id: 0, nombre: 'Todos' }, ...comoOpciones(cursos)]"
-          etiqueta="Curso"
-        />
-      </div>
-      <div>
-        <span>Materia</span
-        ><Opciones v-model="materia" :opciones="[{ id: 'todas', nombre: 'Todas' }, ...areas]" etiqueta="Materia" />
-      </div>
-    </div>
-    <p class="guia"><router-link :to="direccion(nivel, 'como-se-usa')">Cómo se usan</router-link></p>
-    <p class="cuantos" role="status">
-      {{
-        total
-          ? plural(total, 'simulador', 'simuladores')
-          : 'No hay ningún simulador así. Prueba con otra palabra o quita algún filtro.'
-      }}
+    <h1>{{ titulo }}</h1>
+    <p class="donde">
+      <template v-if="pantalla === 'cursos'">{{ area ? `${area.nombre}, ${nombreNivel}` : nombreNivel }}</template>
+      <template v-else>
+        <span v-if="pantalla === 'asignaturas'">{{ deQue }}</span>
+        <router-link :to="{ path, query: { ...ruta.query, elige: 'curso' } }">{{
+          curso ? 'Cambiar de curso' : 'Elegir curso'
+        }}</router-link>
+        <router-link
+          v-if="pantalla === 'simuladores'"
+          :to="{ path: direccion(nivel), query: { curso: curso ?? 'todos' } }"
+          >Cambiar de asignatura</router-link
+        >
+      </template>
     </p>
-    <section v-for="m in materias" :key="m.nombre">
-      <h2>{{ m.nombre }}</h2>
-      <ul>
-        <li v-for="s in m.simuladores" :key="s.id">
-          <router-link :to="abre(s)"
-            ><Portadilla :ficha="s" />
-            <h3>{{ s.titulo }}</h3>
-            <p>{{ s.texto }}</p>
-            <p class="curso">{{ s.curso }}</p></router-link
+
+    <template v-if="pantalla === 'cursos'">
+      <ul class="cursos">
+        <li v-for="{ c, total: n } in conCursos" :key="c">
+          <router-link :to="{ path, query: { ver: ruta.query.ver, curso: c } }"
+            ><strong>{{ c }}.º</strong><span>{{ plural(n, 'simulador', 'simuladores') }}</span></router-link
           >
         </li>
       </ul>
-    </section>
+      <p class="mas">
+        <router-link :to="{ path, query: { ver: ruta.query.ver, curso: area ? undefined : 'todos' } }"
+          >Ver todos los cursos</router-link
+        >
+        <router-link :to="direccion(nivel, 'como-se-usa')">Cómo se usan los simuladores</router-link>
+      </p>
+    </template>
+
+    <template v-else>
+      <InputText v-model="busca" type="search" placeholder="Buscar un tema" aria-label="Buscar un tema" />
+      <template v-if="pantalla === 'asignaturas' && !buscando">
+        <ul class="tarjetas">
+          <li v-for="a in asignaturas" :key="a.id">
+            <router-link :to="{ path: direccion(nivel, a.id), query: queryCurso }"
+              ><Portadilla :key="a.ficha.id" :ficha="a.ficha" />
+              <div>
+                <h2>{{ a.nombre }}</h2>
+                <p>{{ plural(a.lista.length, 'simulador', 'simuladores') }}</p>
+              </div></router-link
+            >
+          </li>
+        </ul>
+        <p class="mas">
+          <router-link :to="{ path: direccion(nivel), query: { ...ruta.query, ver: 'todo' } }"
+            >Ver los {{ totalCurso }} juntos</router-link
+          >
+          <router-link :to="direccion(nivel, 'como-se-usa')">Cómo se usan los simuladores</router-link>
+        </p>
+      </template>
+      <template v-else>
+        <p class="cuantos" role="status">
+          {{
+            total
+              ? plural(total, 'simulador', 'simuladores')
+              : 'No hay ningún simulador así. Prueba con otra palabra o cambia de curso.'
+          }}
+        </p>
+        <section v-for="m in lista" :key="m.nombre">
+          <h2 v-if="lista.length > 1 || !area">{{ m.nombre }}</h2>
+          <ul class="tarjetas">
+            <li v-for="s in m.simuladores" :key="s.id">
+              <router-link :to="{ path: direccion(s.id), query: queryCurso }"
+                ><Portadilla :ficha="s" />
+                <div>
+                  <h3>{{ s.titulo }}</h3>
+                  <p>{{ s.texto }}</p>
+                  <p v-if="!curso" class="curso">{{ s.curso }}</p>
+                </div></router-link
+              >
+            </li>
+          </ul>
+        </section>
+      </template>
+    </template>
   </main>
 </template>
 
@@ -105,95 +179,158 @@ const abre = s => ({ path: direccion(s.id), query: curso.value ? { curso: curso.
   margin: 0 auto;
   padding: 36px 28px 64px;
 }
-.cabeza {
+h1 {
+  font-size: 2.1rem;
+}
+p {
+  color: var(--p-surface-600);
+}
+.donde,
+.mas {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px 24px;
+  gap: 0 20px;
 }
-.cabeza input {
-  width: 280px;
-  min-height: 44px;
-}
-.filtros {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px 32px;
-  margin-top: 18px;
-}
-.filtros > div {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px 12px;
-}
-.filtros span {
+.donde span {
   font-weight: 700;
+  color: var(--p-surface-800);
 }
-.guia {
-  margin-top: 14px;
-}
-.guia a {
+.donde a,
+.mas a {
   display: inline-block;
   padding: 10px 0;
+}
+.donde {
+  min-height: 46px;
+}
+.mas {
+  margin-top: 28px;
+}
+input {
+  width: 100%;
+  max-width: 420px;
+  min-height: 44px;
+  margin-top: 8px;
 }
 .cuantos {
   margin-top: 14px;
 }
-h1 {
-  font-size: 2.1rem;
+ul {
+  list-style: none;
+  padding: 0;
+}
+.cursos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.cursos a {
+  display: grid;
+  gap: 2px;
+  padding: 18px 20px;
+  color: var(--p-surface-600);
+  text-decoration: none;
+  background: var(--p-surface-100);
+  border-radius: 6px;
+}
+.cursos a:hover {
+  background: var(--p-surface-200);
+}
+.cursos strong {
+  font-size: 2rem;
+  line-height: 1.2;
+  color: var(--p-primary-color);
 }
 section {
   margin-top: 24px;
   padding-top: 14px;
   border-top: 1px solid var(--p-surface-200);
 }
-h2 {
+section > h2 {
   font-size: 1.3rem;
   margin-bottom: 14px;
 }
-ul {
-  list-style: none;
-  padding: 0;
+.tarjetas {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
   gap: 32px 28px;
 }
-li a {
+input + .tarjetas {
+  margin-top: 24px;
+}
+.tarjetas a {
   display: block;
   color: inherit;
   text-decoration: none;
 }
+.tarjetas a > div:last-child {
+  margin-top: 12px;
+}
+.tarjetas h2 {
+  font-size: 1.35rem;
+}
 h3 {
-  margin: 12px 0 2px;
+  margin-bottom: 2px;
   font-size: 1.15rem;
   line-height: 1.3;
 }
-a:hover h3 {
+.tarjetas a:hover :is(h2, h3) {
   color: var(--p-primary-color);
   text-decoration: underline;
   text-underline-offset: 4px;
-}
-p {
-  color: var(--p-surface-600);
 }
 .curso {
   font-size: 0.9rem;
   margin-top: 4px;
 }
+/* En el móvil, cada tarjeta es una fila: el dibujo, pequeño, y a su lado el texto */
 @media (max-width: 640px) {
   .portada {
-    padding: 24px 16px 48px;
+    padding: 18px 16px 40px;
   }
   h1 {
     font-size: 1.7rem;
   }
-  .cabeza input {
-    width: 100%;
+  input {
+    max-width: none;
   }
-  .filtros > div {
-    width: 100%;
+  .cursos {
+    grid-template-columns: 1fr 1fr;
+  }
+  .cursos a {
+    padding: 14px 16px;
+  }
+  .tarjetas {
+    gap: 0;
+  }
+  input + .tarjetas {
+    margin-top: 10px;
+  }
+  .tarjetas a {
+    display: grid;
+    grid-template-columns: 104px 1fr;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 0;
+  }
+  .tarjetas li + li {
+    border-top: 1px solid var(--p-surface-200);
+  }
+  .tarjetas a > .portadilla {
+    align-self: start;
+    aspect-ratio: 4 / 3;
+  }
+  .tarjetas a > div:last-child {
+    margin-top: 0;
+  }
+  .tarjetas h2 {
+    font-size: 1.2rem;
+  }
+  section > p,
+  h3 + p {
+    line-height: 1.35;
   }
 }
 </style>

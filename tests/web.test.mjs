@@ -152,25 +152,30 @@ describe('direcciones', () => {
   ])
     test(`${desde} lleva a ${hasta}`, { timeout: 15000 }, async () => assert.equal(await llega(desde), hasta));
 
-  test('cada enlace pide la página al servidor; los filtros, no', { timeout: 20000 }, async () => {
+  test('cada enlace pide la página al servidor; elegir curso, no', { timeout: 20000 }, async () => {
     const pulsa = async (selector, texto) => {
       await n.js(`window.anterior = true;
         [...document.querySelectorAll('${selector}')].find(e => e.textContent.includes('${texto}')).click()`);
       await espera(1200);
       return n.js(`(window.anterior ? 'sigue en ' : 'carga ') + location.pathname + location.search`);
     };
+    /* Una elección en cada pantalla: curso, asignatura y simulador */
     await llega('/eso/');
-    assert.equal(await pulsa('.filtros button', 'Física'), 'sigue en /aula/eso/fisica/');
-    assert.equal(await pulsa('.filtros button', '3.º'), 'sigue en /aula/eso/fisica/?curso=3');
-    await n.js('scrollTo(0, 500)');
+    assert.equal(await pulsa('main li a', '3.º'), 'sigue en /aula/eso/?curso=3');
+    assert.equal(await pulsa('main li a', 'Física'), 'carga /aula/eso/fisica/?curso=3');
+    assert.equal(await pulsa('main a', 'Cambiar de curso'), 'sigue en /aula/eso/fisica/?curso=3&elige=curso');
+    assert.equal(await pulsa('main li a', '2.º'), 'sigue en /aula/eso/fisica/?curso=2');
+    assert.equal(await pulsa('main a', 'Cambiar de asignatura'), 'carga /aula/eso/?curso=2');
+    await llega('/eso/fisica/?curso=3');
+    await n.js('scrollTo(0, 300)');
     assert.equal(await pulsa('main li a', 'ley de Hooke'), 'carga /aula/eso/hooke/?curso=3');
     assert.equal(await pulsa('.cabecera .opciones button', '2.º'), 'sigue en /aula/eso/hooke/?curso=2');
-    /* «Ver todos» y el botón de atrás llevan a la portada con sus filtros, y atrás, además, a la misma altura */
+    /* «Ver todos» y el botón de atrás llevan a la portada con el curso elegido, y atrás, además, a la misma altura */
     assert.equal(await pulsa('.cabecera a', 'Ver todos'), 'carga /aula/eso/fisica/?curso=3');
     await n.js('history.go(-2)');
     await espera(1500);
     assert.equal(await n.js('location.pathname + location.search'), '/aula/eso/fisica/?curso=3');
-    assert.equal(await n.js('Math.round(scrollY)'), 500);
+    assert.equal(await n.js('Math.round(scrollY)'), 300);
   });
 
   test('una página descarga solo lo suyo', async () => {

@@ -7,6 +7,7 @@ import Opciones from './componentes/Opciones.vue';
 import { comoOpciones, explicados, useCursoDe } from './motor/curso.js';
 import Reportar from './componentes/Reportar.vue';
 import Pie from './componentes/Pie.vue';
+import { direccion } from './paginas.js';
 import { portada } from './rutas.js';
 import sitio from '../sitio.config.js';
 import { nivelDe } from './simuladores/niveles.js';
@@ -25,7 +26,7 @@ const cursos = computed(() => comoOpciones(explicados(ficha.value)));
         ><Logo /><span>{{ sitio.nombre }}</span></router-link
       ><template v-if="nivel"
         ><span class="pi pi-angle-right" aria-hidden="true"></span
-        ><router-link :to="portada(nivel.id)" class="nivel">{{ nivel.nombre }}</router-link></template
+        ><router-link :to="direccion(nivel.id)" class="nivel">{{ nivel.nombre }}</router-link></template
       >
     </nav>
     <div v-if="ficha" class="derecha">
@@ -38,7 +39,7 @@ const cursos = computed(() => comoOpciones(explicados(ficha.value)));
           :href="href"
           label="Ver todos"
           aria-label="Ver todos"
-          class="todos"
+          class="corto"
           icon="pi pi-th-large"
           severity="secondary"
           text
@@ -51,13 +52,15 @@ const cursos = computed(() => comoOpciones(explicados(ficha.value)));
         as="a"
         :href="href"
         label="Cambiar de nivel"
+        aria-label="Cambiar de nivel"
+        class="corto"
         icon="pi pi-sort-alt"
         severity="secondary"
         text
         @click="navigate"
     /></router-link>
   </header>
-  <router-view :key="ruta.meta.vista ?? ruta.path" />
+  <router-view :key="ruta.path" />
   <Reportar v-if="ficha" :key="ruta.path" :pagina="ruta.meta.pagina.ruta" :curso="curso" />
   <Pie :nivel="nivel" />
 </template>

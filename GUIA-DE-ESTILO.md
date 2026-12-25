@@ -33,6 +33,10 @@ Por eso, en los textos no se dice «la primera pestaña» ni «a la derecha»: s
 
 El orden dentro de la escena es siempre el mismo: selector, si no cabe junto al título; dibujo; instrucción o mensaje; mandos. En un ordenador, el dibujo y los mandos principales deben caber sin bajar por la página.
 
+## Cómo se llega a un simulador
+
+Se elige una sola cosa en cada pantalla: nivel, curso, asignatura y simulador. Cada elección tiene su dirección, y desde cualquiera se puede volver a la anterior. No se ponen filtros encima de una lista: si hace falta elegir algo más, es otra pantalla.
+
 ## Tres niveles, una misma web
 
 El aspecto y los botones son iguales en Primaria, ESO y Bachillerato. Lo que cambia es la profundidad:
