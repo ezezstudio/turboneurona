@@ -31,7 +31,7 @@ export default {
     mas2: [
       [
         'Valores de «se»',
-        'Reflexivo, recíproco, parte del verbo, pasiva refleja («Se venden pisos»), impersonal («Se vive bien») o sustituto de «le» («Se lo di»).',
+        'Reflexivo, recíproco, parte del verbo, pasiva refleja («Se venden casas»), impersonal («Se vive bien») o sustituto de «le» («Se lo di»).',
       ],
       [
         'Terminología',

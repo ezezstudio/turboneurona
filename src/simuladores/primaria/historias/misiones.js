@@ -26,7 +26,7 @@ export const MISIONES = [
   {
     texto: 'Haz que tu cuento tenga al menos dos finales y ninguna página suelta.',
     pista: 'Un final es una página sin opciones. A todas se tiene que poder llegar.',
-    logro: '¡Listo para que lo lea alguien! Pásale el ordenador y que elija.',
+    logro: '¡Listo para que lo lea alguien! Enséñale la pantalla y que elija.',
     prueba: s => s.propio && s.acaban >= 2 && !s.sueltas && s.escritas >= 4,
   },
 ];

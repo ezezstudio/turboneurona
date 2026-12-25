@@ -109,7 +109,7 @@ export default {
           },
           {
             texto:
-              'Un laboratorio ofrece dinero para una planta nueva si probáis un fármaco sin explicar bien los riesgos.',
+              'Un laboratorio ofrece dinero para una planta nueva si tu hospital prueba un fármaco sin explicar bien los riesgos.',
             ops: [
               [
                 'Rechazarlo',

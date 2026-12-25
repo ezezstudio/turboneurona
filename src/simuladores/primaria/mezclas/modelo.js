@@ -46,7 +46,7 @@ export function aplica(metodo, hay) {
         : { no: 'Todos los granos son pequeños y pasan por los agujeros.' };
   if (metodo === 'decantar')
     return tiene('aceite') && tiene('agua')
-      ? { saca: 'agua', dice: 'El agua está debajo. Se abre el grifo, cae el agua y se cierra al llegar el aceite.' }
+      ? { saca: 'agua', dice: 'El agua está debajo. Se abre la llave, cae el agua y se cierra al llegar el aceite.' }
       : { no: 'Se decantan dos líquidos que no se mezclan, y aquí no los hay.' };
   if (metodo === 'filtrar') {
     if (!tiene('agua')) return { no: 'Para filtrar hace falta un líquido.' };

@@ -67,7 +67,7 @@ export default {
             texto: 'En el recreo, dos grupos quieren el mismo campo.',
             ops: [
               ['Proponemos medio recreo cada uno', { ami: 10, jus: 20 }, 'A nadie le toca todo, pero todos juegan.'],
-              ['Llegamos antes, así que es nuestro', { ami: -15, jus: -10 }, 'El otro grupo se va enfadado.'],
+              ['Llegamos antes, así que es nuestro', { ami: -15, jus: -10 }, 'El otro grupo se va molesto.'],
               ['Nos vamos sin decir nada', { ami: 0, jus: -5 }, 'Hoy no hay pelea, pero mañana pasará lo mismo.'],
             ],
           },
@@ -109,7 +109,7 @@ export default {
           {
             texto: 'Hoy lo vuelven a hacer delante de ti.',
             ops: [
-              ['Digo: «Ya vale, no tiene gracia»', { jus: 20, ami: 5 }, 'Dos compañeros te dan la razón.'],
+              ['Digo: «Ya basta, no tiene gracia»', { jus: 20, ami: 5 }, 'Dos compañeros te dan la razón.'],
               ['Insulto al que lo dice', { jus: -10, ami: -10 }, 'Ahora hay dos peleas.'],
               ['Miro a otro lado', { jus: -10 }, 'Siguen con la broma.'],
             ],
@@ -137,7 +137,7 @@ export default {
           'Con respeto y sin callarte: así te escuchan mejor.',
         ],
         cosas: [
-          ['«Me molesta que cojas mis cosas sin pedirlas.»', 'a', 'cuenta el problema sin insultar.'],
+          ['«Me molesta que uses mis cosas sin pedirlas.»', 'a', 'cuenta el problema sin insultar.'],
           ['«¡Eres un ladrón!»', 'g', 'ataca a la persona.'],
           ['«Da igual, quédatelo.» (Y no da igual.)', 'c', 'el otro no se entera de lo que sientes.'],
           ['«No estoy de acuerdo, y te digo por qué.»', 'a', 'opina y da razones.'],

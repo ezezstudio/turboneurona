@@ -62,7 +62,7 @@ function pon(id, v) {
         deja.
       </p>
       <h2>El agua que no se ve</h2>
-      <p>Aquí solo contamos la del grifo. Para fabricar ropa o cultivar comida se usa muchísima más.</p>
+      <p>Aquí solo contamos la que sale por las tuberías. Para fabricar ropa o cultivar comida se usa muchísima más.</p>
       <h2>No todo depende de ti</h2>
       <p>Los gobiernos y las empresas tienen que hacer la mayor parte. Pero lo que haces en casa también cuenta.</p>
       <p class="nota">

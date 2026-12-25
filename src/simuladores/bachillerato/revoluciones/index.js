@@ -125,10 +125,10 @@ export default {
             explica: 'Lo usaron los bolcheviques contra la guerra, el hambre y los latifundios.',
           },
           {
-            p: 'Un gráfico enseña que el paro en Alemania sube de 1,5 a 6 millones entre 1929 y 1932, y también los votos nazis. ¿Qué puedes afirmar?',
+            p: 'Un gráfico enseña que el desempleo en Alemania sube de 1,5 a 6 millones entre 1929 y 1932, y también los votos nazis. ¿Qué puedes afirmar?',
             ops: [
               'Que la crisis ayudó a su ascenso, aunque hubo más causas',
-              'Que el paro es la única causa',
+              'Que el desempleo es la única causa',
               'Que no tienen relación',
             ],
             explica: 'Cuentan también Versalles, el miedo al comunismo y el apoyo de las élites.',

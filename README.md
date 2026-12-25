@@ -4,7 +4,7 @@
 
 Simuladores de Primaria, ESO y Bachillerato: [turboneurona.es](https://turboneurona.es).
 
-Más de 300 simuladores interactivos y gratuitos para aprender moviendo las cosas y viendo qué pasa. Cubren el currículo de la Comunidad de Madrid, de 1.º de Primaria a 2.º de Bachillerato: la lista completa, con el bloque que cubre cada uno, está en [SIMULADORES-POR-NIVEL.md](SIMULADORES-POR-NIVEL.md).
+Más de 300 simuladores interactivos y gratuitos para aprender moviendo las cosas y viendo qué pasa. Están pensados para cualquier país de habla hispana. El temario va de los 6 a los 18 años, de 1.º de Primaria a 2.º de Bachillerato, y toma como base el currículo oficial de la Comunidad de Madrid (España): la lista completa, con el bloque que cubre cada uno, está en [SIMULADORES-POR-NIVEL.md](SIMULADORES-POR-NIVEL.md).
 
 Sin registro, sin anuncios y sin conexión si hace falta. Cada simulador tiene explicaciones para cada curso y misiones que se resuelven usándolo.
 
@@ -79,7 +79,7 @@ En `dist/`, cada simulador va en su propio archivo y se descarga al abrirlo. Par
 - `src/motor/misiones.js`: por qué misión se va, cuáles están hechas y qué aviso toca.
 - `src/motor/curso.js`: curso elegido. Va en la dirección, así que se puede enlazar una actividad en un curso: `/primaria/luna/?curso=6`.
 - `src/datos/`: climas de siete lugares de España (`climas.js`) y su mapa (`espana.json`), y los límites de comunidades, provincias y países (`mapas.json`, que se genera con `herramientas/mapas.mjs`).
-- `src/motor/` para los simuladores hechos con datos: dibujo en SVG y gráficas (`trazos.js`), sonido (`sonido.js`), mapas de España y de Madrid (`espana.js`), y lo que las páginas comparten con las pruebas (`laboratorio.js` y `taller.js`).
+- `src/motor/` para los simuladores hechos con datos: dibujo en SVG y gráficas (`trazos.js`), sonido (`sonido.js`), mapas de España (`espana.js`), y lo que las páginas comparten con las pruebas (`laboratorio.js` y `taller.js`).
 - `src/motor/`, el resto: planetas iluminados (`globo.js`), utilidades de canvas (`lienzo.js`), el mapa del mundo (`mundo.js`), dibujos sencillos para la portada (`dibujo.js`) y de Vue (`usos.js`: reloj de animación, ancho de un elemento, plurales), y sílabas, versos y rimas en español (`silabas.js`).
 - `src/tema.js` y `src/estilo.css`: tema de PrimeVue y estilo general.
 

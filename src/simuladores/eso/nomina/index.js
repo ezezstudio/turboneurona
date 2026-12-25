@@ -22,11 +22,11 @@ const cuota = b => {
 export default {
   titulo: 'Una nómina por dentro',
   curso: '4.º',
-  texto: 'Pasa del sueldo bruto al que llega a la cuenta.',
+  texto: 'Pasa del sueldo bruto al que llega a la cuenta, con los datos de España.',
   cursos: {
     4: [
       'El salario bruto es lo que dice el contrato. De ahí se restan la cotización a la Seguridad Social y la retención del IRPF. Lo que queda es el neto, lo que llega a la cuenta.',
-      'La Seguridad Social paga las pensiones, las bajas y el paro. El IRPF es un impuesto progresivo: quien gana más paga un porcentaje mayor.',
+      'La Seguridad Social paga las pensiones, las bajas y el desempleo. El IRPF es un impuesto progresivo: quien gana más paga un porcentaje mayor.',
     ],
     mas4: [
       [

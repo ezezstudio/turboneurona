@@ -85,7 +85,7 @@ export default {
       [
         'Haz una geométrica que se vaya acercando a cero.',
         '¿Por qué número hay que multiplicar?',
-        'Con una razón menor que 1. Así se reparte media tarta, y luego media de la media…',
+        'Con una razón menor que 1. Así se reparte medio pastel, y luego medio del medio…',
         s => s.r < 1,
       ],
       [

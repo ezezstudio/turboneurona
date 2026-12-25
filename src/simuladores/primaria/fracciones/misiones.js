@@ -5,7 +5,7 @@ export const MISIONES = [
   {
     texto: 'Pinta tres cuartos en la primera figura.',
     pista: 'Abajo pon 4 trozos. Después toca 3 para colorearlos.',
-    logro: 'El número de abajo dice en cuántos trozos cortas; el de arriba, cuántos coges.',
+    logro: 'El número de abajo dice en cuántos trozos cortas; el de arriba, cuántos tomas.',
     prueba: s => s.a.n === 3 && s.a.d === 4,
   },
   {

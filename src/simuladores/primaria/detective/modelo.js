@@ -38,7 +38,7 @@ export const TEXTOS = [
   {
     tipo: 'anuncio',
     para: 'Convence para que compres algo.',
-    t: '[¡Vuela sobre el asfalto!|Es un eslogan: corto y con exclamación.] Llegan las zapatillas Rayo. Ligeras, cómodas y en seis colores. [Las mejores del mercado.|Exagera lo bueno y no lo demuestra.] [Solo esta semana, dos pares por 49 €.|Una oferta con prisa, para que compres ya.] Búscalas en tu tienda.',
+    t: '[¡Vuela sobre el asfalto!|Es un eslogan: corto y con exclamación.] Llegan las botas Rayo. Ligeras, cómodas y en seis colores. [Las mejores del mercado.|Exagera lo bueno y no lo demuestra.] [Solo esta semana, dos pares por 49 €.|Una oferta con prisa, para que compres ya.] Búscalas en tu tienda.',
   },
   {
     tipo: 'carta',

@@ -134,7 +134,7 @@ export default {
           ['La formación de Pangea', 'he', 'Se juntaron casi todos los continentes.'],
           ['El cierre del mar de Tetis', 'al', 'El Mediterráneo es, en parte, lo que queda.'],
           [
-            'El último levantamiento de la sierra de Guadarrama',
+            'El último levantamiento del Sistema Central, en España',
             'al',
             'Rocas hercínicas levantadas por el empuje alpino.',
           ],
@@ -142,7 +142,7 @@ export default {
         mision: [
           'Coloca las siete pistas.',
           'Las montañas altas y afiladas suelen ser jóvenes.',
-          'En Guadarrama se juntan las dos historias.',
+          'En el Sistema Central se juntan las dos historias.',
         ],
       },
     ],

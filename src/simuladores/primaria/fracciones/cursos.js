@@ -1,7 +1,7 @@
 /* Explicaciones por curso. mas5 y mas6 son detalles que se añaden al final. */
 export default {
   4: [
-    'Una fracción dice qué parte de algo coges. Si cortas una pizza en 4 trozos iguales y te comes 1, te has comido un cuarto: 1/4.',
+    'Una fracción dice qué parte de algo tomas. Si cortas una pizza en 4 trozos iguales y te comes 1, te has comido un cuarto: 1/4.',
   ],
   5: [
     'Dos fracciones son equivalentes si valen lo mismo aunque se escriban distinto: 1/2 = 2/4 = 3/6. Para conseguir una equivalente, multiplica o divide el numerador y el denominador por el mismo número.',

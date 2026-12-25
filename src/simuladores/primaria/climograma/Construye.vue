@@ -115,7 +115,7 @@ const opciones = Object.entries(CLIMAS).map(([id, q]) => ({ id, nombre: q.nombre
         >{{ m }}</text
       >
     </Tablero>
-    <p class="nota">Arrastra cada barra o cada punto hasta su valor. Cuando está en su sitio, coge color.</p>
+    <p class="nota">Arrastra cada barra o cada punto hasta su valor. Cuando está en su sitio, se colorea.</p>
     <div class="mandos">
       <Button label="Completar el resto" severity="secondary" :disabled="completo" @click="acaba" /><Button
         label="Otro lugar"

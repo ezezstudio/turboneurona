@@ -14,7 +14,7 @@ export default {
       'Una buena contraseña es larga y distinta en cada sitio. Un gestor de contraseñas te las recuerda.',
     ],
     3: [
-      'La verificación en dos pasos pide algo que sabes y algo que tienes. Nunca des a nadie un código que te llegue al móvil.',
+      'La verificación en dos pasos pide algo que sabes y algo que tienes. Nunca des a nadie un código que te llegue al teléfono.',
       'Antes de compartir una noticia, busca quién la firma, la fecha y si la cuentan otros medios.',
     ],
     4: [
@@ -24,7 +24,7 @@ export default {
     mas3: [
       [
         'Dónde pedir ayuda',
-        'El teléfono 017 es gratuito y confidencial. Es del Instituto Nacional de Ciberseguridad, INCIBE.',
+        'Habla con una persona adulta de confianza. En España, el teléfono 017 es gratuito y confidencial; en otros países, pregunta por la línea de ayuda a menores.',
       ],
     ],
   },
@@ -61,7 +61,7 @@ export default {
         cosas: [
           ['«Tu paquete está retenido. Paga 1,99 € en correos-envios.top»', 't', 'la dirección no es la de Correos.'],
           ['«Mañana hay examen de Mates. Traed calculadora», en el grupo de clase', 'f', 'no pide nada raro.'],
-          ['«¡Has ganado un móvil! Solo hoy»', 't', 'no se gana un sorteo en el que no has participado.'],
+          ['«¡Has ganado un teléfono! Solo hoy»', 't', 'no se gana un sorteo en el que no has participado.'],
           ['«Hola, mamá, este es mi número nuevo. Necesito dinero»', 't', 'llama al número de siempre.'],
           ['Un código que llega justo después de que tú inicies sesión', 'f', 'lo has pedido tú. No lo compartas.'],
           ['«Su cuenta será bloqueada en 2 horas. Pulse aquí»', 't', 'los bancos no avisan así.'],
@@ -79,10 +79,10 @@ export default {
         ],
         preguntas: [
           {
-            cita: 'https://www.madrid.org/educacion',
+            cita: 'https://www.unesco.org/educacion',
             p: '¿De quién es?',
-            ops: ['De madrid.org', 'De educacion', 'De www'],
-            explica: 'Antes de la primera barra: madrid.org.',
+            ops: ['De unesco.org', 'De educacion', 'De www'],
+            explica: 'Antes de la primera barra: unesco.org.',
           },
           {
             cita: 'https://mibanco.es.seguro-login.com/entrar',
@@ -162,10 +162,10 @@ export default {
             ],
           },
           {
-            texto: 'Alguien a quien no conoces te pide que paséis a otro chat, en secreto.',
+            texto: 'Alguien a quien no conoces te pide pasar a otro chat, en secreto.',
             ops: [
               ['Lo bloqueo y lo cuento en casa', { pri: 15, ami: 5 }, 'Es la señal de alarma más clara que hay.'],
-              ['Acepto, parece majo', { pri: -30 }, 'No sabes quién es. Todavía estás a tiempo de contarlo.'],
+              ['Acepto, parece simpático', { pri: -30 }, 'No sabes quién es. Todavía estás a tiempo de contarlo.'],
             ],
           },
         ],

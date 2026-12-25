@@ -19,8 +19,8 @@ export default {
     ],
     mas1: [
       [
-        'El truco del bocadillo',
-        'Con 10 panes y 6 lonchas, y un pan y una loncha por bocadillo, salen 6. Limita el jamón.',
+        'El truco del sándwich',
+        'Con 10 panes y 6 lonchas, y un pan y una loncha por sándwich, salen 6. Limita el jamón.',
       ],
       ['Por qué se usa exceso', 'En la industria se echa de más el reactivo barato para aprovechar entero el caro.'],
       [

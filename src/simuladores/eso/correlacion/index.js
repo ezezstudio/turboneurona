@@ -170,7 +170,7 @@ export default {
         s => s.q === 'horas' && s.movido === 1 && s.r < 0.6,
       ],
       [
-        'Coge los datos del zapato y consigue una r de más de 0,8 moviendo los puntos que quieras.',
+        'Usa los datos del zapato y consigue una r de más de 0,8 moviendo los puntos que quieras.',
         'Ponlos en fila, subiendo.',
         'Acabas de inventarte una relación. Por eso hay que saber de dónde salen los datos.',
         s => s.q === 'azar' && s.r > 0.8,

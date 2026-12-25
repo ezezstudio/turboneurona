@@ -20,7 +20,7 @@ export const MISIONES = [
   {
     texto: 'Acierta un pronóstico para mañana.',
     pista: 'Si el barómetro baja, viene mal tiempo. Si sube, mejora.',
-    logro: 'Los meteorólogos hacen lo mismo, con miles de estaciones y ordenadores.',
+    logro: 'Los meteorólogos hacen lo mismo, con miles de estaciones y máquinas muy potentes.',
     prueba: s => s.aciertos >= 1,
   },
   {

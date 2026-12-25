@@ -83,7 +83,7 @@ export default {
         ],
         preguntas: [
           {
-            cita: 'Está en una fuente de Madrid con un tridente y un carro de caballos marinos.',
+            cita: 'Está en muchas fuentes con un tridente y un carro de caballos marinos.',
             p: '¿Quién es?',
             ops: ['Neptuno', 'Júpiter', 'Marte'],
             explica: 'Es el dios del mar.',

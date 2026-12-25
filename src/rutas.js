@@ -56,8 +56,13 @@ export const rutas = createRouter({
   },
 });
 
+/* Simuladores que se han cambiado por otro */
+const CAMBIADOS = { '/primaria/madrid': direccion('primaria', 'paisajes') };
+
 /* Direcciones de antes que alguien puede tener guardadas: /luna es ahora /primaria/luna/ */
 function antigua({ path, query }) {
+  const cambiado = CAMBIADOS[path.replace(/\/$/, '')];
+  if (cambiado) return { path: cambiado, query };
   const ahora = direccion('primaria', ...path.split('/'));
   return PAGINAS.some(p => p.ruta === ahora) ? { path: ahora, query } : '/';
 }

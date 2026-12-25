@@ -14,7 +14,7 @@ export default {
   mas5: [
     [
       'Imanes que usas sin verlos',
-      'Hay imanes en los altavoces, en los auriculares, en los motores y en el cierre de la puerta de la nevera.',
+      'Hay imanes en los altavoces, en los auriculares, en los motores y en el cierre de la puerta del refrigerador.',
     ],
   ],
   mas6: [

@@ -25,7 +25,7 @@ export const MISIONES = [
   },
   {
     texto: 'Descubre 15 palabras.',
-    pista: 'Coge una raíz y prueba todos los sufijos.',
+    pista: 'Elige una raíz y prueba todos los sufijos.',
     logro: 'De unas pocas piezas salen muchísimas palabras.',
     prueba: s => s.vistas >= 15,
   },

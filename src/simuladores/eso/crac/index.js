@@ -10,7 +10,7 @@ export default {
   cursos: {
     4: [
       'En los años veinte, mucha gente en Estados Unidos compraba acciones con dinero prestado. Mientras subían, ganaba. Los precios se alejaron del valor real de las empresas: era una burbuja.',
-      'En octubre de 1929 todos quisieron vender a la vez. Los precios se hundieron, los bancos quebraron y empezó la Gran Depresión. En 1933, uno de cada cuatro trabajadores estadounidenses estaba en paro.',
+      'En octubre de 1929 todos quisieron vender a la vez. Los precios se hundieron, los bancos quebraron y empezó la Gran Depresión. En 1933, uno de cada cuatro trabajadores estadounidenses estaba sin trabajo.',
     ],
     mas4: [
       [
@@ -18,7 +18,10 @@ export default {
         'Si pones 100 y te prestan 900, con una bajada del 10 % ya lo has perdido todo. Y sigues debiendo los 900.',
       ],
       ['El New Deal', 'Desde 1933, Roosevelt usó dinero público para dar trabajo y puso reglas a los bancos.'],
-      ['Llegó a Europa', 'Estados Unidos retiró sus préstamos. En Alemania, el paro ayudó a que Hitler ganara votos.'],
+      [
+        'Llegó a Europa',
+        'Estados Unidos retiró sus préstamos. En Alemania, el desempleo ayudó a que Hitler ganara votos.',
+      ],
     ],
   },
   lab: {

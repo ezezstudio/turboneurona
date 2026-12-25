@@ -39,7 +39,7 @@ export default {
       ],
       [
         'Reflexión y refracción',
-        'El eco es sonido reflejado. Una pajita en un vaso parece rota porque la luz cambia de dirección al cambiar de medio.',
+        'El eco es sonido reflejado. Un lápiz en un vaso con agua parece roto porque la luz cambia de dirección al cambiar de medio.',
       ],
     ],
   },

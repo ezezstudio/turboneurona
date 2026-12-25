@@ -64,7 +64,7 @@ export default {
       'La selección busca el más pequeño y lo pone el primero; luego, el siguiente. La inserción coloca cada número en su sitio, como quien ordena cartas en la mano.',
     ],
     3: [
-      'Dos algoritmos pueden dar el mismo resultado con un esfuerzo muy distinto. Se compara contando operaciones, no segundos: así no depende del ordenador.',
+      'Dos algoritmos pueden dar el mismo resultado con un esfuerzo muy distinto. Se compara contando operaciones, no segundos: así no depende de la máquina.',
     ],
     4: [
       'Con n números, la selección hace siempre n·(n − 1) : 2 comparaciones. Con el doble de números, cuatro veces más: es de orden n².',

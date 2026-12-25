@@ -9,7 +9,7 @@ const M = [
 export default {
   titulo: 'Cómo se hace una ley',
   curso: '4.º',
-  texto: 'Lleva una ley desde la idea hasta el BOE.',
+  texto: 'Lleva una ley española desde la idea hasta que se publica.',
   cursos: {
     4: [
       'En España, una ley la puede proponer el Gobierno (proyecto de ley) o un grupo parlamentario (proposición de ley). También la ciudadanía, con 500.000 firmas. Se debate en el Congreso, pasa al Senado y vuelve si hay cambios.',

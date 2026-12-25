@@ -1,7 +1,7 @@
 /* Explicaciones por curso. mas5 y mas6 son detalles que se añaden al final. */
 export default {
   4: [
-    'Para que una bombilla se encienda, la electricidad tiene que dar una vuelta completa: sale de la pila, pasa por la bombilla y vuelve. Si hay un corte, se apaga.',
+    'Para que una bombilla (o foco, bombillo o ampolleta) se encienda, la electricidad tiene que dar una vuelta completa: sale de la pila, pasa por la bombilla y vuelve. Si hay un corte, se apaga.',
   ],
   5: [
     'Un circuito eléctrico es un camino cerrado por el que circula la corriente. Tiene un generador (la pila), cables, un receptor (la bombilla o el motor) y un interruptor para abrirlo o cerrarlo.',

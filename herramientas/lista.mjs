@@ -54,7 +54,7 @@ writeFileSync(
   new URL('SIMULADORES-POR-NIVEL.md', raiz),
   `# Simuladores por nivel
 
-Qué simuladores de Turboneurona hacen falta para recorrer el currículo oficial de la Comunidad de Madrid, de 1.º de Primaria a 2.º de Bachillerato, y qué parte cubre cada uno.
+Qué simuladores de Turboneurona hacen falta para recorrer un temario completo, de 1.º de Primaria a 2.º de Bachillerato, y qué parte cubre cada uno. La base es el currículo oficial de la Comunidad de Madrid (España), pero los simuladores están pensados para cualquier país de habla hispana.
 
 | Nivel | Cursos | Simuladores |
 | --- | --- | --- |

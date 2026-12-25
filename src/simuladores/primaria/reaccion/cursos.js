@@ -18,7 +18,7 @@ export default {
   mas6: [
     [
       'Milésimas',
-      'Los ordenadores miden en milisegundos. Un segundo son 1.000, así que 280 milisegundos son 0,28 segundos.',
+      'Los aparatos digitales miden en milisegundos. Un segundo son 1.000, así que 280 milisegundos son 0,28 segundos.',
     ],
     [
       'Un dato raro',

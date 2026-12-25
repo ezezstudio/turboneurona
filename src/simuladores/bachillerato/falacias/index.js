@@ -59,7 +59,7 @@ export default {
             'Menos no es nada, y aconsejar no es prohibir.',
           ],
           [
-            '«No le hagáis caso: lo dice porque es rico»',
+            '«No le hagas caso: lo dice porque es rico»',
             'ah',
             'Puede tener interés, pero hay que contestar a su argumento.',
           ],

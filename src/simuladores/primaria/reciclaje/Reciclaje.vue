@@ -84,8 +84,8 @@ function toca(q) {
         abono para el campo.
       </p>
       <p class="nota">
-        Los colores son los más habituales en España, pero algunos municipios usan otros. Lo que tarda cada cosa es una
-        estimación: depende del sol, la humedad y el lugar.
+        Los colores son los más habituales en España. En otros países cambian: mira los de tu ciudad. Lo que tarda cada
+        cosa es una estimación: depende del sol, la humedad y el lugar.
       </p></template
     >
   </Simulador>

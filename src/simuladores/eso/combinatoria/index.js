@@ -37,7 +37,7 @@ export default {
     muestra: { n: 5, k: 3, o: 0, r: 0 },
     mandos: [
       ['n', 'Letras para elegir', 2, 6, 1, ''],
-      ['k', 'Cuántas coges', 1, 4, 1, ''],
+      ['k', 'Cuántas eliges', 1, 4, 1, ''],
       {
         id: 'o',
         nombre: '¿Importa el orden?',
@@ -110,7 +110,7 @@ export default {
       lema: s.nom,
       datos: [['Total', numero(s.t, 0)]],
       texto: !s.t
-        ? 'No hay ningún caso: no puedes coger más letras de las que hay sin repetir.'
+        ? 'No hay ningún caso: no puedes elegir más letras de las que hay sin repetir.'
         : s.o
           ? s.r
             ? `${s.n} opciones en cada sitio: ${s.n}^${s.k} = ${s.t}`

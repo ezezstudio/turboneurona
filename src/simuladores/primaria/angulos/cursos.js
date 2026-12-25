@@ -1,7 +1,7 @@
 /* Explicaciones por curso. mas5 y mas6 son detalles que se añaden al final. */
 export default {
   4: [
-    'Un ángulo es la abertura entre dos líneas que se juntan. La esquina de un folio es un ángulo recto. Los más cerrados son agudos y los más abiertos, obtusos.',
+    'Un ángulo es la abertura entre dos líneas que se juntan. La esquina de una hoja de papel es un ángulo recto. Los más cerrados son agudos y los más abiertos, obtusos.',
   ],
   5: [
     'Los ángulos se miden en grados con el transportador. El agudo mide menos de 90°, el recto 90°, el obtuso entre 90° y 180°, y el llano 180°.',

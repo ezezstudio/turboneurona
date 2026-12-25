@@ -30,7 +30,7 @@ export default {
       ],
       [
         'Dónde pedir ayuda',
-        'El teléfono 017 es gratis y confidencial. Lo atiende el Instituto Nacional de Ciberseguridad.',
+        'Cuéntaselo a una persona adulta de confianza. En España, además, el teléfono 017 es gratis y confidencial. En otros países hay líneas parecidas.',
       ],
     ],
   },
@@ -74,7 +74,7 @@ export default {
             ],
           },
           {
-            texto: '«Has ganado un móvil. Pulsa aquí en 5 minutos.»',
+            texto: '«Has ganado un teléfono. Pulsa aquí en 5 minutos.»',
             ops: [
               ['Lo cierro sin pulsar', { seg: 15 }, 'Meter prisa es un truco típico de los engaños.'],
               ['Pulso, por si acaso', { seg: -25 }, 'Se instala algo que no habías pedido.'],

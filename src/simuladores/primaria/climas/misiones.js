@@ -26,7 +26,7 @@ export const MISIONES = [
   {
     texto: 'Pon el mapa en enero y busca el lugar donde se puede esquiar.',
     pista: 'Usa el mando de los meses y mira las temperaturas.',
-    logro: 'En el Puerto de Navacerrada la media de enero ronda los 0 °C.',
+    logro: 'En la montaña, a casi 1.900 metros, la media de enero ronda los 0 °C.',
     prueba: s => s.id === 'navacerrada' && s.mes === 0,
   },
 ];

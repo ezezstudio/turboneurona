@@ -49,7 +49,7 @@ export default {
   texto: 'Reconstruye la historia de un terreno a partir de sus capas.',
   cursos: {
     4: [
-      'Un corte geológico es como la rebanada de una tarta: enseña las capas por dentro. Las capas de abajo son más antiguas que las de arriba, si nada las ha dado la vuelta. Es el principio de superposición.',
+      'Un corte geológico es como la rebanada de un pastel: enseña las capas por dentro. Las capas de abajo son más antiguas que las de arriba, si nada las ha dado la vuelta. Es el principio de superposición.',
       'Lo que corta es más joven que lo que ha sido cortado. Una falla o un dique de magma son posteriores a las capas que atraviesan.',
     ],
     mas4: [

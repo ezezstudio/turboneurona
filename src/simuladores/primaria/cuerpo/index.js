@@ -136,7 +136,7 @@ export default {
           ['Cabeza', 480, 62, 'dentro está el cerebro.'],
           ['Tronco', 480, 210, 'une todo el cuerpo.'],
           ['Codo', 350, 220, 'dobla el brazo.'],
-          ['Mano', 664, 298, 'con ella coges las cosas.'],
+          ['Mano', 664, 298, 'con ella agarras las cosas.'],
           ['Rodilla', 520, 380, 'dobla la pierna.'],
           ['Pie', 424, 456, 'aguanta tu peso.'],
         ],

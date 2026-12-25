@@ -36,7 +36,7 @@ export default {
     mas1: [
       [
         'El torneo de Axelrod',
-        'En 1980, este politólogo enfrentó por ordenador decenas de estrategias. Ganó una de las más sencillas: «ojo por ojo», que empieza cooperando y luego copia al otro.',
+        'En 1980, este politólogo enfrentó en un programa informático decenas de estrategias. Ganó una de las más sencillas: «ojo por ojo», que empieza cooperando y luego copia al otro.',
       ],
       [
         'Rawls',
@@ -141,7 +141,7 @@ export default {
       texto:
         s.n === 10
           ? s.tot >= 54
-            ? 'Cooperando habéis llegado casi al máximo entre los dos.'
+            ? 'Cooperando los dos juntos han llegado casi al máximo.'
             : 'Entre los dos podíais haber llegado a 60 puntos.'
           : '',
     }),
@@ -155,13 +155,13 @@ export default {
       [
         'Juega con quien traiciona siempre y acaba las diez rondas empatado, sin Estado.',
         'Solo hay una forma de no quedar por debajo.',
-        'Diez puntos cada uno. Es el «estado de naturaleza»: los dos perdéis.',
+        'Diez puntos cada uno. Es el «estado de naturaleza»: los dos pierden.',
         s => s.r === 'ma' && !s.l && s.n === 10 && s.sa === s.sb,
       ],
       [
         'Contra «ojo por ojo», consigue 30 puntos o más.',
         'Copia lo que haces. ¿Qué te conviene que copie?',
-        'Cuando os vais a volver a encontrar, compensa cooperar.',
+        'Cuando las dos personas se van a volver a encontrar, compensa cooperar.',
         s => s.r === 'oj' && s.n === 10 && s.sa >= 30,
       ],
       [

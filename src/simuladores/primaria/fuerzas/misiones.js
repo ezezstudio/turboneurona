@@ -15,7 +15,7 @@ export const MISIONES = [
   },
   {
     texto: 'Ponla en marcha y deja de empujar. ¿Qué pasa sobre el hielo?',
-    pista: 'En el hielo, empuja hasta que coja velocidad y pulsa «Soltar».',
+    pista: 'En el hielo, empuja hasta que gane velocidad y pulsa «Soltar».',
     logro: 'Sigue moviéndose sin que nadie la empuje. Solo la frena el rozamiento.',
     prueba: s => s.suelo === 'hielo' && s.solo > 3,
     alInstante: true,

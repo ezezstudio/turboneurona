@@ -38,7 +38,7 @@ export default {
         nombre: 'Una mañana',
         tipo: 'ordena',
         mision: [
-          'Ordena lo que hace Leo antes de ir al cole.',
+          'Ordena lo que hace Leo antes de ir a clase.',
           '¿Puedes calzarte antes de levantarte?',
           'Cada paso prepara el siguiente.',
         ],
@@ -54,17 +54,17 @@ export default {
         nombre: 'Una semilla',
         tipo: 'ordena',
         mision: [
-          'Ordena la vida de una judía.',
+          'Ordena la vida de una planta.',
           'Todo empieza con la semilla en la tierra.',
           'Al final hay semillas nuevas, y se puede empezar otra vez.',
         ],
         cosas: [
-          ['Planto una judía', 'En tierra húmeda.'],
+          ['Planto una semilla', 'En tierra húmeda.'],
           ['Sale la raíz', 'Hacia abajo, antes que el tallo.'],
           ['Asoma el tallo', 'Busca la luz.'],
           ['Crecen las hojas', 'Ya fabrica su alimento.'],
           ['Sale la flor', 'Llegan los insectos.'],
-          ['Aparecen las vainas', 'Dentro hay judías nuevas.'],
+          ['Aparecen las vainas', 'Dentro hay semillas nuevas.'],
         ],
       },
       {

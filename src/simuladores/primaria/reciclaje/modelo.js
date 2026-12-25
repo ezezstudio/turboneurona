@@ -19,7 +19,7 @@ const R = [
   ['Caja de zapatos', 'azul', 'es cartón.'],
   ['Bote de mermelada', 'verde', 'es un envase de vidrio.'],
   ['Botella de aceite de vidrio', 'verde', 'es un envase de vidrio.'],
-  ['Piel de plátano', 'marron', 'se convierte en abono.'],
+  ['Cáscara de fruta', 'marron', 'se convierte en abono.'],
   ['Cáscara de huevo', 'marron', 'se convierte en abono.'],
   [
     'Servilleta usada',
@@ -35,11 +35,11 @@ const R = [
     'Ojo: el cristal de un vaso no es igual que el vidrio de una botella.',
   ],
   ['Pila', 'punto', 'lleva metales que contaminan mucho.'],
-  ['Móvil viejo', 'punto', 'tiene metales valiosos y piezas peligrosas.'],
+  ['Teléfono viejo', 'punto', 'tiene metales valiosos y piezas peligrosas.'],
 ];
 export const COSAS = R.map(([nombre, caja, porque, pista], id) => ({ id, nombre, caja, porque, pista }));
 export const TARDA = [
-  ['Piel de plátano', 'unas semanas', 1],
+  ['Cáscara de fruta', 'unas semanas', 1],
   ['Papel de periódico', 'unos meses', 2],
   ['Bolsa de plástico', 'decenas de años', 3],
   ['Botella de plástico', 'cientos de años', 4],

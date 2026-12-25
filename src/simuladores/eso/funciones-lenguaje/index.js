@@ -63,7 +63,7 @@ export default {
           ['Prueba el nuevo yogur', 'a', 'la publicidad quiere que compres.'],
           ['Madrid tiene más de tres millones de habitantes', 'i', 'se puede comprobar.'],
           ['Uf, estoy agotada', 'e', 'cuenta cómo se siente.'],
-          ['¿Me dejas un boli?', 'a', 'parece una pregunta, pero es una petición.'],
+          ['¿Me prestas un lápiz?', 'a', 'parece una pregunta, pero es una petición.'],
           ['El agua hierve a 100 °C a nivel del mar', 'i', 'es un dato científico.'],
         ],
       },

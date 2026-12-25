@@ -26,7 +26,7 @@ export default {
       'A tu edad hay que dormir unas diez horas.',
     ],
     3: [
-      'Conviene moverse al menos una hora al día. Vale correr, bailar, nadar o ir andando al colegio.',
+      'Conviene moverse al menos una hora al día. Vale correr, bailar, nadar o ir a pie al colegio.',
       'Lávate las manos antes de comer y los dientes después.',
     ],
     4: [
@@ -66,7 +66,7 @@ export default {
     pestana: 'Consejos',
     retos: [
       {
-        nombre: 'Un día de cole',
+        nombre: 'Un día de clase',
         tipo: 'decide',
         medidores: M,
         meta,
@@ -77,7 +77,7 @@ export default {
           ['Fruta y verdura', '5 raciones'],
         ],
         mision: [
-          'Pasa un día de cole con energía y salud.',
+          'Pasa un día de clase con energía y salud.',
           'Mira cómo cambian los medidores después de cada decisión.',
           'Un buen día se hace con muchas decisiones pequeñas.',
         ],
@@ -86,7 +86,7 @@ export default {
             texto: 'Te despiertas con sueño y quedan 20 minutos.',
             ops: [
               ['Desayuno leche, pan y una pieza de fruta', { ene: 20, sal: 10 }, 'Tienes fuerzas para toda la mañana.'],
-              ['Me como dos bollos corriendo', { ene: 5, sal: -10 }, 'Te da energía, pero dura muy poco.'],
+              ['Me como unas galletas corriendo', { ene: 5, sal: -10 }, 'Te da energía, pero dura muy poco.'],
               ['Me voy sin desayunar', { ene: -20, sal: -5 }, 'A media mañana te suenan las tripas.'],
             ],
           },
@@ -94,7 +94,7 @@ export default {
             texto: 'En el recreo.',
             ops: [
               [
-                'Juego a pillar con mis amigos',
+                'Juego a perseguirnos con mis amigos',
                 { ene: -5, sal: 15 },
                 'Te cansas un poco, pero tu corazón lo agradece.',
               ],
@@ -141,13 +141,13 @@ export default {
           'No hay alimentos prohibidos, pero unos se comen más que otros.',
         ],
         cosas: [
-          ['Fruta', 'si', 'mejor entera que en zumo.'],
+          ['Fruta', 'si', 'mejor entera que en jugo.'],
           ['Golosinas', 'no', 'son casi todo azúcar.'],
           ['Verdura', 'si', 'en la comida y en la cena.'],
           ['Agua', 'si', 'es la mejor bebida.'],
           ['Refrescos', 'no', 'llevan mucho azúcar.'],
           ['Pan integral', 'si', 'da energía que dura.'],
-          ['Patatas fritas de bolsa', 'no', 'tienen mucha sal y grasa.'],
+          ['Patatas o papas fritas de bolsa', 'no', 'tienen mucha sal y grasa.'],
           ['Yogur natural', 'si', 'tiene calcio para los huesos.'],
         ],
       },

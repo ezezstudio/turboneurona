@@ -145,6 +145,7 @@ describe('direcciones', () => {
   };
   for (const [desde, hasta] of [
     ['/#/luna', '/primaria/luna/'],
+    ['/#/primaria/madrid', '/primaria/paisajes/'],
     ['/#/eso/hooke?curso=3', '/eso/hooke/?curso=3'],
     ['/eso/?materia=fisica&curso=2', '/eso/fisica/?curso=2'],
     ['/?materia=lengua', '/primaria/lengua/'],

@@ -28,7 +28,7 @@ export const MISIONES = [
   {
     texto: 'En «Letras», escribe tu inicial… ¡o la de alguien de tu clase! Añade tres letras seguidas.',
     pista: 'La A es el 65, la B el 66… Cuando te salga la letra, pulsa «Añadir».',
-    logro: 'Para el ordenador, las letras también son números.',
+    logro: 'Para la máquina, las letras también son números.',
     prueba: s => s.palabra >= 3,
   },
   {

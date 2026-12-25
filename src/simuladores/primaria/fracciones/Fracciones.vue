@@ -123,7 +123,7 @@ const explica = computed(() => {
       <h2>Numerador y denominador</h2>
       <p>
         El número de abajo es el <strong>denominador</strong>: en cuántas partes iguales se corta. El de arriba es el
-        <strong>numerador</strong>: cuántas partes se cogen.
+        <strong>numerador</strong>: cuántas partes se toman.
       </p>
       <h2>Las partes tienen que ser iguales</h2>
       <p>Si cortas una pizza en trozos distintos, no puedes decir que cada uno es un cuarto.</p>

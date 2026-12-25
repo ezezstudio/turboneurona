@@ -131,7 +131,7 @@ useReloj(dt => {
       ><h2>¡Cuidado!</h2>
       <p>
         Haz estos experimentos solo con pilas pequeñas, nunca con un enchufe. Y no toques aparatos eléctricos con las
-        manos mojadas: el agua del grifo conduce lo suficiente para hacer daño.
+        manos mojadas: el agua corriente conduce lo suficiente para hacer daño.
       </p></template
     >
   </Simulador>

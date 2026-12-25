@@ -123,7 +123,7 @@ onBeforeUnmount(() => clearInterval(reloj));
     <template #mas>
       <h2>Trabajan en equipo</h2>
       <p>
-        Los pulmones cogen oxígeno del aire. La sangre lo recoge y el corazón la empuja hasta los músculos, que lo usan
+        Los pulmones toman oxígeno del aire. La sangre lo recoge y el corazón la empuja hasta los músculos, que lo usan
         para moverse.
       </p>
       <h2>La sangre nunca es azul</h2>

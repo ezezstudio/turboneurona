@@ -125,7 +125,7 @@ export default {
         ],
         preguntas: [
           {
-            cita: 'Compras 3 cuadernos de 2 € y un boli de 1 €.',
+            cita: 'Compras 3 cuadernos de 2 € y un lápiz de 1 €.',
             p: '¿Qué cuenta lo resuelve?',
             ops: ['3 × 2 + 1', '3 × (2 + 1)', '3 + 2 + 1'],
             explica: 'Solo se repiten los cuadernos. Son 7 €.',

@@ -1,6 +1,6 @@
 # Simuladores por nivel
 
-Qué simuladores de Turboneurona hacen falta para recorrer el currículo oficial de la Comunidad de Madrid, de 1.º de Primaria a 2.º de Bachillerato, y qué parte cubre cada uno.
+Qué simuladores de Turboneurona hacen falta para recorrer un temario completo, de 1.º de Primaria a 2.º de Bachillerato, y qué parte cubre cada uno. La base es el currículo oficial de la Comunidad de Madrid (España), pero los simuladores están pensados para cualquier país de habla hispana.
 
 | Nivel | Cursos | Simuladores |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 | 1.º a 3.º | **Monedas y billetes** | Paga justo lo que cuesta cada cosa. |
 | 1.º a 3.º | **Ordena la frase** | Coloca las palabras para que la frase diga algo. |
 | 1.º a 3.º | **Pictogramas** | Pregunta en clase y cuenta las respuestas con dibujos. |
-| 1.º a 3.º | **Por la calle con cuidado** | Ve al colegio andando, en bici y en coche sin correr peligro. |
+| 1.º a 3.º | **Por la calle con cuidado** | Ve al colegio a pie, en bici y en coche sin correr peligro. |
 | 1.º a 3.º | **Saltos en la recta** | Suma y resta dando saltos por la recta de los números. |
 | 1.º a 3.º | **Unidades, decenas y centenas** | Junta cubitos de diez en diez y forma números hasta el 999. |
 | 1.º a 3.º | **Where is the cat?** | Mueve al gato y aprende a decir en inglés dónde está. |
@@ -63,7 +63,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 | 2.º y 3.º | **Palabras que van juntas** | Haz que el nombre, el adjetivo y el verbo se pongan de acuerdo. |
 | 3.º a 6.º | **Build the sentence** | Ordena palabras en inglés para contar, negar y preguntar. |
 | 3.º a 6.º | **Escribe una melodía** | Pon notas en el pentagrama y escúchalas. |
-| 3.º y 4.º | **La Comunidad de Madrid** | Sitúa la sierra, los ríos y las ciudades de Madrid. |
+| 3.º y 4.º | **Montañas, ríos y ciudades** | Lee el mapa de una región y descubre por qué cada cosa está donde está. |
 | 4.º | **Cultiva una planta** | Haz un experimento con dos macetas y averigua qué necesita una semilla. |
 | 4.º | **División como reparto** | Reparte galletas entre platos y descubre qué es el resto. |
 | 4.º a 6.º | **Área y perímetro** | Estira figuras y mira qué cambia y qué no. |
@@ -139,7 +139,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 | 5.º y 6.º | **Múltiplos, divisores y primos** | Forma rectángulos con un número y tacha múltiplos en la criba. |
 | 5.º y 6.º | **Palancas y poleas** | Levanta una carga muy pesada con poca fuerza. |
 | 5.º y 6.º | **Probabilidad** | Lanza dados y monedas miles de veces, y compara lo que sale con lo que esperabas. |
-| 5.º y 6.º | **Quién decide qué** | Averigua de qué se ocupan el ayuntamiento, la comunidad y el Estado. |
+| 5.º y 6.º | **Quién decide qué** | Averigua de qué se ocupan en España el ayuntamiento, la comunidad y el Estado. |
 | 5.º y 6.º | **Recetas a medida** | Cambia el número de invitados y ajusta los ingredientes. |
 | 5.º y 6.º | **Redes tróficas** | Une quién se come a quién y descubre qué pasa si falta una especie. |
 | 5.º y 6.º | **Taller de poesía** | Escribe versos y mira cuántas sílabas tienen y si riman. |
@@ -184,7 +184,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 | Curso | Bloque del currículo | Simuladores |
 | --- | --- | --- |
 | 1.º y 2.º | A. Sociedades y territorios: el entorno, el tiempo y las normas | El plano del barrio; Por la calle con cuidado; Días, meses y estaciones; ¿Qué pasó primero?; Luces y sombras |
-| 3.º y 4.º | A. Sociedades y territorios: la Tierra, el tiempo atmosférico, Madrid y el pasado | La Comunidad de Madrid; El sistema solar; La Tierra y las estaciones; Fases de la Luna y eclipses; El ciclo del agua; Estación meteorológica; Laboratorio de rocas y minerales; Mapa de España y Europa; Del campo a la mesa; Línea del tiempo; Excavación arqueológica; Por la calle con cuidado |
+| 3.º y 4.º | A. Sociedades y territorios: la Tierra, el tiempo atmosférico, el territorio y el pasado | Montañas, ríos y ciudades; El sistema solar; La Tierra y las estaciones; Fases de la Luna y eclipses; El ciclo del agua; Estación meteorológica; Laboratorio de rocas y minerales; Mapa de España y Europa; Del campo a la mesa; Línea del tiempo; Excavación arqueológica; Por la calle con cuidado |
 | 5.º y 6.º | A. Sociedades y territorios: universo, climas, relieve, historia e instituciones | El sistema solar; Gravedad en otros mundos; Husos horarios; El tesoro de los meridianos; Viaje al centro de la Tierra; Placas, volcanes y terremotos; Climas de España; Construye un climograma; Zonas climáticas del mundo; Un río, de la montaña al mar; Relieve y curvas de nivel; Línea del tiempo; Construye una ciudad romana; La aldea medieval; Mapa de España y Europa; Pirámide de población; Quién decide qué; Elecciones en clase; El presupuesto del ayuntamiento; Tu huella ecológica |
 
 #### Matemáticas
@@ -353,7 +353,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 | 3.º y 4.º | **Palabras con pasado** | Monta palabras de hoy con piezas griegas y latinas. |
 | 3.º y 4.º | **Parábolas** | Mueve los coeficientes y busca el vértice y los cortes. |
 | 3.º y 4.º | **Una luz que se enciende sola** | Ajusta un sensor de luz y un transistor. |
-| 4.º | **Cómo se hace una ley** | Lleva una ley desde la idea hasta el BOE. |
+| 4.º | **Cómo se hace una ley** | Lleva una ley española desde la idea hasta que se publica. |
 | 4.º | **Contar sin contar** | Variaciones, permutaciones y combinaciones, con todos los casos a la vista. |
 | 4.º | **Cortes geológicos** | Reconstruye la historia de un terreno a partir de sus capas. |
 | 4.º | **Del ADN a la proteína** | Cambia una base y comprueba si cambia la proteína. |
@@ -368,7 +368,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 | 4.º | **La Unión Europea** | Quién propone, quién aprueba y cómo ha crecido. |
 | 4.º | **La zona habitable** | Pon un planeta alrededor de una estrella y busca agua líquida. |
 | 4.º | **Las declinaciones latinas** | Mira la terminación y di qué hace cada palabra. |
-| 4.º | **Los guisantes de Mendel** | Cruza plantas y compara lo esperado con lo que sale. |
+| 4.º | **Los guisantes de Mendel** | Cruza plantas de guisante (arveja o chícharo) y compara lo esperado con lo que sale. |
 | 4.º | **Mitosis y meiosis** | Ordena las fases y compara lo que sale de cada división. |
 | 4.º | **Nubes de puntos** | Mueve los puntos y mira cómo cambian la recta y la correlación. |
 | 4.º | **Pedir un préstamo** | Cambia el plazo y el interés, y mira cuánto acabas pagando. |
@@ -378,7 +378,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 | 4.º | **Seno, coseno y tangente** | Gira un radio por la circunferencia y lee sus razones. |
 | 4.º | **Suma de fuerzas** | Mueve dos fuerzas y encuentra la que hace lo mismo que las dos. |
 | 4.º | **Tipos de enlace** | Relaciona el enlace con lo que se nota de cada sustancia. |
-| 4.º | **Una nómina por dentro** | Pasa del sueldo bruto al que llega a la cuenta. |
+| 4.º | **Una nómina por dentro** | Pasa del sueldo bruto al que llega a la cuenta, con los datos de España. |
 
 ### Qué cubre cada uno, por materias
 

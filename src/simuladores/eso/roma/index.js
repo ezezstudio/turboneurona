@@ -16,7 +16,7 @@ export default {
       ],
       [
         'En España',
-        'Quedan el acueducto de Segovia, el teatro de Mérida, la Torre de Hércules y las murallas de Lugo. En Madrid está Complutum, en Alcalá de Henares.',
+        'Quedan el acueducto de Segovia, el teatro de Mérida, la Torre de Hércules y las murallas de Lugo.',
       ],
     ],
   },

@@ -9,7 +9,7 @@ export default {
     2: [
       'Una máquina térmica toma calor de un foco caliente, Q₁, hace un trabajo, W, y tira el resto a un foco frío, Q₂. Se cumple Q₁ = W + Q₂.',
       'El rendimiento es η = W : Q₁. El segundo principio dice que nunca puede ser del 100 %. El máximo posible lo dio Carnot: η = 1 − T₂ : T₁, con las temperaturas en kelvin.',
-      'Si se le da la vuelta y se gasta trabajo, lleva calor del frío al caliente: es un frigorífico o una bomba de calor. Su eficiencia, COP, puede ser mayor que 1, porque no crea calor: lo mueve.',
+      'Si se le da la vuelta y se gasta trabajo, lleva calor del frío al caliente: es un refrigerador o una bomba de calor. Su eficiencia, COP, puede ser mayor que 1, porque no crea calor: lo mueve.',
     ],
     mas2: [
       [
@@ -32,7 +32,7 @@ export default {
       nombre: 'Funciona como',
       opciones: [
         ['mo', 'Motor'],
-        ['fr', 'Frigorífico'],
+        ['fr', 'Refrigerador'],
         ['bo', 'Bomba de calor'],
       ],
     },

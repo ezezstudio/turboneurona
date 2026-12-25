@@ -19,7 +19,7 @@ export default {
     ],
     [
       'Estimar',
-      'Antes de medir, piensa un resultado razonable. Una puerta mide unos 2 metros y un folio pesa unos 5 gramos. Si te sale una puerta de 20 metros, revisa la cuenta.',
+      'Antes de medir, piensa un resultado razonable. Una puerta mide unos 2 metros y una hoja de papel pesa unos 5 gramos. Si te sale una puerta de 20 metros, revisa la cuenta.',
     ],
   ],
 };

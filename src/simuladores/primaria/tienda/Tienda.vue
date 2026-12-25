@@ -40,7 +40,7 @@ const piezas = computed(() => Object.values(E.cesta).reduce((a, b) => a + b, 0))
 <template>
   <Simulador
     titulo="La tienda"
-    pestana="El tique"
+    pestana="La cuenta"
     :misiones="MISIONES"
     :estado="() => ({ cesta: { ...E.cesta }, dinero: [...E.dinero], descuento: E.descuento, total, pagado, piezas })"
   >

@@ -6,7 +6,7 @@ export default {
   texto: 'Ordena la semana, el año y las estaciones.',
   cursos: {
     1: [
-      'Una semana tiene 7 días. Empieza en lunes y acaba en domingo.',
+      'Una semana tiene 7 días. Aquí empieza en lunes; en algunos países, en domingo.',
       'El año tiene cuatro estaciones: primavera, verano, otoño e invierno.',
     ],
     2: [
@@ -14,6 +14,10 @@ export default {
       'Unos meses tienen 31 días y otros, 30. Febrero tiene 28, o 29 si el año es bisiesto.',
     ],
     mas2: [
+      [
+        'En la otra mitad del mundo',
+        'Las estaciones van al revés. En España y en México el verano empieza en junio; en Argentina y en Chile, en diciembre. Cerca del ecuador casi no se notan.',
+      ],
       [
         'Un truco con los nudillos',
         'Cierra el puño y di los meses tocando nudillo, hueco, nudillo… Los que caen en un nudillo tienen 31 días. Julio y agosto caen los dos en nudillo.',
@@ -35,7 +39,7 @@ export default {
         pide: 'Toca los días en orden. Empieza por el lunes.',
         mision: [
           'Ordena los días de la semana.',
-          'Piensa en el día que empiezas el cole.',
+          'Piensa en el día que empiezan las clases.',
           'Después del domingo vuelve a ser lunes.',
         ],
         explica: 'Y después del domingo, otra vez lunes.',
@@ -44,7 +48,7 @@ export default {
           ['Martes', ''],
           ['Miércoles', 'Está en el centro.'],
           ['Jueves', ''],
-          ['Viernes', 'Último día de cole.'],
+          ['Viernes', 'Último día de clase.'],
           ['Sábado', 'Fin de semana.'],
           ['Domingo', 'Fin de semana.'],
         ],
@@ -55,22 +59,22 @@ export default {
         pide: 'Toca los meses en orden, desde enero.',
         mision: [
           'Ordena los doce meses.',
-          'El curso empieza en septiembre y la Navidad está en diciembre.',
+          'El año empieza en enero y la Navidad está en diciembre.',
           'Doce meses hacen un año.',
         ],
         cosas: [
           ['Enero', '31 días. Empieza el año.'],
           ['Febrero', '28 días, o 29.'],
-          ['Marzo', '31 días. Llega la primavera.'],
+          ['Marzo', '31 días.'],
           ['Abril', '30 días.'],
           ['Mayo', '31 días.'],
-          ['Junio', '30 días. Llega el verano.'],
+          ['Junio', '30 días.'],
           ['Julio', '31 días.'],
           ['Agosto', '31 días.'],
-          ['Septiembre', '30 días. Llega el otoño.'],
+          ['Septiembre', '30 días.'],
           ['Octubre', '31 días.'],
           ['Noviembre', '30 días.'],
-          ['Diciembre', '31 días. Llega el invierno.'],
+          ['Diciembre', '31 días. Acaba el año.'],
         ],
       },
       {
@@ -93,8 +97,8 @@ export default {
           ['Caen las hojas', 'o', 'muchos árboles se preparan para el frío.'],
           ['Nieve y bufanda', 'i', 'es la estación más fría.'],
           ['Castañas', 'o', 'maduran en otoño.'],
-          ['Vacaciones largas del cole', 'v', 'son en julio y agosto.'],
-          ['Los Reyes Magos', 'i', 'llegan el 6 de enero.'],
+          ['Helados y sombra', 'v', 'hace calor y apetece refrescarse.'],
+          ['Guantes y gorro', 'i', 'protegen del frío.'],
           ['Nacen muchos pajaritos', 'p', 'hay comida para alimentarlos.'],
         ],
       },

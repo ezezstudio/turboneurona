@@ -15,8 +15,8 @@ export default {
         'Si el magma se enfría despacio, bajo tierra, los cristales son grandes, como en el granito. Si se enfría deprisa, en la superficie, son tan pequeños que casi no se ven, como en el basalto.',
       ],
       [
-        'En Madrid',
-        'La sierra de Guadarrama es sobre todo de granito y de gneis. La zona del sureste tiene yesos y calizas.',
+        'En las montañas',
+        'El corazón de muchas cordilleras es de granito y de gneis. En las llanuras de alrededor suele haber arcillas, yesos y calizas.',
       ],
     ],
   },

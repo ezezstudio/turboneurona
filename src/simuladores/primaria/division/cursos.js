@@ -12,7 +12,7 @@ export default {
   mas5: [
     [
       '¿Qué se hace con el resto?',
-      'Depende del problema. Si 14 personas van en coches de 4, hacen falta 4 coches, no 3. Si repartes 14 cromos entre 4, sobran 2.',
+      'Depende del problema. Si 14 personas van en coches de 4, hacen falta 4 coches, no 3. Si repartes 14 canicas entre 4, sobran 2.',
     ],
   ],
   mas6: [

@@ -8,7 +8,7 @@ export default {
   cursos: {
     1: [
       'Los recursos son limitados: si se usan para una cosa, no se usan para otra. La frontera de posibilidades de producción une las combinaciones máximas que puede producir una economía.',
-      'Dentro de la frontera se desperdician recursos: hay paro o máquinas paradas. Fuera, no se puede llegar. Encima, es eficiente.',
+      'Dentro de la frontera se desperdician recursos: hay desempleo o máquinas paradas. Fuera, no se puede llegar. Encima, es eficiente.',
       'El coste de oportunidad es lo que se deja de producir por hacer algo. La curva se abomba porque no todos los recursos valen igual para todo: cada vez cuesta más.',
     ],
     mas1: [

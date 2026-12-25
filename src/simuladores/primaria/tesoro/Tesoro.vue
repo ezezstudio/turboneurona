@@ -154,7 +154,7 @@ function esfera(ctx, w, h) {
         sur. Los meridianos van de polo a polo y miden la longitud: cuánto te alejas de Greenwich, hacia el este o el
         oeste.
       </p>
-      <h2>En tu móvil</h2>
+      <h2>En tu teléfono</h2>
       <p>El GPS usa estos dos números. Madrid está más o menos en 40° norte y 4° oeste.</p>
     </template>
   </Simulador>

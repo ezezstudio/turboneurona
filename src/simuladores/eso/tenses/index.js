@@ -54,7 +54,7 @@ export default {
         ],
         frases: [
           {
-            pide: 'Todos los días va andando al colegio.',
+            pide: 'Todos los días va a pie al colegio.',
             piezas: ['She', 'walks', 'to school', 'every day'],
             sobran: ['walk', 'is walking'],
             explica: 'Es un hábito, con -s en tercera persona.',
@@ -102,13 +102,13 @@ export default {
             explica: 'La acción larga va en continuo; la que interrumpe, en simple.',
           },
           {
-            pide: '(Suena el teléfono) ¡Lo cojo yo!',
+            pide: '(Suena el teléfono) ¡Contesto yo!',
             piezas: ['I', '’ll', 'answer', 'it!'],
             sobran: ['’m going to', 'answering'],
             explica: 'Lo decides en ese instante: will.',
           },
           {
-            pide: 'Vamos a visitar Dublín. Ya tenemos los billetes.',
+            pide: 'Vamos a visitar Dublín. Ya está todo reservado.',
             piezas: ['We', 'are going to', 'visit', 'Dublin'],
             sobran: ['will', 'visiting'],
             explica: 'Es un plan: going to.',

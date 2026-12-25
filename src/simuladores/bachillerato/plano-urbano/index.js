@@ -135,7 +135,7 @@ export default {
             p: '¿Y este último?',
             dibujo: cent,
             ops: ['Una zona comercial e industrial en la periferia', 'El centro histórico', 'Una ciudad jardín'],
-            explica: 'Naves grandes, aparcamientos y una autovía: se llega en coche.',
+            explica: 'Naves grandes, estacionamientos y una autopista: se llega en coche.',
           },
         ],
         mision: [
@@ -154,7 +154,7 @@ export default {
           ['Plaza mayor porticada', 'Siglos XVI y XVII'],
           ['Ensanche en cuadrícula', 'Desde 1860'],
           ['Polígonos de bloques', 'Años cincuenta a setenta'],
-          ['Urbanizaciones y centros comerciales junto a la autovía', 'Desde los años ochenta'],
+          ['Urbanizaciones y centros comerciales junto a la autopista', 'Desde los años ochenta'],
         ],
         mision: [
           'Ordena las seis.',
@@ -175,7 +175,7 @@ export default {
           ['Casco antiguo de Toledo', 'ir', 'De origen islámico y sobre un cerro.'],
           ['Ensanche de Barcelona', 'or', 'Cerdà lo dibujó con manzanas de 113 metros de lado.'],
           ['Vitoria, en su almendra medieval', 'ra', 'Las calles rodean la colina en anillos.'],
-          ['Barrio de Salamanca, en Madrid', 'or', 'Es parte del ensanche de Castro.'],
+          ['Trazado colonial de Lima', 'or', 'Calles rectas alrededor de la plaza mayor, desde 1535.'],
           ['Ciudad Lineal, de Arturo Soria', 'li', 'Un solo eje con casas a los lados.'],
           ['Albaicín, en Granada', 'ir', 'Callejones y adarves de época islámica.'],
           ['Un pueblo del Camino de Santiago, a lo largo de una calle', 'li', 'Creció junto al camino.'],
@@ -248,7 +248,7 @@ export default {
             texto: 'Un barrio obrero del centro se pone de moda.',
             ops: [
               [
-                'Limitar los pisos turísticos',
+                'Limitar las viviendas turísticas',
                 { v: 15, d: -5 },
                 'Los vecinos se quedan. Algunos propietarios protestan.',
               ],

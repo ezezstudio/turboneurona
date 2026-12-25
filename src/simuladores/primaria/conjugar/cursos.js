@@ -13,6 +13,14 @@ export default {
   ],
   mas5: [
     [
+      'Vosotros o ustedes',
+      'Para hablar a varias personas, en casi toda España se dice «vosotros cantáis». En América y en Canarias se dice «ustedes cantan»: el verbo va como con «ellos». Las dos formas son correctas.',
+    ],
+    [
+      'Tú o vos',
+      'En Argentina, en Uruguay y en otros lugares de América se dice «vos cantás» en lugar de «tú cantas». También es correcto.',
+    ],
+    [
       'Formas no personales',
       'El infinitivo (cantar), el gerundio (cantando) y el participio (cantado) no dicen quién hace la acción.',
     ],

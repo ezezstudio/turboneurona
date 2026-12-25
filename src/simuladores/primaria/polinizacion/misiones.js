@@ -8,7 +8,7 @@ export const MISIONES = [
   },
   {
     texto: 'Poliniza un cerezo con polen de otro cerezo.',
-    pista: 'Los cerezos tienen flores blancas. Coge polen de uno y llévalo al otro.',
+    pista: 'Los cerezos tienen flores blancas. Toma polen de uno y llévalo al otro.',
     logro: 'El polen ha llegado al pistilo. Ahora la flor se convertirá en fruto.',
     prueba: s => s.frutos.cerezo >= 1,
   },

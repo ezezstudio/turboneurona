@@ -8,7 +8,7 @@ export default {
     'A la península la llamaban Hispania. La extensión del latín, las leyes y las costumbres romanas se llama romanización.',
   ],
   6: [
-    'La ciudad mostraba cómo era la sociedad. Unas pocas familias ricas vivían en una domus. La mayoría vivía en pisos pequeños en las ínsulas. También había muchas personas esclavas, sin libertad ni derechos.',
+    'La ciudad mostraba cómo era la sociedad. Unas pocas familias ricas vivían en una domus. La mayoría vivía en viviendas pequeñas en las ínsulas. También había muchas personas esclavas, sin libertad ni derechos.',
     'Del latín vienen el castellano, el catalán y el gallego, y muchas leyes actuales tienen origen romano.',
   ],
   mas5: [

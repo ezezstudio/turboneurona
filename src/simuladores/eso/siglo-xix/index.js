@@ -43,7 +43,7 @@ export default {
         ],
         cosas: [
           ['Guerra de Sucesión', '1701 a 1714. Ganan los Borbones.'],
-          ['Carlos III reforma Madrid', 'Reina de 1759 a 1788.'],
+          ['Reinado de Carlos III', '1759 a 1788. Hace reformas ilustradas.'],
           ['Levantamiento del 2 de mayo', '1808.'],
           ['Constitución de Cádiz', '1812.'],
           ['Fernando VII vuelve y la anula', '1814.'],

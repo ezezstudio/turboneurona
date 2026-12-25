@@ -158,7 +158,7 @@ export default {
         'calendario',
         'barrio',
         'trafico',
-        'madrid',
+        'paisajes',
         'tiempo',
         'mapa',
         'excavacion',

@@ -24,7 +24,7 @@ export default {
     ],
     [
       'Problemas con m.c.d.',
-      'Con 12 bolis y 18 gomas se pueden hacer como mucho 6 bolsas iguales, con 2 bolis y 3 gomas cada una.',
+      'Con 12 lápices y 18 gomas se pueden hacer como mucho 6 bolsas iguales, con 2 lápices y 3 gomas cada una.',
     ],
     [
       'No se acaban nunca',

@@ -35,7 +35,7 @@ export default {
     mas4: [
       [
         'Miles de millones',
-        'El chip de un móvil tiene más de 10.000 millones de transistores. Cada uno es un interruptor de unos pocos nanómetros.',
+        'El chip de un teléfono tiene más de 10.000 millones de transistores. Cada uno es un interruptor de unos pocos nanómetros.',
       ],
     ],
   },

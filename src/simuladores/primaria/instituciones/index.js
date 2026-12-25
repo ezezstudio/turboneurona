@@ -3,7 +3,7 @@ import { lamina } from '../../../motor/dibujo.js';
 export default {
   titulo: 'Quién decide qué',
   curso: '5.º y 6.º',
-  texto: 'Averigua de qué se ocupan el ayuntamiento, la comunidad y el Estado.',
+  texto: 'Averigua de qué se ocupan en España el ayuntamiento, la comunidad y el Estado.',
   cursos: {
     5: [
       'En España, las decisiones se reparten. El ayuntamiento se ocupa del municipio; la comunidad autónoma, de colegios y hospitales; el Estado, de lo que afecta a todo el país.',

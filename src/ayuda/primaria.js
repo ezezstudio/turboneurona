@@ -47,24 +47,24 @@ export default {
     ],
     [
       'Mira qué ha pasado',
-      'Junto al dibujo, o debajo si usas un móvil, está lo que pasa ahora mismo. En «Explicación» está el porqué, contado para tu curso.',
+      'Junto al dibujo, o debajo si usas un teléfono, está lo que pasa ahora mismo. En «Explicación» está el porqué, contado para tu curso.',
     ],
     [
       'Haz las misiones',
-      'Son retos que se resuelven moviendo el dibujo. En el móvil, la misión está siempre abajo. Si no te sale, pide una pista. Puedes hacerlas en el orden que quieras.',
+      'Son retos que se resuelven moviendo el dibujo. En el teléfono, la misión está siempre abajo. Si no te sale, pide una pista. Puedes hacerlas en el orden que quieras.',
     ],
     ['Vuelve a empezar', 'El botón «Empezar de nuevo» lo deja todo como al principio.'],
   ],
   apartados: [
     [
       'Para familias',
-      'Antes de mover nada, preguntad: «¿Qué crees que va a pasar?». Después, comparad con lo que ha pasado. Esa conversación enseña más que acertar.',
+      'Antes de mover nada, conviene preguntar: «¿Qué crees que va a pasar?». Después, se compara con lo que ha pasado. Esa conversación enseña más que acertar.',
       'Con diez minutos basta. En 1.º y 2.º ayuda leer juntos las frases; a partir de 3.º suelen poder solos.',
       'No hay que registrarse y no hay anuncios.',
     ],
     [
       'Para profesores',
-      'En la pizarra digital, pedid una predicción a mano alzada antes de cada cambio. En parejas, uno mueve y el otro explica.',
+      'En la pizarra digital, conviene pedir una predicción a mano alzada antes de cada cambio. En parejas, uno mueve y el otro explica.',
       'Cada actividad tiene su dirección. Si eliges el curso antes de copiarla, quien la abra verá la explicación de ese curso.',
       'Los dibujos no están siempre a escala. Cuando algo se ha simplificado, lo dice una nota debajo.',
     ],
