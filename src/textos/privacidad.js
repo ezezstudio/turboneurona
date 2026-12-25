@@ -7,7 +7,8 @@ const visitas = sitio.cuentaVisitas
   : 'Tampoco contamos las visitas.';
 const avisos = sitio.recibeAvisos
   ? [
-      'Si pulsas «Reportar un fallo», solo se guardan la página, el curso, la opción que has marcado y el día. No se puede escribir nada, y no se guarda quién avisa.',
+      'Si pulsas «Reportar un fallo», solo se guardan la página, el curso, la opción que has marcado y el día. No se puede escribir nada, y el aviso no lleva ningún dato de quien lo envía.',
+      'Para que nadie llene el buzón de avisos falsos, al enviar uno el servidor recuerda la dirección IP desde la que llega, sin unirla al aviso. La tiene solo en memoria y la borra antes de dos horas. Si desde una misma dirección llegan cientos de avisos en una hora, la bloquea y la guarda tres días. Después la borra.',
     ]
   : [];
 const enlaces = [
@@ -20,7 +21,7 @@ const otrasWebs = enlaces.length
   : ['No hay enlaces a otras webs.'];
 
 export const PRIVACIDAD = {
-  entrada: `Queremos que los estudiantes puedan aprender con tranquilidad. Por eso ${sitio.nombre} es gratuita, no usa cookies, no tiene anuncios y no registra datos de nadie.`,
+  entrada: `Queremos que los estudiantes puedan aprender con tranquilidad. Por eso ${sitio.nombre} es gratuita, no usa cookies, no tiene anuncios y no rastrea a nadie.`,
   apartados: [
     [
       'Es gratis',
@@ -28,7 +29,7 @@ export const PRIVACIDAD = {
     ],
     ['No usamos cookies', 'Ninguna, ni nuestras ni de otras empresas. Por eso no aparece el aviso para aceptarlas.'],
     [
-      'No registramos datos de los usuarios',
+      'No registramos lo que haces',
       'No hay cuentas ni contraseñas, y nunca pedimos el nombre, el correo ni la edad. Lo que haces en un simulador, aciertos y fallos incluidos, no sale de tu ordenador, tableta o móvil.',
       visitas,
       ...avisos,

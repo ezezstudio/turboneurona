@@ -16,7 +16,7 @@ En la web hay una guía para cada nivel: `/primaria/como-se-usa/`, `/eso/como-se
 
 Cada simulador, materia y nivel tiene su propia dirección, que se puede guardar en favoritos o enlazar desde el aula virtual.
 
-No usa cookies, no registra datos de nadie y no se conecta a otros servidores. Lo cuenta la página `/privacidad/`, y los tests comprueban que siga siendo verdad.
+No usa cookies, no rastrea a nadie y no se conecta a otros servidores. Lo cuenta la página `/privacidad/`, y los tests comprueban que siga siendo verdad.
 
 ## Ponerlo en marcha
 
@@ -46,7 +46,7 @@ Está hecho con [Vue 3](https://vuejs.org), [PrimeVue 4](https://v4.primevue.org
 ## Publicarlo
 
 1. Rellena [`sitio.config.js`](sitio.config.js): nombre y dirección de la web, repositorio y a quién hay que mencionar. Los dos nombres y la dirección están además en las primeras líneas de [LICENSE.md](LICENSE.md) y en este archivo. Si no coinciden, un test avisa.
-   `cuentaVisitas` y `recibeAvisos` están en `true` porque el servidor de turboneurona.es cuenta las visitas y recibe en `/api/fallo` los avisos de «Reportar un fallo». Si publicas una copia en un servidor que no lo haga, ponlos en `false`: así la página de privacidad dirá la verdad y el botón no saldrá.
+   `cuentaVisitas` y `recibeAvisos` están en `true` porque el servidor de turboneurona.es cuenta las visitas y recibe en `/api/fallo` los avisos de «Reportar un fallo». Si publicas una copia en un servidor que no lo haga, ponlos en `false`: así la página de privacidad dirá la verdad y el botón no saldrá. Si tu servidor recibe avisos, revisa también en `src/textos/privacidad.js` lo que se cuenta de la dirección IP.
 2. Ejecuta `npm run build`.
 3. Sube el contenido de `dist/` a cualquier alojamiento de páginas estáticas. Puede ir en la raíz del dominio o en una carpeta.
 4. Da de alta el mapa del sitio, `sitemap.xml`, en Google Search Console y en Bing Webmaster Tools.

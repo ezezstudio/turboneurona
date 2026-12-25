@@ -88,7 +88,7 @@ const privacidad = {
   nombre: 'Privacidad y seguridad',
   titulo: 'Privacidad y seguridad',
   descripcion:
-    'Sin cookies, sin anuncios, sin registro y sin guardar datos de nadie: una web gratuita, limpia y segura para estudiantes.',
+    'Sin cookies, sin anuncios, sin registro y sin rastreo: una web gratuita, limpia y segura para estudiantes.',
 };
 
 export const PAGINAS = [inicio, ...portadas, ...ayudas, ...simuladores, colaborar, privacidad];

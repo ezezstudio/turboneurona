@@ -46,7 +46,7 @@ async function envia() {
           :disabled="!fallo || estado === 'enviando'"
           @click="envia"
         />
-        <p class="nota">Solo se envía qué página es, el curso y lo que has marcado. Nada sobre ti.</p>
+        <p class="nota">El aviso solo lleva qué página es, el curso y lo que has marcado. Nada sobre ti.</p>
       </template>
       <div role="status">
         <Message v-if="estado === 'enviado'" severity="success">Enviado. Gracias por avisar: lo miraremos.</Message>
