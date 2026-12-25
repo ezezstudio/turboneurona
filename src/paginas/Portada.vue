@@ -16,7 +16,7 @@ import { plural } from '../motor/usos.js';
 import Portadilla from '../componentes/Portadilla.vue';
 
 const props = defineProps({ nivel: String, materia: String });
-const { nombre: nombreNivel, cursos } = nivelDe(props.nivel),
+const { nombre: nombreNivel, cursos, dibujos } = nivelDe(props.nivel),
   { areas, materias } = CATALOGO[props.nivel];
 const area = areas.find(a => a.id === props.materia);
 const ruta = useRoute(),
@@ -38,10 +38,18 @@ const apartados = (idArea, c) =>
     .filter(m => m.simuladores.length);
 const sinRepetir = lista => [...new Map(lista.flatMap(m => m.simuladores).map(s => [s.id, s])).values()];
 
-/* Cursos */
-const conCursos = computed(() =>
-  cursos.map(c => ({ c, total: sinRepetir(apartados(area?.id, c)).length })).filter(o => o.total),
-);
+/* Cursos. Si ya se había elegido asignatura, el dibujo es de ella. */
+const conCursos = computed(() => {
+  const usados = new Set();
+  return cursos
+    .map(c => ({ c, lista: sinRepetir(apartados(area?.id, c)) }))
+    .filter(o => o.lista.length)
+    .map(({ c, lista }) => {
+      const ficha = lista.find(s => (area ? !usados.has(s.id) : s.id === `${props.nivel}/${dibujos[c]}`)) ?? lista[0];
+      usados.add(ficha.id);
+      return { c, ficha };
+    });
+});
 
 /* Asignaturas */
 const queryCurso = computed(() => ({ curso: curso.value || undefined }));
@@ -83,7 +91,7 @@ const deQue = computed(() => (curso.value ? `${curso.value}.º de ${nombreNivel}
 const titulo = computed(
   () =>
     ({
-      cursos: 'Elige un curso',
+      cursos: `Elige un curso de ${nombreNivel}`,
       asignaturas: 'Elige una asignatura',
       simuladores: `${area?.nombre ?? 'Simuladores'} de ${curso.value ? `${curso.value}.º` : nombreNivel}`,
     })[pantalla.value],
@@ -93,8 +101,8 @@ const titulo = computed(
 <template>
   <main class="portada">
     <h1>{{ titulo }}</h1>
-    <p class="donde">
-      <template v-if="pantalla === 'cursos'">{{ area ? `${area.nombre}, ${nombreNivel}` : nombreNivel }}</template>
+    <p v-if="pantalla !== 'cursos' || area" class="donde">
+      <span v-if="pantalla === 'cursos'">{{ area.nombre }}</span>
       <template v-else>
         <span v-if="pantalla === 'asignaturas'">{{ deQue }}</span>
         <router-link :to="{ path, query: { ...ruta.query, elige: 'curso' } }">{{
@@ -109,10 +117,11 @@ const titulo = computed(
     </p>
 
     <template v-if="pantalla === 'cursos'">
-      <ul class="cursos">
-        <li v-for="{ c, total: n } in conCursos" :key="c">
+      <ul class="cursos" :class="`de-${conCursos.length}`">
+        <li v-for="{ c, ficha } in conCursos" :key="c">
           <router-link :to="{ path, query: { ver: ruta.query.ver, curso: c } }"
-            ><strong>{{ c }}.º</strong><span>{{ plural(n, 'simulador', 'simuladores') }}</span></router-link
+            ><Portadilla :ficha="ficha" />
+            <h2>{{ c }}.º de {{ nombreNivel }}</h2></router-link
           >
         </li>
       </ul>
@@ -220,17 +229,24 @@ ul {
   list-style: none;
   padding: 0;
 }
+/* Con seis cursos, tarjetas no muy anchas: así se ven las dos filas sin bajar */
 .cursos {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
-  gap: 14px;
-  margin-top: 16px;
+  grid-template-columns: repeat(3, minmax(0, 325px));
+  gap: 22px;
+  margin-top: 22px;
+}
+.cursos.de-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.cursos.de-2 {
+  grid-template-columns: repeat(2, minmax(0, 480px));
 }
 .cursos a {
-  display: grid;
-  gap: 2px;
-  padding: 18px 20px;
-  color: var(--p-surface-600);
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  color: inherit;
   text-decoration: none;
   background: var(--p-surface-100);
   border-radius: 6px;
@@ -238,10 +254,18 @@ ul {
 .cursos a:hover {
   background: var(--p-surface-200);
 }
-.cursos strong {
-  font-size: 2rem;
-  line-height: 1.2;
+.cursos .portadilla {
+  border-radius: 0;
+}
+.cursos h2 {
+  padding: 12px 16px 14px;
+  font-size: 1.5rem;
   color: var(--p-primary-color);
+}
+@media (max-width: 1080px) {
+  .cursos.de-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 section {
   margin-top: 24px;
@@ -296,11 +320,15 @@ h3 {
   input {
     max-width: none;
   }
-  .cursos {
-    grid-template-columns: 1fr 1fr;
+  .cursos,
+  .cursos.de-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 14px;
   }
-  .cursos a {
-    padding: 14px 16px;
+  .cursos h2 {
+    padding: 8px 12px 10px;
+    font-size: 1.15rem;
   }
   .tarjetas {
     gap: 0;

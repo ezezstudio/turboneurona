@@ -94,3 +94,15 @@ test('las imágenes de las portadas se dibujan', async () => {
     }
   assert.deepEqual(mal, []);
 });
+
+test('cada curso se presenta con un simulador suyo', async () => {
+  const { NIVELES } = await carga('/src/simuladores/niveles.js');
+  const { simuladoresDe } = await carga('/src/simuladores/catalogo.js');
+  const { cursosDe } = await carga('/src/motor/curso.js');
+  for (const n of NIVELES)
+    for (const c of n.cursos) {
+      const id = n.dibujos[c];
+      const ficha = simuladoresDe(n.id).find(s => s.id === `${n.id}/${id}`);
+      assert.ok(ficha && cursosDe(ficha).includes(c), `${c}.º de ${n.nombre}: ${id}`);
+    }
+});
