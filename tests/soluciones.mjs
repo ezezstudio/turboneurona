@@ -154,4 +154,13 @@ export const SOLUCION = {
     [4, { t: 'XLIX' }],
     [5, { t: 'MCDXCII' }],
   ],
+  'eso/compases': [
+    [2, { c: '34', visto68: true, reloj: 0 }],
+    [5, { ok: 3 }],
+  ],
+  'eso/formas-musicales': [
+    [1, { p: [...'ABA'], oida: 'ABA' }],
+    [2, { p: [...'ABACA'] }],
+    [3, { p: [...'Aae'] }],
+  ],
 };
