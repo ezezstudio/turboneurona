@@ -2,6 +2,7 @@
 /* Piezas que se tocan en orden para formar una frase, una palabra o una fórmula. Se tocan otra vez para quitarlas. */
 import { computed, ref } from 'vue';
 import Message from 'primevue/message';
+import Escucha from '../Escucha.vue';
 import { desordena } from '../../motor/taller.js';
 const { reto } = defineProps({ reto: Object });
 const emit = defineEmits(['hecho', 'fallo']);
@@ -74,6 +75,7 @@ function sigue() {
   <div class="aviso" role="status">
     <Message v-if="aviso" :severity="aviso.tipo">{{ aviso.texto }}</Message>
   </div>
+  <Escucha v-if="reto.oye && bien" class="oye" :texto="formada" />
   <Button v-if="bien && n < reto.frases.length - 1" label="Siguiente" icon="pi pi-arrow-right" @click="sigue" />
 </template>
 
@@ -97,5 +99,8 @@ function sigue() {
   width: 54px;
   height: 44px;
   border-bottom: 3px solid var(--p-surface-300);
+}
+.oye {
+  margin: 8px 0;
 }
 </style>

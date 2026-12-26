@@ -8,9 +8,11 @@
      anima(E, segundos)  si algo se mueve; con `continuo` lleva además un botón de pausa
      toca(E, x, y), mueve(E, pieza, x, y), pulsa(E, x, y)  si el dibujo se toca
      etiqueta(s), nota, dice(s)  descripción del dibujo, instrucción fija y mensaje de lo que pasa
+     oye(s)      frase en inglés que se puede escuchar (opcional)
      panel(s, curso)  primera pestaña: { lema, cifra: [rótulo, valor], texto, datos }
      misiones    [texto, pista, logro, prueba(s)] */
 import { computed, reactive } from 'vue';
+import Escucha from './Escucha.vue';
 import { calma } from '../motor/lienzo.js';
 import { estado, mandos, misiones } from '../motor/laboratorio.js';
 import { useReloj } from '../motor/usos.js';
@@ -83,6 +85,7 @@ if (lab.anima)
         severity="secondary"
         @click="E.pausa = !E.pausa"
       />
+      <Escucha v-if="lab.oye" :texto="lab.oye(s)" />
       <Button label="Empezar de nuevo" icon="pi pi-undo" severity="secondary" @click="empieza" />
     </div>
     <template #principal="{ curso }"

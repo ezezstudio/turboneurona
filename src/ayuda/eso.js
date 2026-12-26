@@ -3,7 +3,7 @@ import { numero } from '../motor/lienzo.js';
 
 export default {
   entrada:
-    'Cada simulador es un pequeño laboratorio: cambias una cosa, mides otra y buscas la ley que las une. Aquí tienes cómo sacarle partido para entender un tema y para preparar un examen.',
+    'Cada simulador es un pequeño laboratorio: cambias una cosa, mides otra y buscas la ley que las une. En las actividades, como las de Lengua o Historia, ordenas, clasificas y decides. Aquí tienes cómo sacarle partido para entender un tema y para preparar un examen.',
   prueba: {
     titulo: 'Pruébalo aquí',
     texto: 'Un circuito con una pila y una resistencia. Deja fija una de las dos cosas y cambia la otra.',
@@ -75,7 +75,7 @@ export default {
     ],
     [
       'Para profesores',
-      'Cada simulador, materia y nivel tiene su dirección, y el curso elegido va en ella: se puede enlazar desde el aula virtual.',
+      'Cada página, materia y nivel tiene su dirección, y el curso elegido va en ella: se puede enlazar desde el aula virtual.',
       'Las misiones sirven de guion para una sesión. Para evaluar, pide las medidas y la conclusión, no solo la misión hecha.',
     ],
   ],

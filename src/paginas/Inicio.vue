@@ -1,7 +1,7 @@
 <script setup>
 /* Primera página: se elige nivel y, si se quiere, curso. */
 import { NIVELES } from '../simuladores/niveles.js';
-import { CATALOGO, SIMULADORES, simuladoresDe } from '../simuladores/catalogo.js';
+import { CATALOGO, SIMULADORES, nombresDe, simuladoresDe } from '../simuladores/catalogo.js';
 import { direccion } from '../paginas.js';
 import { plural } from '../motor/usos.js';
 import Portadilla from '../componentes/Portadilla.vue';
@@ -11,6 +11,7 @@ const MUESTRA = {
   eso: 'eso/montana-rusa',
   bachillerato: 'bachillerato/doble-rendija',
 };
+const { uno, varios } = nombresDe();
 const niveles = NIVELES.map(n => {
   const l = simuladoresDe(n.id);
   return {
@@ -27,7 +28,7 @@ const niveles = NIVELES.map(n => {
     <h1>Elige un nivel</h1>
     <div class="lema">
       <p>Monta circuitos, mueve la Luna o suelta una montaña rusa y descubre el porqué.</p>
-      <p>{{ SIMULADORES.length }} simuladores de todas las asignaturas, con retos y explicaciones para cada curso.</p>
+      <p>{{ SIMULADORES.length }} simuladores y actividades de todas las asignaturas, con retos y explicaciones para cada curso.</p>
     </div>
     <ul>
       <li v-for="n in niveles" :key="n.id">
@@ -36,7 +37,7 @@ const niveles = NIVELES.map(n => {
           <h2>{{ n.nombre }}</h2></router-link
         >
         <p class="edad">
-          {{ n.edad }}<span>. {{ plural(n.total, 'simulador', 'simuladores') }}.</span>
+          {{ n.edad }}<span>. {{ plural(n.total, uno, varios) }}.</span>
         </p>
         <p class="resumen">{{ n.texto }}</p>
         <div class="cursos" role="group" :aria-label="`Cursos de ${n.nombre}`">

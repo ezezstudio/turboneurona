@@ -164,6 +164,7 @@ Estas clases ya están en `src/estilo.css`. Úsalas antes de escribir estilos nu
 - Las palabras habituales en España: «zumo», «patata», «nevera», «móvil», «paro». Sin dobles como «patata o papa», y sin expresiones que solo se usen en una región. «Coger» se evita si otro verbo suena natural, porque en buena parte de América es malsonante: «elegir», «tomar», «usar». Al lector se le habla de tú, nunca de «vosotros».
 - Los ejemplos no dependen de una ciudad o de una región. Si algo vale solo para un país, como una ley o un impuesto, se dice cuál.
 - Una idea por frase. Una palabra nueva se explica la primera vez que sale.
+- «Simulador» es lo que simula algo: ciencias, matemáticas, tecnología y economía. En Lengua, Inglés, Historia, Geografía, Arte, Música, Filosofía y Valores se dice «actividad». Para hablar de todo, «simuladores y actividades». Lo decide `actividades: true` en el `catalogo.js` de cada nivel; en el código y en estas guías, «simulador» vale para los dos.
 - La web se llama «Turboneurona», en una palabra. En el código se escribe `sitio.nombre`, de `sitio.config.js`.
 - Los títulos y botones llevan mayúscula solo al principio: «Efecto invernadero».
 - El error explica qué mirar: «No encaja. Vuelve a mirar las pistas», nunca «Incorrecto».

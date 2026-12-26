@@ -6,9 +6,9 @@ export default {
     { id: 'biologia', nombre: 'Biología y Geología' },
     { id: 'tecnologia', nombre: 'Tecnología y Dibujo' },
     { id: 'economia', nombre: 'Economía' },
-    { id: 'sociales', nombre: 'Geografía, Historia y Arte' },
-    { id: 'letras', nombre: 'Lengua, Filosofía y clásicas' },
-    { id: 'artes', nombre: 'Artes y Música' },
+    { id: 'sociales', nombre: 'Geografía, Historia y Arte', actividades: true },
+    { id: 'letras', nombre: 'Lengua, Filosofía y clásicas', actividades: true },
+    { id: 'artes', nombre: 'Artes y Música', actividades: true },
   ],
   materias: [
     [

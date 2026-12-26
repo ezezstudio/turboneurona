@@ -3,7 +3,7 @@ import { numero } from '../motor/lienzo.js';
 
 export default {
   entrada:
-    'Estos simuladores llevan el modelo completo, con sus ecuaciones. Sirven para comprobar lo que has calculado, para ver qué hace cada parámetro y para encontrar dónde deja de valer el modelo.',
+    'Los simuladores llevan el modelo completo, con sus ecuaciones. Sirven para comprobar lo que has calculado, para ver qué hace cada parámetro y para encontrar dónde deja de valer el modelo.',
   prueba: {
     titulo: 'Pruébalo aquí',
     texto:
@@ -73,7 +73,7 @@ export default {
     [
       'Precisión',
       'Los resultados se muestran redondeados. Si en tu cálculo sale 3,47 y aquí 3,5, es lo mismo.',
-      'Los datos reales están redondeados y tienen su fecha. Para un trabajo, cita la fuente original y no el simulador.',
+      'Los datos reales están redondeados y tienen su fecha. Para un trabajo, cita la fuente original y no esta web.',
     ],
     [
       'Para profesores',

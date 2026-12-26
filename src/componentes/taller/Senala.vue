@@ -2,6 +2,7 @@
 /* Un dibujo o un mapa con puntos numerados. Se pide uno por su nombre y hay que tocarlo. */
 import { computed, ref } from 'vue';
 import Message from 'primevue/message';
+import Escucha from '../Escucha.vue';
 import { TIERRAS, mapaX, mapaY } from '../../motor/mundo.js';
 import { baraja } from '../../motor/taller.js';
 const { reto } = defineProps({ reto: Object });
@@ -37,6 +38,7 @@ function cerca(x, y) {
 
 <template>
   <p class="busca" role="status">{{ pide ? `Toca: ${pide.nombre}` : '¡Los has encontrado todos!' }}</p>
+  <Escucha v-if="reto.oye && pide" class="oye" :texto="pide.nombre" />
   <Tablero recorta :ancho="960" :alto="alto" :etiqueta="`Dibujo con ${puntos.length} puntos numerados`" @pulsa="cerca">
     <template v-if="reto.mapa"
       ><rect width="960" :height="alto" fill="#dbeafe" /><path
@@ -92,5 +94,8 @@ function cerca(x, y) {
   min-height: 2em;
   font-size: 1.25rem;
   font-weight: 700;
+}
+.oye {
+  margin: 8px 0;
 }
 </style>

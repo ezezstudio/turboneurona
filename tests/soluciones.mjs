@@ -33,6 +33,7 @@ export const SOLUCION = {
     [3, { d: 40, v: 98 }],
     [4, { d: 600, v: 99.9 }],
   ],
+  'primaria/ingles-personajes': [[4, { hallados: 3 }]],
   'eso/vistas': [
     [
       1,

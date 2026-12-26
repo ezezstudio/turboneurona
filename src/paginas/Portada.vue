@@ -8,7 +8,7 @@
 import { computed, ref } from 'vue';
 import { useRoute } from 'vue-router';
 import InputText from 'primevue/inputtext';
-import { CATALOGO } from '../simuladores/catalogo.js';
+import { CATALOGO, nombresDe } from '../simuladores/catalogo.js';
 import { nivelDe } from '../simuladores/niveles.js';
 import { direccion } from '../paginas.js';
 import { cursosDe, useCurso } from '../motor/curso.js';
@@ -19,6 +19,7 @@ const props = defineProps({ nivel: String, materia: String });
 const { nombre: nombreNivel, cursos, dibujos } = nivelDe(props.nivel),
   { areas, materias } = CATALOGO[props.nivel];
 const area = areas.find(a => a.id === props.materia);
+const llama = nombresDe(area);
 const ruta = useRoute(),
   { path } = ruta,
   curso = useCurso();
@@ -93,7 +94,7 @@ const titulo = computed(
     ({
       cursos: `Elige un curso de ${nombreNivel}`,
       asignaturas: 'Elige una asignatura',
-      simuladores: `${area?.nombre ?? 'Simuladores'} de ${curso.value ? `${curso.value}.º` : nombreNivel}`,
+      simuladores: `${area?.nombre ?? 'Simuladores y actividades'} de ${curso.value ? `${curso.value}.º` : nombreNivel}`,
     })[pantalla.value],
 );
 </script>
@@ -129,7 +130,7 @@ const titulo = computed(
         <router-link :to="{ path, query: { ver: ruta.query.ver, curso: area ? undefined : 'todos' } }"
           >Ver todos los cursos</router-link
         >
-        <router-link :to="direccion(nivel, 'como-se-usa')">Cómo se usan los simuladores</router-link>
+        <router-link :to="direccion(nivel, 'como-se-usa')">Cómo se usan</router-link>
       </p>
     </template>
 
@@ -142,7 +143,7 @@ const titulo = computed(
               ><Portadilla :key="a.ficha.id" :ficha="a.ficha" />
               <div>
                 <h2>{{ a.nombre }}</h2>
-                <p>{{ plural(a.lista.length, 'simulador', 'simuladores') }}</p>
+                <p>{{ plural(a.lista.length, nombresDe(a).uno, nombresDe(a).varios) }}</p>
               </div></router-link
             >
           </li>
@@ -151,15 +152,15 @@ const titulo = computed(
           <router-link :to="{ path: direccion(nivel), query: { ...ruta.query, ver: 'todo' } }"
             >Ver los {{ totalCurso }} juntos</router-link
           >
-          <router-link :to="direccion(nivel, 'como-se-usa')">Cómo se usan los simuladores</router-link>
+          <router-link :to="direccion(nivel, 'como-se-usa')">Cómo se usan</router-link>
         </p>
       </template>
       <template v-else>
         <p class="cuantos" role="status">
           {{
             total
-              ? plural(total, 'simulador', 'simuladores')
-              : 'No hay ningún simulador así. Prueba con otra palabra o cambia de curso.'
+              ? plural(total, llama.uno, llama.varios)
+              : 'No hay nada así. Prueba con otra palabra o cambia de curso.'
           }}
         </p>
         <section v-for="m in lista" :key="m.nombre">

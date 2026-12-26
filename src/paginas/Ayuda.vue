@@ -30,7 +30,7 @@ const { titulo } = useRoute().meta.pagina;
       <h2>{{ nombre }}</h2>
       <p v-for="t in textos" :key="t">{{ t }}</p>
     </section>
-    <router-link :to="direccion(nivel)">Ver los simuladores de {{ nivelDe(nivel).nombre }}</router-link>
+    <router-link :to="direccion(nivel)">Ver los simuladores y actividades de {{ nivelDe(nivel).nombre }}</router-link>
   </main>
 </template>
 

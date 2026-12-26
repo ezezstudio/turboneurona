@@ -25,12 +25,12 @@ export const PRIVACIDAD = {
   apartados: [
     [
       'Es gratis',
-      'Todos los simuladores se pueden usar enteros, sin pagar y sin versiones de prueba. Tampoco se permite que otros los usen para hacer negocio.',
+      'Todos los simuladores y actividades se pueden usar enteros, sin pagar y sin versiones de prueba. Tampoco se permite que otros los usen para hacer negocio.',
     ],
     ['No usamos cookies', 'Ninguna, ni nuestras ni de otras empresas. Por eso no aparece el aviso para aceptarlas.'],
     [
       'No registramos lo que haces',
-      'No hay cuentas ni contraseñas, y nunca pedimos el nombre, el correo ni la edad. Lo que haces en un simulador, aciertos y fallos incluidos, no sale de tu ordenador, tableta o móvil.',
+      'No hay cuentas ni contraseñas, y nunca pedimos el nombre, el correo ni la edad. Lo que haces en cada página, aciertos y fallos incluidos, no sale de tu ordenador, tableta o móvil.',
       visitas,
       ...avisos,
     ],
@@ -38,7 +38,7 @@ export const PRIVACIDAD = {
       'Qué se queda en tu navegador',
       'Solo dos cosas, y ninguna se envía a ningún sitio.',
       'El último curso y la última asignatura que has elegido, para que al volver a la lista esté como la dejaste. Se borran al cerrar la pestaña.',
-      'El cuento que escribas en «Historias con caminos», el simulador de Lengua de Primaria, para poder seguir otro día. Se borra al empezar un cuento nuevo o al borrar los datos del navegador. En un ordenador compartido lo podría leer otra persona, así que es mejor no poner nombres ni datos personales.',
+      'El cuento que escribas en «Historias con caminos», la actividad de Lengua de Primaria, para poder seguir otro día. Se borra al empezar un cuento nuevo o al borrar los datos del navegador. En un ordenador compartido lo podría leer otra persona, así que es mejor no poner nombres ni datos personales.',
     ],
     [
       'Una navegación limpia y segura',

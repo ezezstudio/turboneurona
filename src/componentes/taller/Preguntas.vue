@@ -1,6 +1,7 @@
 <script setup>
 /* Preguntas de una en una. La primera opción es la buena; aquí se barajan. */
 import { computed, ref } from 'vue';
+import Escucha from '../Escucha.vue';
 import { baraja } from '../../motor/taller.js';
 const { reto } = defineProps({ reto: Object });
 const emit = defineEmits(['hecho', 'fallo']);
@@ -24,6 +25,7 @@ function acierta() {
     v-html="q.dibujo"
   ></svg>
   <blockquote v-if="q.cita">{{ q.cita }}</blockquote>
+  <Escucha v-if="q.oye" :key="n" class="oye" :texto="q.oye" />
   <Respuesta
     class="pregunta"
     :pregunta="q.p"
@@ -64,5 +66,8 @@ blockquote {
   background: #fffdf6;
   border: 2px solid var(--p-surface-200);
   border-radius: 6px;
+}
+.oye {
+  margin: 8px 0;
 }
 </style>

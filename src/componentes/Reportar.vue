@@ -37,7 +37,7 @@ async function envia() {
     />
     <div v-if="abierto" class="hoja">
       <template v-if="estado !== 'enviado'">
-        <h2>¿Qué le pasa a este simulador?</h2>
+        <h2>¿Qué le pasa a esta página?</h2>
         <Opciones v-model="fallo" :opciones="FALLOS" etiqueta="Qué pasa" />
         <Button
           class="envia"

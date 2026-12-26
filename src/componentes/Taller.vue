@@ -6,9 +6,10 @@
      ordena     cosas: [[nombre, detalle]], ya en su orden
      compone    frases: [{ pide, piezas: [], sobran?: [], junta?, vale?: [], explica }]
      analiza    etiquetas: [[id, nombre]], textos: [[[trozo, etiqueta | null, porqué?], …]]
-     responde   preguntas: [{ p, ops: [la correcta, …], explica, falla?, dibujo? }]
+     responde   preguntas: [{ p, ops: [la correcta, …], explica, falla?, dibujo?, oye? }]
      senala     puntos: [[nombre, x, y, porqué]], dibujo (SVG) o mapa: [oeste, norte, este, sur], alto?
-     decide     medidores: [[id, nombre, inicio]], pasos: [{ texto, ops: [[qué hago, { id: cambio }, qué pasa]] }], meta(m), fin(m) */
+     decide     medidores: [[id, nombre, inicio]], pasos: [{ texto, ops: [[qué hago, { id: cambio }, qué pasa]] }], meta(m), fin(m)
+   En Inglés, `oye: true` en un reto de componer o señalar, o `oye: 'frase'` en una pregunta, pone un botón para escucharlo. */
 import { computed, reactive, ref } from 'vue';
 import Actividad from './Actividad.vue';
 import { misiones } from '../motor/taller.js';

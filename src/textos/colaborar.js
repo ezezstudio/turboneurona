@@ -2,25 +2,25 @@
 import sitio from '../../sitio.config.js';
 
 export const COLABORAR = {
-  entrada: `${sitio.nombre} es una web gratuita y su código está a la vista. Si programas, tus contribuciones son bienvenidas: un simulador nuevo, una mejora en uno que ya existe o un error corregido.`,
+  entrada: `${sitio.nombre} es una web gratuita y su código está a la vista. Si programas, tus contribuciones son bienvenidas: un simulador o una actividad nueva, una mejora en algo que ya existe o un error corregido.`,
   apartados: [
     [
       'En qué puedes ayudar',
-      'Crear un simulador. Hay temas que faltan y otros que se podrían contar mejor. Si das clase y programas, seguro que ya tienes uno en la cabeza.',
+      'Crear un simulador o una actividad. Hay temas que faltan y otros que se podrían contar mejor. Si das clase y programas, seguro que ya tienes una idea en la cabeza.',
       'Mejorar los que hay: un dibujo más claro, una misión más interesante, una explicación que se entienda a la primera.',
       'Hacer que funcione para más gente: con teclado, con lector de pantalla, en móviles antiguos o con mala conexión.',
       'Corregir errores. Un dato equivocado en una web para aprender es un fallo serio, y se agradece mucho que alguien lo avise.',
     ],
     [
       'No hace falta conocer todo el proyecto',
-      'La mayoría de los simuladores son un solo archivo que describe el tema: qué se puede mover, qué se calcula y qué se dibuja. La página, las pestañas, las misiones y la versión para móvil ya están hechas.',
-      'Se programa en JavaScript, con Vue. Hay un comando que crea un simulador que ya funciona, para que solo tengas que cambiarle el contenido, y una biblioteca con todas las piezas, cada una con su ejemplo.',
-      'Unos tests automáticos abren cada simulador, lo usan y avisan si algo se ha roto. Puedes probar cosas sin miedo.',
+      'La mayoría son un solo archivo que describe el tema: qué se puede mover, qué se calcula y qué se dibuja. La página, las pestañas, las misiones y la versión para móvil ya están hechas.',
+      'Se programa en JavaScript, con Vue. Hay un comando que crea una página que ya funciona, para que solo tengas que cambiarle el contenido, y una biblioteca con todas las piezas, cada una con su ejemplo.',
+      'Unos tests automáticos abren cada página, la usan y avisan si algo se ha roto. Puedes probar cosas sin miedo.',
     ],
     [
-      'Qué buscamos en un simulador',
+      'Qué buscamos',
       'Que se aprenda tocando. Al mover una cosa cambia otra, y eso que cambia es justo lo que se quiere enseñar.',
-      'Que sea de su nivel. En Primaria se ve, en ESO se mide y en Bachillerato se calcula. El mismo tema puede estar en los tres, pero no con el mismo simulador.',
+      'Que sea de su nivel. En Primaria se ve, en ESO se mide y en Bachillerato se calcula. El mismo tema puede estar en los tres, pero no con la misma página.',
       'Que sea verdad. Los datos se comprueban, y si algo se ha simplificado, se dice.',
       'Que hable claro: frases cortas, sin reñir a quien se equivoca.',
     ],

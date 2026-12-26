@@ -7,7 +7,7 @@ const altura = ({ globos, peso }) => limita((globos - peso * 2) * 45, 0, 180);
 
 export default {
   entrada:
-    'Un simulador es un dibujo que se puede tocar. Mueves una cosa y ves qué pasa. No se rompe nada, así que prueba todo lo que quieras.',
+    'Un simulador es un dibujo que se puede tocar. Mueves una cosa y ves qué pasa. No se rompe nada, así que prueba todo lo que quieras. En Lengua, Inglés o Sociales hay actividades: ordenas, eliges y descubres.',
   /* Para probar en la misma página: se describe igual que un `lab` */
   prueba: {
     titulo: 'Pruébalo aquí',
@@ -38,7 +38,7 @@ export default {
   pasos: [
     [
       'Elige un tema',
-      'Entra en Primaria, elige tu curso y después una asignatura. Verás solo los simuladores de tu curso.',
+      'Entra en Primaria, elige tu curso y después una asignatura. Verás solo los simuladores y actividades de tu curso.',
     ],
     [
       'Toca y mueve',

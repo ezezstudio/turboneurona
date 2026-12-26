@@ -43,6 +43,14 @@ export const CATALOGO = Object.fromEntries(
     },
   ]),
 );
+/* Cómo se llaman las páginas de un área: en Lengua no se simula nada. Sin área, cuando se habla de todas. */
+export const nombresDe = area =>
+  !area
+    ? { uno: 'simulador o actividad', varios: 'simuladores y actividades', todos: 'los simuladores y actividades' }
+    : area.actividades
+      ? { uno: 'actividad', varios: 'actividades', todos: 'las actividades' }
+      : { uno: 'simulador', varios: 'simuladores', todos: 'los simuladores' };
+
 /* Un simulador puede salir en dos materias, pero solo cuenta una vez */
 export const simuladoresDe = nivel => [
   ...new Map(CATALOGO[nivel].materias.flatMap(m => m.simuladores).map(s => [s.id, s])).values(),

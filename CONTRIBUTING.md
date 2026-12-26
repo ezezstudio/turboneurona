@@ -17,7 +17,9 @@ npm install
 npm run dev
 ```
 
-## Añadir un simulador
+## Añadir un simulador o una actividad
+
+Aquí se llama «simulador» a cualquiera de los dos: se crean igual.
 
 La mayoría se hacen con un solo archivo que describe el tema con datos. La página, las pestañas, las misiones, el móvil y los tests vienen hechos.
 

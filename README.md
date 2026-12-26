@@ -4,11 +4,11 @@
 
 Simuladores de Primaria, ESO y Bachillerato: [turboneurona.es](https://turboneurona.es).
 
-Más de 300 simuladores interactivos y gratuitos para aprender moviendo las cosas y viendo qué pasa. Están pensados para cualquier país de habla hispana. El temario va de los 6 a los 18 años, de 1.º de Primaria a 2.º de Bachillerato, y toma como base el currículo oficial de la Comunidad de Madrid (España): la lista completa, con el bloque que cubre cada uno, está en [SIMULADORES-POR-NIVEL.md](SIMULADORES-POR-NIVEL.md).
+Cerca de 400 simuladores y actividades gratuitos para aprender moviendo las cosas y viendo qué pasa. Están pensados para cualquier país de habla hispana. El temario va de los 6 a los 18 años, de 1.º de Primaria a 2.º de Bachillerato, y toma como base el currículo oficial de la Comunidad de Madrid (España): la lista completa, con el bloque que cubre cada uno, está en [SIMULADORES-POR-NIVEL.md](SIMULADORES-POR-NIVEL.md).
 
 Sin registro, sin anuncios y sin conexión si hace falta. Cada simulador tiene explicaciones para cada curso y misiones que se resuelven usándolo.
 
-**Las colaboraciones son bienvenidas.** Crear un simulador es escribir un archivo: en [CONTRIBUTING.md](CONTRIBUTING.md) están los pasos y en la [biblioteca de componentes](docs/COMPONENTES.md), las piezas.
+**Las colaboraciones son bienvenidas.** Crear un simulador o una actividad es escribir un archivo: en [CONTRIBUTING.md](CONTRIBUTING.md) están los pasos y en la [biblioteca de componentes](docs/COMPONENTES.md), las piezas.
 
 ## Cómo se usa
 
