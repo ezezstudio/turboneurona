@@ -120,7 +120,7 @@ export default {
         5,
       ) +
       s.t.map((v, i) => circ(X(i), Y(2 * v), 6, ROJO)).join('') +
-      MESES.map((m, i) => texto(m[0].toUpperCase(), X(i), 462, 19, GRIS)).join(''),
+      MESES.map((m, i) => texto(m[0].toUpperCase(), X(i), 434, 19, GRIS)).join(''),
     nota: 'La escala de precipitación es el doble que la de temperatura. Los meses secos tienen el fondo amarillo.',
     dice: s =>
       `${s.nombre}. ${s.secos ? `${s.secos} ${s.secos === 1 ? 'mes seco' : 'meses secos'}` : 'Ningún mes seco'} y ${numero(s.amplitud, 1)} °C de amplitud.`,

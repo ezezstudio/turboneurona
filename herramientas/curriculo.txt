@@ -1,15 +1,15 @@
 # primaria
 ## Ciencias de la Naturaleza
-1.º y 2.º | A. Cultura científica: la vida, el cuerpo, la materia y las fuerzas | animales partes-planta cuerpo dia-sano materiales sombras
+1.º y 2.º | A. Cultura científica: la vida, el cuerpo, la materia y las fuerzas | animales partes-planta cuerpo dia-sano materiales sombras ciclo-vida
 1.º y 2.º | B. Tecnología y digitalización | barrio robot | «robot» está pensado para 4.º a 6.º, pero sus primeros retos sirven aquí.
-3.º y 4.º | A. Cultura científica | animales planta polinizacion clave adaptaciones ecosistema estados mezclas rocas esqueleto sentidos plato dia-sano fuerzas
+3.º y 4.º | A. Cultura científica | animales planta polinizacion clave adaptaciones ecosistema estados mezclas rocas esqueleto sentidos plato dia-sano fuerzas ciclo-vida
 3.º y 4.º | B. Tecnología y digitalización | robot palancas reciclaje
 5.º y 6.º | A. Cultura científica: seres vivos, cuerpo humano, materia y energía | redes fotosintesis microscopio clave ecosistema corazon digestion reaccion plato nacimiento flota mezclas fuerzas palancas circuitos conductores imanes espejos colores sonido calor energia invernadero huella avion
 5.º y 6.º | B. Tecnología y digitalización | robot engranajes binarios secretos internet
 ## Ciencias Sociales
-1.º y 2.º | A. Sociedades y territorios: el entorno, el tiempo y las normas | barrio trafico calendario cuento sombras
-3.º y 4.º | A. Sociedades y territorios: la Tierra, el tiempo atmosférico, el territorio y el pasado | paisajes sistema-solar estaciones luna agua estacion rocas mapa mesa tiempo excavacion trafico
-5.º y 6.º | A. Sociedades y territorios: universo, climas, relieve, historia e instituciones | sistema-solar gravedad husos tesoro capas placas climas climograma zonas rio relieve tiempo romana medieval mapa piramide instituciones elecciones presupuesto huella
+1.º y 2.º | A. Sociedades y territorios: el entorno, el tiempo y las normas | barrio trafico calendario cuento sombras trabajos crea-paisaje jugar-juntos
+3.º y 4.º | A. Sociedades y territorios: la Tierra, el tiempo atmosférico, el territorio y el pasado | paisajes sistema-solar estaciones luna agua estacion rocas mapa mesa tiempo excavacion trafico trabajos crea-paisaje
+5.º y 6.º | A. Sociedades y territorios: universo, climas, relieve, historia e instituciones | sistema-solar gravedad husos tesoro capas placas climas climograma zonas rio relieve tiempo romana medieval mapa piramide instituciones elecciones presupuesto huella al-andalus viaje-1492 tatarabuelos
 ## Matemáticas
 1.º y 2.º | A. Números y operaciones | contar sumas tablas monedas
 1.º y 2.º | B. Medida | medir hora monedas calendario
@@ -28,18 +28,18 @@
 5.º y 6.º | E. Estadística y probabilidad | media probabilidad
 todos | F. Actitudes y aprendizaje | | Se trabaja en las misiones de todos los simuladores: probar, equivocarse y volver a intentarlo.
 ## Lengua Castellana y Literatura
-1.º y 2.º | B. Comunicación y D. Reflexión sobre la lengua | silabas letras concordancia frases cuento
-3.º y 4.º | B. Comunicación y D. Reflexión sobre la lengua | letras concordancia oraciones conjugar palabras tildes sinonimos
-5.º y 6.º | B. Comunicación y D. Reflexión sobre la lengua | oraciones conjugar palabras tildes coma detective hecho
-todos | A. Las lenguas y sus hablantes | mapa | La diversidad de lenguas se ve con detalle en ESO («Las lenguas de España»).
-todos | C. Educación literaria | cuento historias poesia | Leer cuentos y libros enteros no se puede sustituir por un simulador.
+1.º y 2.º | B. Comunicación y D. Reflexión sobre la lengua | silabas letras concordancia frases cuento mayusculas
+3.º y 4.º | B. Comunicación y D. Reflexión sobre la lengua | letras concordancia oraciones conjugar palabras tildes sinonimos entre-lineas
+5.º y 6.º | B. Comunicación y D. Reflexión sobre la lengua | oraciones conjugar palabras tildes coma detective hecho entre-lineas
+todos | A. Las lenguas y sus hablantes | mapa espanol-mundo | Las lenguas de España se ven con detalle en ESO.
+todos | C. Educación literaria | cuento historias poesia que-cuenta entre-lineas | Leer cuentos y libros enteros no se puede sustituir por un simulador.
 ## Lengua Extranjera: Inglés
-1.º y 2.º | A. Comunicación y D. Contenidos sintáctico-discursivos | ingles-lugar
-3.º a 6.º | A. Comunicación y D. Contenidos sintáctico-discursivos | ingles-frases
+1.º y 2.º | A. Comunicación y D. Contenidos sintáctico-discursivos | ingles-lugar ingles-cuerpo ingles-personajes
+3.º a 6.º | A. Comunicación y D. Contenidos sintáctico-discursivos | ingles-frases ingles-hora ingles-comparar ingles-plano ingles-personajes
 todos | B. Plurilingüismo y C. Interculturalidad | | Hablar con otras personas y conocer sus costumbres pide clase, viajes y lecturas.
 ## Educación Artística
 1.º a 6.º | I. Música y danza | instrumentos melodia ritmos | El canto y la danza se hacen con la voz y el cuerpo.
-1.º a 6.º | II. Educación plástica y visual | colores simetria perspectiva | Pintar y modelar necesita materiales de verdad.
+1.º a 6.º | II. Educación plástica y visual | colores simetria perspectiva pinta-artista | Pintar y modelar necesita materiales de verdad.
 ## Educación Física
 1.º a 6.º | A. Vida activa y saludable | dia-sano plato corazon
 1.º a 6.º | B a F. Actividad física, juego, emociones y entorno | trafico | Es práctica: solo la seguridad al ir en bici o andando tiene simulador.
@@ -57,8 +57,8 @@ todos | Inteligencia artificial, internet de las cosas y realidad virtual | inte
 1.º | La célula y los seres vivos | celula reinos
 1.º | Ecología y sostenibilidad | depredadores atmosfera
 3.º | B. Geología | epicentro
-3.º | C. Cuerpo humano | nutricion glucosa ciclo-menstrual
-3.º | D. Salud y enfermedad | epidemia
+3.º | C. Cuerpo humano | nutricion glucosa ciclo-menstrual sistema-nervioso
+3.º | D. Salud y enfermedad | epidemia defensas
 3.º | E. Hábitos saludables | ciclo-menstrual pulso | La educación afectiva y sexual pide conversación con personas adultas.
 4.º | B. La célula | mitosis
 4.º | C. Genética y evolución | proteina mendel seleccion
@@ -68,8 +68,8 @@ todos | A. Proyecto científico | pendulo | Las misiones piden cambiar una varia
 ## Física y Química
 2.º | A. Destrezas científicas | pendulo densidad
 2.º | B. La materia | densidad atomo
-2.º | C. El cambio | | Los cambios físicos y químicos se explican en «Ajustar reacciones», que empieza en 3.º.
-2.º | D. La interacción | movimiento hooke
+2.º | C. El cambio | cambios
+2.º | D. La interacción | movimiento hooke ley-palanca
 2.º | E. La energía | montana-rusa equilibrio-termico ondas
 3.º | B. La materia | gases atomo tabla-periodica disoluciones formulacion
 3.º | C. El cambio | ajuste colisiones
@@ -97,29 +97,29 @@ todos | A. Proyecto científico | pendulo | Las misiones piden cambiar una varia
 4.º A y B | D. Álgebra | sistemas parabola familias-funciones | La derivada de 4.º B se ve en Bachillerato («La derivada»).
 4.º A y B | E. Estadística | dispersion correlacion combinatoria
 ## Geografía e Historia
-1.º | A. Geografía física y B. Retos | climas-mundo atmosfera
+1.º | A. Geografía física y B. Retos | climas-mundo atmosfera mapas-escalas relieve-formacion
 1.º | C. Prehistoria y Edad Antigua | evolucion-humana civilizaciones atenas roma
 2.º | A. Demografía y urbanismo | demografia
-2.º | C. Edad Media y Edad Moderna | feudo arte-medieval viajes
+2.º | C. Edad Media y Edad Moderna | feudo arte-medieval viajes fronteras austrias
 3.º | A. Actividades económicas | sectores
 3.º | C. Del Antiguo Régimen a la Primera Guerra Mundial | estados-generales fabrica guerra-1914
 3.º | D. España: de los Borbones a 1898 | siglo-xix
-4.º | A. De la Primera Guerra Mundial a la caída del bloque comunista | crac bloques
+4.º | A. De la Primera Guerra Mundial a la caída del bloque comunista | crac bloques rusia-1917 guerra-mundial
 4.º | B. España, de Alfonso XIII a hoy | espana-xx
 4.º | C. Geopolítica y globalización | bloques union-europea
 todos | Sociedades y territorios, y compromiso cívico | ley atenas estados-generales union-europea
 todos | La violencia contra los demás y contra uno mismo (Decreto 59/2024) | | Sin simulador a propósito: es un tema delicado que tiene que tratarse con el profesorado y el equipo de orientación.
 ## Lengua Castellana y Literatura
 1.º a 4.º | A. Las lenguas y sus hablantes | lenguas
-1.º a 4.º | B. Comunicación | funciones-lenguaje conectores diacriticas | Hablar en público y redactar necesitan a alguien que escuche o lea.
-1.º a 4.º | C. Educación literaria | metrica recursos literatura
+1.º a 4.º | B. Comunicación | funciones-lenguaje conectores diacriticas puntuacion argumentar | Hablar en público y redactar necesitan a alguien que escuche o lea.
+1.º a 4.º | C. Educación literaria | metrica recursos literatura narrador
 1.º a 4.º | D. Reflexión sobre la lengua | categorias morfologia sintaxis compuestas
 ## Lengua Extranjera (inglés) y Segunda Lengua Extranjera
-1.º a 4.º | C. Comunicación: estructuras | tenses conditionals
+1.º a 4.º | C. Comunicación: estructuras | tenses conditionals can-must false-friends pronunciacion
 1.º a 4.º | A. Plurilingüismo y B. Interculturalidad | etimologias | Conversación, escucha y cultura: en clase.
 1.º a 4.º | Alemán, francés, italiano y portugués | | Sin simulador. Son optativas y harían falta contenidos propios para cada una.
 ## Tecnología y Digitalización, Tecnología y Digitalización de 4.º
-2.º | A. Resolución de problemas: estructuras, mecanismos y electricidad | estructuras transmision ohm
+2.º | A. Resolución de problemas: estructuras, mecanismos y electricidad | estructuras transmision ohm ley-palanca
 2.º y 3.º | B. Comunicación y difusión de ideas | vistas
 2.º y 3.º | C. Pensamiento computacional y robótica | tortuga termostato
 2.º y 3.º | D. Digitalización del entorno personal | enganos paquetes pixeles
@@ -131,17 +131,17 @@ todos | La violencia contra los demás y contra uno mismo (Decreto 59/2024) | | 
 1.º y 2.º | C. Computadores y D. Redes | pixeles paquetes
 ## Educación Plástica, Visual y Audiovisual, y Expresión Artística
 1.º y 2.º | A. Patrimonio | arte-medieval
-1.º y 2.º | B. Elementos del lenguaje visual | armonias compas
+1.º y 2.º | B. Elementos del lenguaje visual | armonias compas percepcion composicion
 1.º y 2.º | D. Imagen y comunicación visual | pixeles
-4.º | Expresión Artística: técnicas, diseño y fotografía | armonias | Grabado, pintura y fotografía se hacen con las manos. La exposición fotográfica está en Bachillerato.
+4.º | Expresión Artística: técnicas, diseño y fotografía | armonias composicion | Grabado, pintura y fotografía se hacen con las manos. La exposición fotográfica está en Bachillerato.
 ## Música
-1.º, 3.º y 4.º | A. Escucha y percepción | acordes timbre
+1.º, 3.º y 4.º | A. Escucha y percepción | acordes timbre compases formas-musicales
 1.º, 3.º y 4.º | B. Interpretación y C. Contextos | acordes | Tocar y cantar en grupo no se puede simular.
 ## Educación Física
 1.º a 4.º | A y B. Vida activa y gestión de la actividad física | pulso
 1.º a 4.º | C a F. Situaciones motrices, emociones, cultura y entorno | | Es práctica física.
 ## Economía y Emprendimiento, y Formación y Orientación Personal y Profesional
-4.º | Economía y Emprendimiento | negocio prestamo interes
+4.º | Economía y Emprendimiento | negocio prestamo interes circuito-dinero
 4.º | FOPP: conocimiento personal, orientación y búsqueda de empleo | nomina | Conocerse y elegir un camino pide orientación personal.
 ## Latín y Cultura Clásica
 4.º | Latín: lengua, plurilingüismo y traducción | declinaciones etimologias
@@ -222,17 +222,17 @@ todos | La violencia contra los demás y contra uno mismo (Decreto 59/2024) | | 
 1.º | Economía: A. Decisiones económicas y B. Microeconomía | frontera oferta-demanda elasticidad umbral
 1.º | Economía: C. Macroeconomía, D. Políticas y E. Retos | politica-economica
 1.º | Economía, Emprendimiento y Actividad Empresarial | oferta-demanda umbral
-2.º | Empresa y Diseño de Modelos de Negocio | umbral inversion
+2.º | Empresa y Diseño de Modelos de Negocio | umbral inversion balance inventarios
 ## Geografía
 2.º | B. España, Europa y la globalización | piramides
-2.º | C. El medio físico de España | rios
-2.º | D. La ordenación del territorio | piramides plano-urbano
+2.º | C. El medio físico de España | rios climas-espana
+2.º | D. La ordenación del territorio | piramides plano-urbano espacio-rural
 ## Historia del Mundo Contemporáneo
 1.º | A. Crisis del Antiguo Régimen y B. Economía | revoluciones
 1.º | C. El mundo entre dos guerras | revoluciones
 1.º | D. La Guerra Fría y E. El mundo desde los 90 | misiles independencias
 ## Historia de España
-2.º | A. De la Prehistoria a los primeros Borbones | | Los hitos anteriores a 1700 están en ESO: «De la aldea al Imperio» y «La era de los descubrimientos».
+2.º | A. De la Prehistoria a los primeros Borbones | antes-de-1700
 2.º | B. El siglo XIX español | constituciones turno
 2.º | C. De la crisis del 98 al fin de la dictadura | constituciones
 2.º | D. Transición y democracia | transicion constituciones
@@ -256,7 +256,7 @@ todos | La violencia contra los demás y contra uno mismo (Decreto 59/2024) | | 
 1.º y 2.º | Griego: texto, traducción y plurilingüismo | griego
 1.º y 2.º | Educación literaria y legado | ordenes evolucion
 ## Lengua Extranjera (inglés)
-1.º y 2.º | C. Comunicación: estructuras | transformations
+1.º y 2.º | C. Comunicación: estructuras | transformations word-formation essay
 1.º y 2.º | A. Plurilingüismo y B. Interculturalidad | | Conversación, escucha y cultura: en clase.
 ## Análisis Musical, Lenguaje y Práctica Musical, e Historia de la Música y de la Danza
 1.º y 2.º | Elementos, forma y lenguaje musical | cadencias

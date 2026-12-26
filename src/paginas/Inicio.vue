@@ -28,7 +28,10 @@ const niveles = NIVELES.map(n => {
     <h1>Elige un nivel</h1>
     <div class="lema">
       <p>Monta circuitos, mueve la Luna o suelta una montaña rusa y descubre el porqué.</p>
-      <p>{{ SIMULADORES.length }} simuladores y actividades de todas las asignaturas, con retos y explicaciones para cada curso.</p>
+      <p>
+        {{ SIMULADORES.length }} simuladores y actividades de todas las asignaturas, con retos y explicaciones para cada
+        curso.
+      </p>
     </div>
     <ul>
       <li v-for="n in niveles" :key="n.id">

@@ -86,7 +86,7 @@ export default {
     muestra: { mes: 6, hist: [1000, 1020, 1034, 1044, 1052, 1057, 1060], renta: 1060, gas: 220 },
     mandos: [
       ['aho', 'Las familias ahorran', 0, 40, 5, '%'],
-      ['pre', 'De ese ahorro, los bancos prestan', 0, 100, 10, '%'],
+      ['pre', 'Los bancos prestan', 0, 100, 10, '%'],
       ['imp', 'Impuestos', 0, 40, 5, '%'],
       ['gas', 'Gasto del Estado', 0, 500, 20, 'M€'],
       { boton: 'Pasa un mes', icono: 'pi pi-play', principal: true, hace: pasa },
@@ -145,20 +145,20 @@ export default {
         caja(480, 292, 'Bancos', MORADO) +
         rotulo(`salarios y rentas: ${M(s.renta)}`, 480, 58, 19, VERDE) +
         rotulo(`consumo: ${M(s.consumo)}`, 480, 162, 19, AZUL) +
-        rotulo(`impuestos: ${M(s.impuestos)}`, 116, 226, 19, ROJO) +
-        rotulo(`ahorro: ${M(s.ahorro)}`, 330, 200, 19, NARANJA) +
-        rotulo(`inversión: ${M(s.inversion)}`, 640, 200, 19, NARANJA) +
+        rotulo(`impuestos: ${M(s.impuestos)}`, 232, 238, 19, ROJO) +
+        rotulo(`ahorro: ${M(s.ahorro)}`, 420, 204, 19, NARANJA) +
+        rotulo(`inversión: ${M(s.inversion)}`, 750, 236, 19, NARANJA) +
         rotulo(`gasto público: ${M(s.gas)}`, 640, 354, 19, ROJO) +
         rect(60, 392, 840, 80, '#fff', { trazo: '#cbd5e1', g: 1.5 }) +
         linea(
-          s.hist.map((v, i) => [70 + i * 34, 468 - (v / alto) * 70]),
+          (s.hist.length > 1 ? s.hist : [s.renta, s.renta]).map((v, i) => [70 + i * 34, 468 - (v / alto) * 70]),
           VERDE,
           4,
         ) +
         texto('Renta de cada mes', 890, 412, 17, GRIS, 'end')
       );
     },
-    nota: 'Cifras inventadas, en millones de euros al mes. El grosor de las flechas sigue a la cantidad.',
+    nota: 'Los bancos prestan una parte de lo que se ahorra. Cifras inventadas, en millones de euros al mes. El grosor de las flechas sigue a la cantidad.',
     dice: s =>
       Math.abs(s.cambio) < 1
         ? 'Entra tanto como sale: la renta se mantiene.'

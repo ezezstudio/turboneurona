@@ -131,7 +131,7 @@ export default {
       const col = [150, 372, 560, 720, 900],
         color = p => [VERDE, AZUL, NARANJA][[E0.p, s.p1, s.p2].indexOf(p)] ?? '#7c3aed';
       let x = 60;
-      const ancho = Math.min(0.9, 840 / Math.max(1, s.quedan));
+      const ancho = Math.min(2.8, 840 / Math.max(1, s.quedan));
       return (
         rect(0, 0, 960, 480, '#fff') +
         rect(20, 16, 920, 48, '#e2e8f0', { r: 6 }) +

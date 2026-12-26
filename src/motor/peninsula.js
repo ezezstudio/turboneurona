@@ -21,14 +21,14 @@ export const FRONTERAS = {
 };
 /* [nombre, longitud, latitud, año en que pasó a un reino cristiano, a qué lado va el rótulo] */
 export const CIUDADES = [
-  ['Santiago', -8.54, 42.88, 740, 1],
-  ['Barcelona', 2.17, 41.39, 801, -1],
+  ['Santiago', -8.54, 42.88, 740, -1],
+  ['Barcelona', 2.17, 41.39, 801, 1],
   ['León', -5.57, 42.6, 856, 1],
   ['Toledo', -4.02, 39.86, 1085, 1],
   ['Zaragoza', -0.88, 41.65, 1118, 1],
   ['Lisboa', -9.14, 38.72, 1147, 1],
   ['Córdoba', -4.78, 37.89, 1236, 1],
-  ['Valencia', -0.38, 39.47, 1238, -1],
+  ['Valencia', -0.38, 39.47, 1238, 1],
   ['Sevilla', -5.98, 37.39, 1248, -1],
   ['Granada', -3.6, 37.18, 1492, 1],
 ];

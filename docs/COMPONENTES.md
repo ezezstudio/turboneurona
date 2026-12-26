@@ -8,7 +8,7 @@ Para tocarlas en vez de verlas, ejecuta `npm run dev` y abre `/docs/ejemplos/gal
 
 - **[Un `lab`](#un-lab):** un dibujo con mandos. Funciones para dibujar: [`rect`](#formas-básicas) · [`circ`](#formas-básicas) · [`elipse`](#formas-básicas) · [`segmento`](#líneas-y-figuras-con-varios-puntos) · [`linea`](#líneas-y-figuras-con-varios-puntos) · [`poli`](#líneas-y-figuras-con-varios-puntos) · [`camino`](#curvas-con-las-órdenes-de-svg) · [`texto`](#rótulos-el-último-dato-dice-qué-parte-del-texto-está-en-ese-punto) · [`rotulo`](#un-rótulo-con-borde-blanco-para-escribir-encima-de-otras-cosas) · [`flecha`](#flechas-para-fuerzas-y-sentidos) · [`muelle`](#muelles-y-sectores) · [`sector`](#muelles-y-sectores) · [`serie`](#repetir-y-girar) · [`gira`](#repetir-y-girar) · [`grafica`](#gráficas-con-x-e-y-se-colocan-cosas-encima)
 - **[Un `taller`](#un-taller):** varias actividades. Tipos: [`analiza`](#actividad-analiza) · [`clasifica`](#actividad-clasifica) · [`compone`](#actividad-compone) · [`decide`](#actividad-decide) · [`ordena`](#actividad-ordena) · [`responde`](#actividad-responde) · [`senala`](#actividad-senala)
-- **[Componentes](#componentes)** para páginas propias: [`Animal`](#animal) · [`Clasifica`](#clasifica) · [`Climograma`](#climograma) · [`Datos`](#datos) · [`Deslizador`](#deslizador) · [`Escena`](#escena) · [`Muestra`](#muestra) · [`Opciones`](#opciones) · [`Paso`](#paso) · [`Respuesta`](#respuesta) · [`Subraya`](#subraya) · [`Tablero`](#tablero)
+- **[Componentes](#componentes)** para páginas propias: [`Animal`](#animal) · [`Clasifica`](#clasifica) · [`Climograma`](#climograma) · [`Datos`](#datos) · [`Deslizador`](#deslizador) · [`Escena`](#escena) · [`Escucha`](#escucha) · [`Muestra`](#muestra) · [`Opciones`](#opciones) · [`Paso`](#paso) · [`Respuesta`](#respuesta) · [`Subraya`](#subraya) · [`Tablero`](#tablero)
 
 ## Un `lab`
 
@@ -24,6 +24,7 @@ Página de un simulador que se describe con datos. El objeto `lab` va en su inde
   anima(E, segundos)  si algo se mueve; con `continuo` lleva además un botón de pausa
   toca(E, x, y), mueve(E, pieza, x, y), pulsa(E, x, y)  si el dibujo se toca
   etiqueta(s), nota, dice(s)  descripción del dibujo, instrucción fija y mensaje de lo que pasa
+  oye(s)      frase en inglés que se puede escuchar (opcional)
   panel(s, curso)  primera pestaña: { lema, cifra: [rótulo, valor], texto, datos }
   misiones    [texto, pista, logro, prueba(s)]
 ```
@@ -140,9 +141,10 @@ Según el tipo, cada reto lleva además:
   ordena     cosas: [[nombre, detalle]], ya en su orden
   compone    frases: [{ pide, piezas: [], sobran?: [], junta?, vale?: [], explica }]
   analiza    etiquetas: [[id, nombre]], textos: [[[trozo, etiqueta | null, porqué?], …]]
-  responde   preguntas: [{ p, ops: [la correcta, …], explica, falla?, dibujo? }]
+  responde   preguntas: [{ p, ops: [la correcta, …], explica, falla?, dibujo?, cita?, oye? }], con el texto que hay que leer en `cita`
   senala     puntos: [[nombre, x, y, porqué]], dibujo (SVG) o mapa: [oeste, norte, este, sur], alto?
   decide     medidores: [[id, nombre, inicio]], pasos: [{ texto, ops: [[qué hago, { id: cambio }, qué pasa]] }], meta(m), fin(m)
+En Inglés, `oye: true` en un reto de componer o señalar, o `oye: 'frase'` en una pregunta, pone un botón para escucharlo.
 ```
 
 Cada actividad es un objeto de la lista `retos`. Se pueden mezclar tipos.
@@ -466,6 +468,28 @@ function pinta(ctx, ancho, alto) {
 
 <template>
   <Escena :pinta="pinta" alto="200px" etiqueta="Una onda que avanza" />
+</template>
+```
+
+### Escucha
+
+```text
+Botón que lee una frase en inglés. Si el dispositivo no tiene voz en inglés, no sale.
+```
+
+Datos que recibe: `texto`.
+
+![Ejemplo de Escucha](imagenes/componente-escucha.png)
+
+```vue
+<script setup>
+import Escucha from '../../../componentes/Escucha.vue';
+</script>
+
+<template>
+  <p>Where is the library?</p>
+  <Escucha texto="Where is the library?" />
+  <p class="nota">El botón sale solo si el dispositivo tiene una voz en inglés.</p>
 </template>
 ```
 

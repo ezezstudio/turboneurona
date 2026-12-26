@@ -51,7 +51,7 @@ function persona(i, fuera, marca) {
       trazo: marca ?? '#cbd5e1',
       g: marca ? 8 : 2,
     }) +
-    `<g opacity="${fuera ? 0.25 : 1}">` +
+    `<g opacity="${fuera ? 0.25 : 1}" transform="translate(0 -13)">` +
     (si('f')
       ? camino(
           `M${x - 34} ${y + 50}Q${x - 112} ${y - 14} ${x - 98} ${y + 62}Q${x - 70} ${y + 86} ${x - 34} ${y + 66}Z`,

@@ -7,7 +7,7 @@ const CM = 60,
   ESCALAS = [5000, 10000, 25000, 50000, 100000, 250000, 500000, 1000000];
 /* Rutas en línea recta: [nombre, desde, hasta, x, y] */
 const RUTAS = {
-  c: ['De la plaza al colegio', 'Plaza', 'Colegio', 280, -110],
+  c: ['De la plaza al colegio', 'Plaza', 'Colegio', 280, -108],
   p: ['De Olmeda a Villarrío', 'Olmeda', 'Villarrío', 4800, -2000],
   d: ['De Olmeda a la ciudad', 'Olmeda', 'Ciudad', 38400, -11200],
 };
@@ -123,6 +123,7 @@ export default {
         /* Río y carreteras */
         linea(
           [
+            [-40000, 9000],
             [-6000, 700],
             [-800, 420],
             [1200, 620],
@@ -131,19 +132,23 @@ export default {
             [14000, -1200],
             [26000, -7000],
             [60000, -6000],
+            [170000, -20000],
           ].map(([a, b]) => [X(a), Y(b)]),
           '#38bdf8',
           Math.max(4, 40 * k),
         ) +
         linea(
           [
+            [-40000, -4000],
             [-5000, -300],
             [0, 0],
+            [420, 0],
             [1500, -400],
             [4800, -2000],
             [16000, -3000],
             [38400, -11200],
             [70000, -16000],
+            [170000, -26000],
           ].map(([a, b]) => [X(a), Y(b)]),
           '#d97706',
           Math.max(4, 14 * k),
@@ -171,12 +176,12 @@ export default {
             segmento(i * CM, 436, i * CM, i % 5 ? 448 : 454, TINTA, 2) +
             (i && i < 16 ? texto(i, i * CM, 472, 17, GRIS) : ''),
         ) +
-        rect(20, 16, barra + 210, 58, '#fff', { r: 5, op: 0.95 }) +
+        rect(20, 16, barra + 270, 58, '#fff', { r: 5, op: 0.95 }) +
         rect(36, 32, barra / 2, 10, TINTA) +
         rect(36 + barra / 2, 32, barra / 2, 10, '#fff', { trazo: TINTA, g: 2 }) +
         texto(`0`, 36, 64, 17) +
         texto(metros(s.unCm * 2), 36 + barra, 64, 17) +
-        texto(`1:${numero(s.escala)}`, 40 + barra + 100, 52, 21, AZUL)
+        texto(`1:${numero(s.escala)}`, 40 + barra + 145, 52, 21, AZUL)
       );
     },
     nota: 'La regla de abajo está en centímetros del papel. Los pueblos son inventados.',

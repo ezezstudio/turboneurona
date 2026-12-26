@@ -27,7 +27,7 @@ function infeccion({ herida, dosis, vacuna, tipo, pastilla }) {
   const llegan = vacuna === 's' ? 2.2 : 8,
     dias = [];
   for (let i = 0; i <= DIAS / PASO; i++) {
-    const anti = 1 / (1 + Math.exp(-(t - llegan) * 2));
+    const anti = herida === 'n' ? 0 : 1 / (1 + Math.exp(-(t - llegan) * 2));
     if (i % 5 === 0) dias.push([t, m, anti]);
     const crece = 1.7 * m * (1 - m / 120000),
       comen = (2400 * m) / (m + 600),
@@ -237,9 +237,11 @@ export default {
       texto:
         s.pastilla === 's' && s.tipo === 'v'
           ? 'El antibiótico no cambia nada: esto es un virus.'
-          : s.vacuna === 's'
-            ? 'Las defensas ya conocían a este microbio.'
-            : 'Las defensas no lo han visto nunca.',
+          : s.herida === 'n'
+            ? 'La piel, el moco y las lágrimas cierran el paso.'
+            : s.vacuna === 's'
+              ? 'Las defensas ya conocían a este microbio.'
+              : 'Las defensas no lo han visto nunca.',
       datos: [
         ['Microbios', numero(s.m)],
         ['Anticuerpos', `${numero(s.anti * 100)} %`],

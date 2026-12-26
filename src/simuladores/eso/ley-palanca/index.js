@@ -104,7 +104,7 @@ export default {
         (s.P
           ? abajo
             ? flecha(X(s.p), Y - 34 - Math.min(150, 40 + s.P / 6), X(s.p), Y - 12, AZUL, 9)
-            : flecha(X(s.p), Y + 26 + Math.min(120, 40 + s.P / 8), X(s.p), Y + 14, AZUL, 9)
+            : flecha(X(s.p), Y + 26 + Math.min(52, 30 + s.P / 40), X(s.p), Y + 14, AZUL, 9)
           : '');
       return (
         rect(0, 0, 960, 480, '#f8fafc') +
@@ -118,7 +118,13 @@ export default {
           '#475569',
         ) +
         gira(giro, X(s.a), Y, barra) +
-        rotulo(`P = ${s.P} N`, Math.max(80, Math.min(880, X(s.p))), 52, 22, AZUL) +
+        rotulo(
+          `P = ${s.P} N`,
+          Math.max(80, Math.min(880, X(s.p))),
+          abajo ? Y - 60 - Math.min(150, 40 + s.P / 6) : 60,
+          22,
+          AZUL,
+        ) +
         segmento(X(s.a), 392, X(s.r), 392, ROJO, 5) +
         segmento(X(s.a), 436, X(s.p), 436, AZUL, 5) +
         rotulo(`brazo de R: ${s.br} cm`, Math.max(120, Math.min(840, (X(s.a) + X(s.r)) / 2)), 384, 19, ROJO) +

@@ -80,15 +80,27 @@ export default {
     [
       'Economía y Empresa',
       ['economia'],
-      ['frontera', 'oferta-demanda', 'elasticidad', 'politica-economica', 'umbral', 'inversion'],
+      [
+        'frontera',
+        'oferta-demanda',
+        'elasticidad',
+        'politica-economica',
+        'umbral',
+        'inversion',
+        'balance',
+        'inventarios',
+      ],
     ],
     [
       'Geografía e Historia',
       ['sociales'],
       [
         'piramides',
+        'climas-espana',
         'rios',
         'plano-urbano',
+        'espacio-rural',
+        'antes-de-1700',
         'revoluciones',
         'misiles',
         'independencias',
@@ -101,7 +113,7 @@ export default {
     [
       'Lengua, Literatura e Inglés',
       ['letras'],
-      ['sintaxis', 'morfologia', 'textos', 'literatura', 'universal', 'transformations'],
+      ['sintaxis', 'morfologia', 'textos', 'literatura', 'universal', 'transformations', 'word-formation', 'essay'],
     ],
     ['Filosofía', ['letras'], ['logica', 'falacias', 'contrato', 'etica', 'filosofos']],
     ['Latín y Griego', ['letras'], ['latin', 'evolucion', 'griego']],

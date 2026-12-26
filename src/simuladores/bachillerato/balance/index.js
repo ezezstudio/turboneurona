@@ -127,8 +127,8 @@ export default {
             .map(([t, v, color, tinta = '#fff']) => {
               const h = v * k,
                 q =
-                  rect(x, y, 250, h, color, { trazo: '#fff', g: 3 }) +
-                  (h > 24 ? texto(`${t}: ${numero(v)}`, x + 125, y + h / 2 + 7, 19, tinta) : '');
+                  rect(x, y, 276, h, color, { trazo: '#fff', g: 3 }) +
+                  (h > 24 ? texto(`${t}: ${numero(v)}`, x + 138, y + h / 2 + 7, 19, tinta) : '');
               y += h;
               return q;
             })
@@ -137,17 +137,17 @@ export default {
       const ry = v => 60 + v * k;
       return (
         rect(0, 0, 960, 480, '#f8fafc') +
-        texto('Activo', 295, 40, 24) +
-        texto('Patrimonio neto y pasivo', 565, 40, 24) +
-        pila(170, [
+        texto('Activo', 268, 40, 24) +
+        texto('Patrimonio neto y pasivo', 566, 40, 24) +
+        pila(130, [
           ['No corriente', s.nc, '#075985'],
           ['Existencias', s.ex, '#0284c7'],
           ['Clientes', s.cl, '#38bdf8', TINTA],
           ['Tesorería', s.te, '#bae6fd', TINTA],
           ['Falta', Math.max(0, -s.pn), '#fecaca', ROJO],
         ]) +
-        pila(440, [
-          ['Patrimonio neto', Math.max(0, s.pn), '#15803d'],
+        pila(420, [
+          ['Patrimonio', Math.max(0, s.pn), '#15803d'],
           ['Deuda larga', s.lp, '#b45309'],
           ['Deuda corta', s.cp, '#dc2626'],
         ]) +

@@ -185,7 +185,7 @@ export default {
     d.circulo(136, 62, 13, '#ef4444', { trazo: '#1e293b', g: 2 });
   }),
   lab: {
-    pestana: 'Las partículas',
+    pestana: 'Partículas',
     inicio: { q: 'h', v: 0, bote: 'a' },
     muestra: { q: 'e', v: 60 },
     mandos: [

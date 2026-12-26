@@ -259,11 +259,14 @@ export default {
       texto: [s.que[1], ...(s.pelado ? ['Sin árboles, la lluvia se lleva la tierra.'] : [])],
       datos: [
         ['Paisaje', s.tipo],
-        ['De la naturaleza', s.a ? `${s.a} árboles (${s.que[2].toLowerCase()})` : 'Sin árboles'],
+        [
+          'De la naturaleza',
+          s.a ? `${s.a} ${s.a === 1 ? 'árbol' : 'árboles'} (${s.que[2].toLowerCase()})` : 'Sin árboles',
+        ],
         [
           'De las personas',
           s.hecho
-            ? `${s.c} casas${s.x === 'f' ? ' y una fábrica' : s.x === 'p' ? (s.q === 'c' ? ' y un barco' : ' y una carretera') : ''}`
+            ? `${s.c} ${s.c === 1 ? 'casa' : 'casas'}${s.x === 'f' ? ' y una fábrica' : s.x === 'p' ? (s.q === 'c' ? ' y un barco' : ' y una carretera') : ''}`
             : 'Nada',
         ],
       ],

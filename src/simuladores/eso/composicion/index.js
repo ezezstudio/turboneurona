@@ -197,7 +197,7 @@ export default {
         ['Peso del cuadrado', numero(s.pb, 0)],
         [
           'En un cruce de tercios',
-          [s.tercioA && 'círculo', s.tercioB && 'cuadrado'].filter(Boolean).join(' y ') || 'ninguna',
+          [s.tercioA && 'círculo', s.tercioB && 'cuadrado'].filter(Boolean).join(' y ') || 'ninguna forma',
         ],
       ],
     }),

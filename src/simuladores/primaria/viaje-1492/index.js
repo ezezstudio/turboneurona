@@ -127,7 +127,7 @@ export default {
     },
     mandos: [
       boton('Oeste', 'left', -1, 0, true),
-      boton('Este', 'right', 1, 0, true),
+      boton('Este', 'right', 1, 0),
       boton('Norte', 'up', 0, 1),
       boton('Sur', 'down', 0, -1),
     ],
