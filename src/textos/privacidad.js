@@ -3,7 +3,7 @@
 import sitio from '../../sitio.config.js';
 
 const visitas = sitio.cuentaVisitas
-  ? 'Contamos cuántas veces se abre cada página, para saber qué temas interesan. Solo se apuntan la fecha y la hora, la página pedida y si se sirvió bien. No se guarda quién la abre, desde dónde ni con qué aparato.'
+  ? 'Contamos cuántas veces se abre cada página, para saber qué temas interesan. Para eso se guardan datos técnicos básicos, que también sirven para descartar los robots. No se guarda quién la abre ni desde dónde.'
   : 'Tampoco contamos las visitas.';
 const avisos = sitio.recibeAvisos
   ? [
