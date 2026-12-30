@@ -50,6 +50,7 @@ export default {
   titulo: 'Órbitas y leyes de Kepler',
   curso: '2.º',
   texto: 'Lanza un satélite y mira qué órbita sale.',
+  simulador: true,
   cursos: {
     2: [
       'Las leyes de Kepler dicen: 1) las órbitas son elipses con el astro central en un foco; 2) el radio barre áreas iguales en tiempos iguales, así que el satélite va más deprisa cuando está más cerca; 3) T² es proporcional a a³.',

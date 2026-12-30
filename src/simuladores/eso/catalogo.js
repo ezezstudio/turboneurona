@@ -1,16 +1,16 @@
-/* Simuladores de ESO por materias, en el orden de la portada. */
+/* Actividades de ESO por materias, en el orden de la portada. */
 export default {
   areas: [
     { id: 'biologia', nombre: 'Biología y Geología' },
     { id: 'fisica', nombre: 'Física y Química' },
     { id: 'matematicas', nombre: 'Matemáticas' },
-    { id: 'sociales', nombre: 'Geografía e Historia', actividades: true },
-    { id: 'lengua', nombre: 'Lengua', actividades: true },
-    { id: 'ingles', nombre: 'Inglés', actividades: true },
+    { id: 'sociales', nombre: 'Geografía e Historia' },
+    { id: 'lengua', nombre: 'Lengua' },
+    { id: 'ingles', nombre: 'Inglés' },
     { id: 'tecnologia', nombre: 'Tecnología' },
-    { id: 'artes', nombre: 'Plástica y Música', actividades: true },
+    { id: 'artes', nombre: 'Plástica y Música' },
     { id: 'economia', nombre: 'Economía' },
-    { id: 'otras', nombre: 'Otras', actividades: true },
+    { id: 'otras', nombre: 'Otras' },
   ],
   materias: [
     [

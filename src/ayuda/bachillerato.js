@@ -3,7 +3,7 @@ import { numero } from '../motor/lienzo.js';
 
 export default {
   entrada:
-    'Los simuladores llevan el modelo completo, con sus ecuaciones. Sirven para comprobar lo que has calculado, para ver qué hace cada parámetro y para encontrar dónde deja de valer el modelo.',
+    'Las actividades de ciencias y economía llevan el modelo completo, con sus ecuaciones. Sirven para comprobar lo que has calculado, para ver qué hace cada parámetro y para encontrar dónde deja de valer el modelo.',
   prueba: {
     titulo: 'Pruébalo aquí',
     texto:
@@ -67,7 +67,7 @@ export default {
     ],
     [
       'Para preparar la prueba de acceso',
-      'Usa el simulador para generar problemas: elige unos valores, tapa el resultado, resuélvelo y comprueba.',
+      'Usa los mandos para generar problemas: elige unos valores, tapa el resultado, resuélvelo y comprueba.',
       'Acostúmbrate a justificar con una frase por qué la gráfica tiene esa forma. Es lo que se suele pedir.',
     ],
     [

@@ -8,6 +8,7 @@ export default {
   titulo: 'Tiro parabólico',
   curso: '1.º',
   texto: 'Lanza con distinto ángulo y velocidad hasta dar en el blanco.',
+  simulador: true,
   cursos: {
     1: [
       'Un tiro parabólico es la suma de dos movimientos independientes: horizontal uniforme, x = v₀ cos α · t, y vertical uniformemente acelerado, y = h + v₀ sen α · t − ½gt².',

@@ -19,6 +19,7 @@ export default {
   titulo: 'El muelle y la ley de Hooke',
   curso: '2.º y 3.º',
   texto: 'Cuelga pesas, mide y calcula la constante de cada muelle.',
+  simulador: true,
   cursos: {
     2: [
       'Las fuerzas también deforman. Si cuelgas un peso de un muelle, se estira. Con el doble de peso, se estira el doble.',

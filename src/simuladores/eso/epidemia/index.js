@@ -24,6 +24,7 @@ export default {
   titulo: 'Epidemias y vacunas',
   curso: '3.º',
   texto: 'Cambia los contactos y las vacunas, y mira cuántos enferman.',
+  simulador: true,
   cursos: {
     3: [
       'Una enfermedad infecciosa la causa un microorganismo y puede pasar de una persona a otra. Si cada enfermo contagia a más de uno, los casos crecen cada vez más deprisa.',

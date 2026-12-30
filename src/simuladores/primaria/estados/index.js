@@ -5,6 +5,7 @@ export default {
   curso: '4.º y 5.º',
   pagina: () => import('./Estados.vue'),
   texto: 'Calienta y enfría una sustancia y mira cómo se mueven sus partículas.',
+  simulador: true,
   dibujo: lamina('#eaf2fb', d => {
     for (const [x, l] of [
       [10, 0],

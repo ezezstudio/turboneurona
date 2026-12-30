@@ -50,7 +50,7 @@ export default {
     mas2: [
       [
         'Dos excepciones',
-        'El cromo es [Ar] 3d⁵ 4s¹ y el cobre, [Ar] 3d¹⁰ 4s¹: una subcapa d a medias o llena es más estable. Este simulador las tiene en cuenta.',
+        'El cromo es [Ar] 3d⁵ 4s¹ y el cobre, [Ar] 3d¹⁰ 4s¹: una subcapa d a medias o llena es más estable. Aquí se tienen en cuenta.',
       ],
       ['Paramagnéticos', 'Si hay electrones desapareados, la sustancia es atraída por un imán.'],
     ],

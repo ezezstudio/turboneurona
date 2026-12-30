@@ -21,6 +21,7 @@ export default {
   titulo: 'El efecto fotoeléctrico',
   curso: '2.º',
   texto: 'Ilumina un metal y descubre qué luz arranca electrones.',
+  simulador: true,
   cursos: {
     2: [
       'Al iluminar un metal pueden saltar electrones. La física clásica esperaba que bastara con mucha luz, pero no: por debajo de cierta frecuencia no sale ninguno, por intensa que sea.',

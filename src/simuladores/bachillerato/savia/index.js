@@ -5,6 +5,7 @@ export default {
   titulo: 'Transporte en las plantas',
   curso: '1.º',
   texto: 'Cambia el aire y el suelo y sigue el agua hasta las hojas.',
+  simulador: true,
   cursos: {
     1: [
       'La savia bruta, agua y sales minerales, sube por el xilema desde las raíces hasta las hojas. La elaborada, con los azúcares de la fotosíntesis, va por el floema a toda la planta.',

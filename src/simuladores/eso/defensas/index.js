@@ -54,6 +54,7 @@ export default {
   titulo: 'Las defensas del cuerpo',
   curso: '3.º',
   texto: 'Sigue una infección día a día y mira qué hacen la piel, los fagocitos y los anticuerpos.',
+  simulador: true,
   cursos: {
     3: [
       'La primera barrera impide entrar: la piel, el moco, las lágrimas y el ácido del estómago.',

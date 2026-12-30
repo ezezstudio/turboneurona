@@ -26,6 +26,7 @@ export default {
   titulo: 'El átomo de Bohr y los espectros',
   curso: '2.º',
   texto: 'Haz saltar electrones y mira qué luz sale.',
+  simulador: true,
   cursos: {
     2: [
       'Bohr propuso en 1913 que el electrón del hidrógeno solo puede estar en ciertas órbitas, con energías fijas: Eₙ = −13,6 : n² eV. Está cuantizado.',

@@ -6,4 +6,5 @@ export default {
   pagina: () => import('./Probabilidad.vue'),
   dibujo,
   texto: 'Lanza dados y monedas miles de veces, y compara lo que sale con lo que esperabas.',
+  simulador: true,
 };

@@ -20,6 +20,7 @@ export default {
   titulo: 'Glucosa e insulina',
   curso: '3.º',
   texto: 'Come, haz deporte y mantén la glucosa en su margen.',
+  simulador: true,
   cursos: {
     3: [
       'La glucosa es el combustible de tus células. Después de comer sube en la sangre, y el páncreas suelta insulina para que las células la tomen. Si baja demasiado, suelta glucagón y el hígado devuelve la que guardaba.',

@@ -5,6 +5,7 @@ export default {
   curso: '6.º',
   pagina: () => import('./Placas.vue'),
   texto: 'Empuja o separa las placas de la Tierra y mira qué relieve aparece.',
+  simulador: true,
   dibujo: lamina('#a8d3ea', d => {
     d.caja(0, 62, 160, 28, '#d9531e');
     d.figura(

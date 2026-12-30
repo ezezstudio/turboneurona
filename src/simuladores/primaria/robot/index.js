@@ -5,6 +5,7 @@ export default {
   curso: '4.º a 6.º',
   pagina: () => import('./Robot.vue'),
   texto: 'Encadena órdenes y bucles para que el robot llegue a la meta.',
+  simulador: true,
   dibujo: lamina('#eef2f7', d => {
     for (let i = 0; i < 6; i++)
       for (let j = 0; j < 4; j++)

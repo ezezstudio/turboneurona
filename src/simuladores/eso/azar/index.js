@@ -28,6 +28,7 @@ export default {
   titulo: 'La ley de los grandes números',
   curso: '1.º a 3.º',
   texto: 'Lanza dados miles de veces y compara con la regla de Laplace.',
+  simulador: true,
   cursos: {
     1: [
       'La probabilidad va de 0, imposible, a 1, seguro. Si todos los resultados son igual de fáciles, se calcula con la regla de Laplace: casos favorables entre casos posibles.',

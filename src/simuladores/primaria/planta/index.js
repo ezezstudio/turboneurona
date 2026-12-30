@@ -5,6 +5,7 @@ export default {
   curso: '4.º',
   pagina: () => import('./Planta.vue'),
   texto: 'Haz un experimento con dos macetas y averigua qué necesita una semilla.',
+  simulador: true,
   dibujo: lamina('#dff0e2', d => {
     const m = (x, k) => {
       d.figura(

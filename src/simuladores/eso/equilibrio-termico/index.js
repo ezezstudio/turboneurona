@@ -12,6 +12,7 @@ export default {
   titulo: 'Equilibrio térmico',
   curso: '2.º a 4.º',
   texto: 'Mezcla masas a distinta temperatura y calcula la final.',
+  simulador: true,
   cursos: {
     2: [
       'El calor es energía que pasa de un cuerpo caliente a otro frío. Cuando los dos tienen la misma temperatura, hay equilibrio térmico.',

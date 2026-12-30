@@ -15,6 +15,7 @@ export default {
   titulo: 'La velocidad de una reacción',
   curso: '3.º y 4.º',
   texto: 'Cambia la temperatura y la concentración, y cuenta los choques.',
+  simulador: true,
   cursos: {
     3: [
       'Para que dos sustancias reaccionen, sus partículas tienen que chocar. Si hay más choques, la reacción va más deprisa.',

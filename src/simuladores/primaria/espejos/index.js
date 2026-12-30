@@ -5,6 +5,7 @@ export default {
   curso: '5.º y 6.º',
   pagina: () => import('./Espejos.vue'),
   texto: 'Gira espejos para llevar un rayo de luz hasta la diana y prueba lentes.',
+  simulador: true,
   dibujo: lamina('#0f172a', d => {
     d.linea(
       [

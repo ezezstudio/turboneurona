@@ -15,6 +15,7 @@ export default {
   titulo: 'Seguro, posible o imposible',
   curso: '1.º a 4.º',
   texto: 'Llena la bolsa de bolas y adivina qué va a salir.',
+  simulador: true,
   cursos: {
     1: ['Si en la bolsa solo hay bolas rojas, es seguro que sale roja. Si no hay ninguna, es imposible.'],
     2: ['Si hay de los dos colores, es posible que salga cualquiera. Sale más veces el color que más bolas tiene.'],

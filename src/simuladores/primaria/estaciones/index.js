@@ -6,4 +6,5 @@ export default {
   pagina: () => import('./Estaciones.vue'),
   dibujo,
   texto: 'Gira la Tierra para hacer de noche y llévala alrededor del Sol para descubrir por qué hay verano e invierno.',
+  simulador: true,
 };

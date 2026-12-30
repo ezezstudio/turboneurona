@@ -45,6 +45,7 @@ export default {
   titulo: 'Climas y vegetación de España',
   curso: '2.º',
   texto: 'Comenta climogramas reales, cambia la altitud y mira qué clima y qué plantas salen.',
+  simulador: true,
   cursos: {
     2: [
       'Comentar un climograma es responder a cinco preguntas: precipitación total, reparto en el año, temperatura media, amplitud térmica y meses secos. Con ellas deduces el clima, y después lo explicas con sus factores.',

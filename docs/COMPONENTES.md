@@ -2,7 +2,7 @@
 
 # Biblioteca de componentes
 
-Las piezas con las que se hacen los simuladores, con su código para copiar. Los pasos para crear uno están en [CONTRIBUTING.md](../CONTRIBUTING.md), y el aspecto que tiene que tener, en la [guía de estilo](../GUIA-DE-ESTILO.md).
+Las piezas con las que se hacen las actividades, con su código para copiar. Los pasos para crear una están en [CONTRIBUTING.md](../CONTRIBUTING.md), y el aspecto que tiene que tener, en la [guía de estilo](../GUIA-DE-ESTILO.md).
 
 Para tocarlas en vez de verlas, ejecuta `npm run dev` y abre `/docs/ejemplos/galeria.html`.
 
@@ -12,7 +12,7 @@ Para tocarlas en vez de verlas, ejecuta `npm run dev` y abre `/docs/ejemplos/gal
 
 ## Un `lab`
 
-Es la forma normal de hacer un simulador. `npm run nuevo` crea uno completo, con cada parte explicada.
+Es la forma normal de hacer una actividad. `npm run nuevo` crea una completa, con cada parte explicada.
 
 ```text
 Página de un simulador que se describe con datos. El objeto `lab` va en su index.js:

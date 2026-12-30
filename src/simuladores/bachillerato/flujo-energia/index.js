@@ -8,6 +8,7 @@ export default {
   titulo: 'El flujo de energía',
   curso: '1.º',
   texto: 'Reparte la energía entre los niveles de un ecosistema.',
+  simulador: true,
   cursos: {
     1: [
       'La energía entra en un ecosistema como luz. Los productores solo fijan en materia orgánica cerca del 1 % de la que reciben. Eso es la producción primaria bruta; si se resta lo que gastan al respirar, queda la neta.',

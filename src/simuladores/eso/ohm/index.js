@@ -12,6 +12,7 @@ export default {
   titulo: 'La ley de Ohm',
   curso: '3.º',
   texto: 'Cambia la pila y las resistencias y mide la corriente.',
+  simulador: true,
   cursos: {
     3: [
       'La pila empuja a los electrones: eso es el voltaje, en voltios. La corriente que pasa se llama intensidad, en amperios. La resistencia, en ohmios, es lo que cuesta pasar. La ley de Ohm las une: V = I·R.',

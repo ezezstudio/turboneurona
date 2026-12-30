@@ -91,7 +91,7 @@ function textoDe(pagina, web, enlace) {
       parrafo(`${materia.nombre}. ${ficha.curso} de ${nivelDe(pagina.nivel).nombre}.`) +
       explicaciones.join('') +
       `<h2>Misiones</h2>${lista(misiones[ficha.id].map(escapa))}` +
-      `<h2>Más ${web.nombresDe(pagina.materia).varios}</h2>${enlaces(parecidos)}`
+      `<h2>Más actividades</h2>${enlaces(parecidos)}`
     );
   }
   throw new Error(`No sé qué texto lleva una página de tipo ${pagina.tipo}`);
@@ -123,7 +123,7 @@ function datosDe(pagina, { sitio, nivelDe, canonicaDe, PAGINAS }) {
   const recurso = {
     ...comun,
     '@type': 'LearningResource',
-    learningResourceType: pagina.materia.actividades ? 'Actividad interactiva' : 'Simulador interactivo',
+    learningResourceType: pagina.ficha.simulador ? 'Simulador interactivo' : 'Actividad interactiva',
     educationalLevel: `${pagina.ficha.curso} de ${nivel}`,
     about: pagina.materia.nombre,
     isAccessibleForFree: true,

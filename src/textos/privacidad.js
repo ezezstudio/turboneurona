@@ -25,7 +25,7 @@ export const PRIVACIDAD = {
   apartados: [
     [
       'Es gratis',
-      'Todos los simuladores y actividades se pueden usar enteros, sin pagar y sin versiones de prueba. Tampoco se permite que otros los usen para hacer negocio.',
+      'Todas las actividades se pueden usar enteras, sin pagar y sin versiones de prueba. Tampoco se permite que otros las usen para hacer negocio.',
     ],
     ['No usamos cookies', 'Ninguna, ni nuestras ni de otras empresas. Por eso no aparece el aviso para aceptarlas.'],
     [

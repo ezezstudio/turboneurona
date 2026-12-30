@@ -31,6 +31,7 @@ export default {
   titulo: 'Interferencias: la doble rendija',
   curso: '2.º',
   texto: 'Cambia la luz y las rendijas y mide las franjas.',
+  simulador: true,
   cursos: {
     2: [
       'Al pasar por dos rendijas, la luz de una y otra se superponen. Donde llegan en fase, se suman; donde llegan en oposición, se anulan. Es una interferencia, y demuestra que la luz es una onda. Lo hizo Young en 1801.',

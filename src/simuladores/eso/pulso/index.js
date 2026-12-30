@@ -14,6 +14,7 @@ export default {
   titulo: 'Zonas de pulso',
   curso: '1.º a 4.º',
   texto: 'Entrena en la zona que toca según tu edad.',
+  simulador: true,
   cursos: {
     1: [
       'El corazón late más deprisa cuando haces ejercicio, porque los músculos necesitan más oxígeno. Puedes contar tu pulso en la muñeca durante 15 segundos y multiplicar por 4.',

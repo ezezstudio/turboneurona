@@ -20,7 +20,7 @@ try {
     .cabecera { padding: 30px 28px 0; border: 0; }
     .cabecera .marca { font-size: 2.8rem; color: var(--p-primary-color); }
     .inicio { padding-top: 0; }
-    .inicio h1, .limpia a, .cursos, .areas { display: none !important; }
+    .inicio h1, .limpia a, .cursos, .areas, .origen { display: none !important; }
     .limpia { font-size: 1.4rem; }
   </style>\`)`);
   await espera(1500); // que se dibujen las portadas

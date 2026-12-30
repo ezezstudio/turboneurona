@@ -20,6 +20,7 @@ export default {
   titulo: 'Inducción electromagnética',
   curso: '2.º',
   texto: 'Gira una espira y genera corriente alterna.',
+  simulador: true,
   cursos: {
     2: [
       'El flujo magnético a través de una espira es Φ = B·S·cos α. Si cambia, aparece una fuerza electromotriz: ε = −N·dΦ/dt. Es la ley de Faraday.',

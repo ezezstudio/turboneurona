@@ -5,6 +5,7 @@ export default {
   curso: '4.º y 5.º',
   pagina: () => import('./Adaptaciones.vue'),
   texto: 'Elige su piel, sus orejas y sus patas, y mira si sobrevive en el desierto o en el polo.',
+  simulador: true,
   dibujo: lamina('#f3d9a4', d => {
     d.caja(80, 0, 80, 90, '#cfe3f0');
     d.caja(0, 66, 80, 24, '#dcb067');

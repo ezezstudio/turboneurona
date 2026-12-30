@@ -1,6 +1,6 @@
 ## Qué cambia
 
-<!-- Una o dos frases. Si es un simulador, di el nivel, el curso y qué se aprende con él. -->
+<!-- Una o dos frases. Si es una actividad, di el nivel, el curso y qué se aprende con ella. -->
 
 ## Cómo se ve
 

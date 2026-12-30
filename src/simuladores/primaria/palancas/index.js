@@ -5,6 +5,7 @@ export default {
   curso: '5.º y 6.º',
   pagina: () => import('./Palancas.vue'),
   texto: 'Levanta una carga muy pesada con poca fuerza.',
+  simulador: true,
   dibujo: lamina('#eef3f8', d => {
     d.caja(0, 76, 160, 14, '#c8b08a');
     d.figura(

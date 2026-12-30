@@ -15,6 +15,7 @@ export default {
   titulo: 'Pilas y potenciales',
   curso: '2.º',
   texto: 'Combina dos electrodos y calcula el voltaje.',
+  simulador: true,
   cursos: {
     2: [
       'En una pila, una reacción de oxidación y reducción ocurre en dos sitios separados, y los electrones pasan de uno a otro por un cable: eso es la corriente.',

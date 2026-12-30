@@ -10,6 +10,7 @@ export default {
   titulo: 'Luz y claroscuro',
   curso: '1.º y 2.º',
   texto: 'Mueve la luz y mira cómo se modela el volumen.',
+  simulador: true,
   cursos: {
     1: [
       'El volumen se dibuja con luz y sombra. En una esfera se ven cinco zonas: el brillo, la luz, el medio tono, la sombra propia y, en su borde, un reflejo que viene del suelo. Fuera está la sombra proyectada.',

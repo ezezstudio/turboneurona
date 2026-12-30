@@ -1,6 +1,6 @@
 # Guía de estilo
 
-Para que cualquier página nueva parezca de la misma web. Los pasos para crear un simulador están en [CONTRIBUTING.md](CONTRIBUTING.md); aquí se explica cómo tiene que verse, comportarse y hablar.
+Para que cualquier página nueva parezca de la misma web. Los pasos para crear una actividad están en [CONTRIBUTING.md](CONTRIBUTING.md); aquí se explica cómo tiene que verse, comportarse y hablar.
 
 ## En pocas palabras
 
@@ -33,9 +33,9 @@ Por eso, en los textos no se dice «la primera pestaña» ni «a la derecha»: s
 
 El orden dentro de la escena es siempre el mismo: selector, si no cabe junto al título; dibujo; instrucción o mensaje; mandos. En un ordenador, el dibujo y los mandos principales deben caber sin bajar por la página.
 
-## Cómo se llega a un simulador
+## Cómo se llega a una actividad
 
-Se elige una sola cosa en cada pantalla: nivel, curso, asignatura y simulador. Cada elección tiene su dirección, y desde cualquiera se puede volver a la anterior. No se ponen filtros encima de una lista: si hace falta elegir algo más, es otra pantalla.
+Se elige una sola cosa en cada pantalla: nivel, curso, asignatura y actividad. Cada elección tiene su dirección, y desde cualquiera se puede volver a la anterior. No se ponen filtros encima de una lista: si hace falta elegir algo más, es otra pantalla.
 
 ## Tres niveles, una misma web
 
@@ -47,7 +47,7 @@ El aspecto y los botones son iguales en Primaria, ESO y Bachillerato. Lo que cam
 | ESO | Medir, cambiar una cosa cada vez y sacar la ley | Fórmulas sencillas, con unidades y gráficas |
 | Bachillerato | Usar el modelo completo y ver dónde falla | Ecuaciones, varias variables y datos reales |
 
-Un tema que se repite tiene un simulador distinto en cada nivel. No basta con cambiar la explicación.
+Un tema que se repite tiene una actividad distinta en cada nivel. No basta con cambiar la explicación.
 
 ## Qué pieza usar
 
@@ -164,7 +164,7 @@ Estas clases ya están en `src/estilo.css`. Úsalas antes de escribir estilos nu
 - Las palabras habituales en España: «zumo», «patata», «nevera», «móvil», «paro». Sin dobles como «patata o papa», y sin expresiones que solo se usen en una región. «Coger» se evita si otro verbo suena natural, porque en buena parte de América es malsonante: «elegir», «tomar», «usar». Al lector se le habla de tú, nunca de «vosotros».
 - Los ejemplos no dependen de una ciudad o de una región. Si algo vale solo para un país, como una ley o un impuesto, se dice cuál.
 - Una idea por frase. Una palabra nueva se explica la primera vez que sale.
-- «Simulador» es lo que simula algo: ciencias, matemáticas, tecnología y economía. En Lengua, Inglés, Historia, Geografía, Arte, Música, Filosofía y Valores se dice «actividad». Para hablar de todo, «simuladores y actividades». Lo decide `actividades: true` en el `catalogo.js` de cada nivel; en el código y en estas guías, «simulador» vale para los dos.
+- «Actividad» o «actividad interactiva» vale para cualquier página y para hablar de todas. «Simulador» es solo la que imita algo real, como un circuito, un ecosistema o un mercado: se cambia algo y un modelo responde. Construir una figura, calcular, clasificar u ordenar es una actividad. Lo decide `simulador: true` en la ficha de cada página; en las carpetas y en el código, `simulador` vale para todas.
 - La web se llama «Turboneurona», en una palabra. En el código se escribe `sitio.nombre`, de `sitio.config.js`.
 - Los títulos y botones llevan mayúscula solo al principio: «Efecto invernadero».
 - El error explica qué mirar: «No encaja. Vuelve a mirar las pistas», nunca «Incorrecto».
@@ -187,7 +187,7 @@ Estas clases ya están en `src/estilo.css`. Úsalas antes de escribir estilos nu
 
 ## Plantilla
 
-Un simulador hecho con datos se crea con `npm run nuevo -- <nivel>/<tema> "<materia>"`. Las plantillas, con cada parte explicada, están en `herramientas/plantillas/`: `lab.js` y `taller.js`. En `Laboratorio.vue` y `Taller.vue` está todo lo que admiten.
+Una actividad hecha con datos se crea con `npm run nuevo -- <nivel>/<tema> "<materia>"`. Las plantillas, con cada parte explicada, están en `herramientas/plantillas/`: `lab.js` y `taller.js`. En `Laboratorio.vue` y `Taller.vue` está todo lo que admiten.
 
 En un `lab`, `muestra` es el estado que se dibuja en la portada; si no queda claro en pequeño, añade `dibujo: lamina(…)`.
 
@@ -272,7 +272,7 @@ export default { titulo: 'El muelle', curso: '5.º y 6.º', pagina: () => import
 - [ ] Los botones se llaman como en la tabla, y solo el principal es azul.
 - [ ] Se ve bien a 1366 px y a 390 px de ancho, sin desplazarse hacia los lados.
 - [ ] Todas las misiones se pueden resolver y ninguna sale hecha al entrar.
-- [ ] El detalle es el de su nivel, y no repite el simulador de otro.
+- [ ] El detalle es el de su nivel, y no repite la actividad de otro.
 - [ ] Hay explicación para cada curso y los datos están comprobados.
 - [ ] `npm test` pasa sin fallos.
 - [ ] Puesta al lado de otras dos páginas, parece de la misma web.

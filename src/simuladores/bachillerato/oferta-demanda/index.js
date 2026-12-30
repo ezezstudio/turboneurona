@@ -19,6 +19,7 @@ export default {
   titulo: 'Oferta y demanda',
   curso: '1.º',
   texto: 'Mueve las curvas, pon impuestos y busca el equilibrio.',
+  simulador: true,
   cursos: {
     1: [
       'La demanda dice cuánto se quiere comprar a cada precio: si sube el precio, baja. La oferta, cuánto se quiere vender: si sube el precio, sube. Donde se cruzan está el equilibrio.',

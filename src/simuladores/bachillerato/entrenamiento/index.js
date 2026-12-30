@@ -7,6 +7,7 @@ export default {
   titulo: 'Planifica tu entrenamiento',
   curso: '1.º',
   texto: 'Reparte carga y descanso para llegar en forma.',
+  simulador: true,
   cursos: {
     1: [
       'Al entrenar, el cuerpo se cansa y baja su nivel. Al descansar, se recupera y sube un poco por encima de donde estaba: es la supercompensación. Si el siguiente entrenamiento llega en ese momento, mejoras.',

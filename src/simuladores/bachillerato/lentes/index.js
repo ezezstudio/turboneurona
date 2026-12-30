@@ -19,6 +19,7 @@ export default {
   titulo: 'Lentes delgadas',
   curso: '2.º',
   texto: 'Mueve el objeto y averigua dónde se forma la imagen.',
+  simulador: true,
   cursos: {
     2: [
       'Una lente convergente junta los rayos paralelos en su foco; una divergente los separa. La ecuación de las lentes delgadas es 1/s′ − 1/s = 1/f′, con distancias negativas a la izquierda de la lente (normas DIN).',

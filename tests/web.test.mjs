@@ -160,7 +160,7 @@ describe('direcciones', () => {
       await espera(1200);
       return n.js(`(window.anterior ? 'sigue en ' : 'carga ') + location.pathname + location.search`);
     };
-    /* Una elección en cada pantalla: curso, asignatura y simulador */
+    /* Una elección en cada pantalla: curso, asignatura y actividad */
     await llega('/eso/');
     assert.equal(await pulsa('main li a', '3.º'), 'sigue en /aula/eso/?curso=3');
     assert.equal(await pulsa('main li a', 'Física'), 'carga /aula/eso/fisica/?curso=3');
@@ -171,8 +171,8 @@ describe('direcciones', () => {
     await n.js('scrollTo(0, 300)');
     assert.equal(await pulsa('main li a', 'ley de Hooke'), 'carga /aula/eso/hooke/?curso=3');
     assert.equal(await pulsa('.cabecera .opciones button', '2.º'), 'sigue en /aula/eso/hooke/?curso=2');
-    /* «Ver todos» y el botón de atrás llevan a la portada con el curso elegido, y atrás, además, a la misma altura */
-    assert.equal(await pulsa('.cabecera a', 'Ver todos'), 'carga /aula/eso/fisica/?curso=3');
+    /* «Ver todas» y el botón de atrás llevan a la portada con el curso elegido, y atrás, además, a la misma altura */
+    assert.equal(await pulsa('.cabecera a', 'Ver todas'), 'carga /aula/eso/fisica/?curso=3');
     await n.js('history.go(-2)');
     await espera(1500);
     assert.equal(await n.js('location.pathname + location.search'), '/aula/eso/fisica/?curso=3');

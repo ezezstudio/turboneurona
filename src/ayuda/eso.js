@@ -3,7 +3,7 @@ import { numero } from '../motor/lienzo.js';
 
 export default {
   entrada:
-    'Cada simulador es un pequeño laboratorio: cambias una cosa, mides otra y buscas la ley que las une. En las actividades, como las de Lengua o Historia, ordenas, clasificas y decides. Aquí tienes cómo sacarle partido para entender un tema y para preparar un examen.',
+    'Muchas actividades son un pequeño laboratorio: cambias una cosa, mides otra y buscas la ley que las une. En otras, como las de Lengua o Historia, ordenas, clasificas y decides. Aquí tienes cómo sacarle partido para entender un tema y para preparar un examen.',
   prueba: {
     titulo: 'Pruébalo aquí',
     texto: 'Un circuito con una pila y una resistencia. Deja fija una de las dos cosas y cambia la otra.',
@@ -54,7 +54,7 @@ export default {
     ],
     [
       'Ponte a prueba con las misiones',
-      'Piden conseguir un resultado concreto. Intenta calcularlo antes con lápiz y papel, y usa el simulador para comprobarlo.',
+      'Piden conseguir un resultado concreto. Intenta calcularlo antes con lápiz y papel, y usa el dibujo para comprobarlo.',
     ],
   ],
   apartados: [
@@ -65,7 +65,7 @@ export default {
     ],
     [
       'Para preparar un examen',
-      'Lee la explicación de tu curso, ciérrala y explica el tema en voz alta mientras mueves el simulador. Donde te atasques, ahí tienes que repasar.',
+      'Lee la explicación de tu curso, ciérrala y explica el tema en voz alta mientras mueves el dibujo. Donde te atasques, ahí tienes que repasar.',
       'Los títulos que empiezan más abajo en «Explicación» amplían el tema. No siempre entran: pregunta en clase.',
     ],
     [

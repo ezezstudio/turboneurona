@@ -6,4 +6,5 @@ export default {
   pagina: () => import('./Agua.vue'),
   dibujo,
   texto: 'Cambia el sol, el viento y la temperatura, y sigue el viaje de una gota.',
+  simulador: true,
 };

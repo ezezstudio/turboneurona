@@ -5,6 +5,7 @@ export default {
   curso: '5.º',
   pagina: () => import('./Conductores.vue'),
   texto: 'Prueba materiales para cerrar un circuito y enciende la bombilla.',
+  simulador: true,
   dibujo: lamina('#1e293b', d => {
     d.linea(
       [

@@ -12,6 +12,7 @@ export default {
   titulo: 'La zona habitable',
   curso: '4.º',
   texto: 'Pon un planeta alrededor de una estrella y busca agua líquida.',
+  simulador: true,
   cursos: {
     4: [
       'La zona habitable es la franja alrededor de una estrella en la que un planeta podría tener agua líquida en su superficie. Demasiado cerca, el agua se evapora. Demasiado lejos, se congela.',

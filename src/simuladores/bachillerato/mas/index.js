@@ -21,6 +21,7 @@ export default {
   titulo: 'Movimiento armónico simple',
   curso: '2.º',
   texto: 'Suelta un muelle y sigue posición, velocidad y energía.',
+  simulador: true,
   cursos: {
     1: [
       'Un muelle estirado tira con una fuerza F = −k·x: proporcional a lo que se separa y siempre hacia el centro. El movimiento que sale es armónico simple: x = A·cos(ωt).',

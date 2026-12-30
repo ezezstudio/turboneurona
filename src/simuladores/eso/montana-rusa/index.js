@@ -29,6 +29,7 @@ export default {
   titulo: 'La montaña rusa',
   curso: '2.º a 4.º',
   texto: 'Suelta el vagón y sigue cómo cambia su energía.',
+  simulador: true,
   cursos: {
     2: [
       'La energía cambia de forma. Arriba, el vagón tiene energía potencial, por su altura. Al bajar, pasa a ser energía cinética, por su velocidad.',

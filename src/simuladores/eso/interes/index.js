@@ -5,6 +5,7 @@ export default {
   titulo: 'Interés simple y compuesto',
   curso: '3.º y 4.º',
   texto: 'Ahorra durante años y compara cuánto crece el dinero.',
+  simulador: true,
   cursos: {
     3: [
       'Si metes dinero en el banco, te paga un interés: un porcentaje cada año. En el interés simple siempre se calcula sobre lo que pusiste al principio.',

@@ -1,6 +1,6 @@
-/* Título, curso y texto de todos los simuladores, sin cargar los simuladores.
-   La web los importa de `virtual:fichas`: así las portadas, los buscadores y las rutas conocen los 348,
-   pero cada uno solo se descarga cuando se abre. Se leen del código de cada index.js, sin ejecutarlo. */
+/* Título, curso y texto de todas las actividades, sin cargarlas, y cuáles son simuladores.
+   La web los importa de `virtual:fichas`: así las portadas, los buscadores y las rutas las conocen todas,
+   pero cada una solo se descarga cuando se abre. Se leen del código de cada index.js, sin ejecutarlo. */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseAst } from 'vite';
@@ -18,10 +18,13 @@ function leeFicha(archivo) {
       throw new Error(`${archivo}: «${dato}» tiene que ser un texto entre comillas, sin variables`);
     datos[dato] = valor.value;
   }
+  const simulador = ficha.properties.find(p => p.key?.name === 'simulador')?.value;
+  if (simulador && simulador.value !== true) throw new Error(`${archivo}: «simulador» solo puede ser true, o no estar`);
+  if (simulador) datos.simulador = true;
   return datos;
 }
 
-/** { 'eso/hooke': { titulo, curso, texto }, … } */
+/** { 'eso/hooke': { titulo, curso, texto, simulador }, … } */
 export function leeFichas(raiz) {
   const fichas = {};
   for (const nivel of NIVELES)

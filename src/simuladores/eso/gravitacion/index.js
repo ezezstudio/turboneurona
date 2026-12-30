@@ -5,6 +5,7 @@ export default {
   titulo: 'Gravitación universal',
   curso: '3.º y 4.º',
   texto: 'Cambia masas y distancias, y mide con qué fuerza se atraen.',
+  simulador: true,
   cursos: {
     3: [
       'Todos los cuerpos con masa se atraen. La fuerza crece con las masas y disminuye mucho con la distancia. La Luna gira alrededor de la Tierra por esa atracción.',

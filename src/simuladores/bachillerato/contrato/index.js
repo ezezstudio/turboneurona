@@ -27,6 +27,7 @@ export default {
   titulo: '¿Cooperar o traicionar?',
   curso: '1.º',
   texto: 'Juega al dilema del prisionero y piensa en el contrato social.',
+  simulador: true,
   cursos: {
     1: [
       'Hobbes pensaba que, sin un poder que haga cumplir los acuerdos, viviríamos en una «guerra de todos contra todos». Por eso, cedemos libertad a un Estado fuerte a cambio de seguridad.',

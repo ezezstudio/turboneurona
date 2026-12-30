@@ -18,6 +18,7 @@ export default {
   titulo: 'Equilibrio químico',
   curso: '2.º',
   texto: 'Altera un equilibrio y mira hacia dónde se mueve.',
+  simulador: true,
   cursos: {
     2: [
       'En un equilibrio, las dos reacciones, la directa y la inversa, siguen ocurriendo a la misma velocidad. Las cantidades ya no cambian, pero nada se ha parado.',

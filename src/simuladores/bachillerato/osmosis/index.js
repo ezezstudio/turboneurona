@@ -5,6 +5,7 @@ export default {
   titulo: 'Ósmosis en la célula',
   curso: '2.º',
   texto: 'Mete una célula en agua más o menos salada.',
+  simulador: true,
   cursos: {
     2: [
       'La ósmosis es el paso de agua a través de una membrana semipermeable, de la disolución más diluida a la más concentrada. No gasta energía.',

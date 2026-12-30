@@ -31,6 +31,7 @@ export default {
   titulo: 'Las leyes de los gases',
   curso: '3.º y 4.º',
   texto: 'Aprieta el émbolo o calienta el gas, y sigue a sus partículas.',
+  simulador: true,
   cursos: {
     3: [
       'Un gas está hecho de partículas que se mueven sin parar. La presión son sus choques contra las paredes.',

@@ -7,6 +7,7 @@ export default {
   titulo: 'El crac de 1929',
   curso: '4.º',
   texto: 'Compra acciones a crédito y mira qué pasa cuando bajan.',
+  simulador: true,
   cursos: {
     4: [
       'En los años veinte, mucha gente en Estados Unidos compraba acciones con dinero prestado. Mientras subían, ganaba. Los precios se alejaron del valor real de las empresas: era una burbuja.',

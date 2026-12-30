@@ -19,6 +19,7 @@ export default {
   titulo: 'Calor y temperatura',
   curso: '5.º y 6.º',
   texto: 'Junta agua fría y caliente, y sigue al calor hasta que se iguala.',
+  simulador: true,
   cursos: {
     5: [
       'El calor pasa siempre de lo caliente a lo frío, hasta que los dos están a la misma temperatura.',

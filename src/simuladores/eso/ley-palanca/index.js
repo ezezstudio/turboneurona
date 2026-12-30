@@ -17,6 +17,7 @@ export default {
   titulo: 'La ley de la palanca',
   curso: '2.º',
   texto: 'Mueve el apoyo, la carga y tu fuerza, y calcula cuánta fuerza hace falta.',
+  simulador: true,
   cursos: {
     2: [
       'Una palanca es una barra que gira sobre un punto de apoyo. La fuerza que haces se llama potencia, P. La carga que quieres mover es la resistencia, R.',

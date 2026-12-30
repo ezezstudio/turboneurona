@@ -7,6 +7,7 @@ export default {
   titulo: 'Luces y sombras',
   curso: '1.º a 3.º',
   texto: 'Mueve el Sol y mira cómo crece y encoge la sombra.',
+  simulador: true,
   cursos: {
     1: ['Cuando algo tapa la luz, detrás sale una sombra. La sombra siempre está en el lado contrario al Sol.'],
     2: ['Por la mañana y por la tarde, el Sol está bajo y las sombras son largas. A mediodía está alto y son cortas.'],

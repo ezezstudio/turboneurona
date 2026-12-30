@@ -1,5 +1,5 @@
 /* Escribe SIMULADORES-POR-NIVEL.md: node herramientas/lista.mjs
-   Junta curriculo.txt (qué bloque del BOCM cubre cada simulador) con las fichas de src/simuladores. */
+   Junta curriculo.txt (qué bloque del BOCM cubre cada actividad) con las fichas de src/simuladores. */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { leeFichas } from './fichas.mjs';
@@ -19,18 +19,18 @@ const tabla = n => {
   const l = Object.entries(fichas)
     .filter(([k]) => k.startsWith(`${n}/`))
     .sort((a, b) => a[1].curso.localeCompare(b[1].curso, 'es') || a[1].titulo.localeCompare(b[1].titulo, 'es'));
-  return `### Los ${l.length} simuladores de ${NOMBRE[n]}\n\n| Curso | Simulador | Qué se hace |\n| --- | --- | --- |\n${l.map(([, f]) => `| ${f.curso} | **${f.titulo}** | ${f.texto} |`).join('\n')}\n\n`;
+  return `### Las ${l.length} actividades de ${NOMBRE[n]}\n\n| Curso | Actividad | Qué se hace |\n| --- | --- | --- |\n${l.map(([, f]) => `| ${f.curso} | **${f.titulo}** | ${f.texto} |`).join('\n')}\n\n`;
 };
 for (const l of lee('herramientas/curriculo.txt').split('\n').filter(Boolean)) {
   if (l.startsWith('# ')) {
     cierra();
     nivel = l.slice(2).trim();
-    s += `## ${NOMBRE[nivel]}\n\n${tabla(nivel)}### Qué cubre cada uno, por materias\n\n`;
+    s += `## ${NOMBRE[nivel]}\n\n${tabla(nivel)}### Qué cubre cada una, por materias\n\n`;
     continue;
   }
   if (l.startsWith('## ')) {
     cierra();
-    s += `#### ${l.slice(3)}\n\n| Curso | Bloque del currículo | Simuladores |\n| --- | --- | --- |\n`;
+    s += `#### ${l.slice(3)}\n\n| Curso | Bloque del currículo | Actividades |\n| --- | --- | --- |\n`;
     filas = true;
     continue;
   }
@@ -52,11 +52,11 @@ if (sueltos.length) console.warn('Sin bloque:', sueltos.join(' '));
 const cuenta = n => Object.keys(fichas).filter(k => k.startsWith(`${n}/`)).length;
 writeFileSync(
   new URL('SIMULADORES-POR-NIVEL.md', raiz),
-  `# Simuladores por nivel
+  `# Actividades por nivel
 
-Qué simuladores y actividades de Turboneurona hacen falta para recorrer un temario completo, de 1.º de Primaria a 2.º de Bachillerato, y qué parte cubre cada uno. La base es el currículo oficial de la Comunidad de Madrid (España), pero todo está pensado para cualquier país de habla hispana.
+Qué actividades de Turboneurona hacen falta para recorrer un temario completo, de 1.º de Primaria a 2.º de Bachillerato, y qué parte cubre cada una. La base es el currículo oficial de la Comunidad de Madrid (España), pero todo está pensado para cualquier país de habla hispana.
 
-| Nivel | Cursos | Simuladores |
+| Nivel | Cursos | Actividades |
 | --- | --- | --- |
 ${Object.entries(NOMBRE)
   .map(
@@ -79,14 +79,14 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 ## Cómo leerlo
 
-- Cada nivel tiene primero la lista de simuladores y después una tabla por materia, con los bloques del decreto.
-- Un tema puede repetirse en varios niveles, pero nunca es el mismo simulador: en Primaria se ve, en ESO se mide y en Bachillerato se calcula con el modelo completo. Por ejemplo, el átomo se construye en ESO y emite espectros en Bachillerato.
-- Un simulador puede servir para más de un bloque o de una materia.
+- Cada nivel tiene primero la lista de actividades y después una tabla por materia, con los bloques del decreto.
+- Un tema puede repetirse en varios niveles, pero nunca es la misma actividad: en Primaria se ve, en ESO se mide y en Bachillerato se calcula con el modelo completo. Por ejemplo, el átomo se construye en ESO y emite espectros en Bachillerato.
+- Una actividad puede servir para más de un bloque o de una materia.
 - «Cubrir» un bloque quiere decir que su idea central se puede practicar aquí. No sustituye a las clases, a los libros ni a los ejercicios.
-- Donde no hay simulador, se dice por qué. Suele ser porque hay que hablar, leer, moverse o usar las manos.
+- Donde no hay actividad, se dice por qué. Suele ser porque hay que hablar, leer, moverse o usar las manos.
 - La Religión no está: su currículo no lo fijan estos decretos.
 
 ${s.trim()}
 `,
 );
-console.log(Object.keys(fichas).length, 'simuladores');
+console.log(Object.keys(fichas).length, 'actividades');

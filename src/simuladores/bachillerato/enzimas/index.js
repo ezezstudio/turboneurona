@@ -5,6 +5,7 @@ export default {
   titulo: 'Enzimas en acción',
   curso: '2.º',
   texto: 'Cambia sustrato, temperatura y pH y mide la velocidad.',
+  simulador: true,
   cursos: {
     2: [
       'Una enzima es un catalizador biológico, casi siempre una proteína. Su centro activo encaja con el sustrato y baja la energía de activación. Es específica: cada una hace su trabajo.',

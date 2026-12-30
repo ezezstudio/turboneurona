@@ -5,6 +5,7 @@ export default {
   curso: '5.º',
   pagina: () => import('./Medieval.vue'),
   texto: 'Decide qué se siembra cada año y reparte la cosecha.',
+  simulador: true,
   dibujo: lamina('#dbeafe', d => {
     d.caja(0, 58, 160, 32, '#a3c078');
     d.caja(100, 22, 44, 38, '#cbd5e1', { trazo: '#475569' });

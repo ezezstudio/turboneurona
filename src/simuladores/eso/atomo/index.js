@@ -80,6 +80,7 @@ export default {
   titulo: 'Construye un átomo',
   curso: '2.º y 3.º',
   texto: 'Añade protones, neutrones y electrones y mira qué has creado.',
+  simulador: true,
   cursos: {
     2: [
       'Un átomo tiene un núcleo con protones, de carga positiva, y neutrones, sin carga. Alrededor están los electrones, con carga negativa.',

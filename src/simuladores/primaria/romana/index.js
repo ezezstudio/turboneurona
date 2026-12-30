@@ -5,6 +5,7 @@ export default {
   curso: '5.º',
   pagina: () => import('./Romana.vue'),
   texto: 'Coloca el foro, las termas y las casas, y trae el agua.',
+  simulador: true,
   dibujo: lamina('#dbeafe', d => {
     d.caja(0, 74, 160, 16, '#a3b18a');
     for (let i = 0; i < 5; i++) {

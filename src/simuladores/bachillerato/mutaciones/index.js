@@ -40,6 +40,7 @@ export default {
   titulo: 'Mutaciones',
   curso: '2.º',
   texto: 'Cambia, quita o añade bases y lee la proteína que sale.',
+  simulador: true,
   cursos: {
     2: [
       'El ARN mensajero se lee de tres en tres bases. Cada triplete, o codón, corresponde a un aminoácido. Como hay 64 codones y 20 aminoácidos, varios significan lo mismo: el código está degenerado.',

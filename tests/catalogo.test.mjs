@@ -1,4 +1,4 @@
-/* Que no falte ni sobre ningún simulador en los catálogos, en las rutas ni en el documento del currículo. */
+/* Que no falte ni sobre ninguna actividad en los catálogos, en las rutas ni en el documento del currículo. */
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -42,6 +42,19 @@ for (const nivel of NIVELES) {
     }
   });
 }
+test('solo se llaman simuladores las páginas que lo son', async () => {
+  const { PAGINAS } = await carga('/src/paginas.js');
+  for (const nivel of NIVELES)
+    for (const { id, carga: ficha } of fichasDe(nivel, carga)) {
+      const { simulador, taller } = await ficha();
+      const { titulo, descripcion } = PAGINAS.find(p => p.ficha?.id === id);
+      assert.ok(!(simulador && taller), `${id}: un taller no es un simulador`);
+      assert.equal(/: simulador de /.test(titulo), !!simulador, `${id}: ${titulo}`);
+      assert.equal(/ Simulador interactivo /.test(descripcion), !!simulador, `${id}: ${descripcion}`);
+    }
+  for (const p of PAGINAS)
+    if (!p.ficha) assert.doesNotMatch(p.titulo + p.descripcion, /simulador/i, `${p.ruta}: se habla de todas`);
+});
 test('el documento por niveles está al día', async () => {
   const doc = lee('SIMULADORES-POR-NIVEL.md');
   for (const nivel of NIVELES)
@@ -95,7 +108,7 @@ test('las imágenes de las portadas se dibujan', async () => {
   assert.deepEqual(mal, []);
 });
 
-test('cada curso se presenta con un simulador suyo', async () => {
+test('cada curso se presenta con una actividad suya', async () => {
   const { NIVELES } = await carga('/src/simuladores/niveles.js');
   const { simuladoresDe } = await carga('/src/simuladores/catalogo.js');
   const { cursosDe } = await carga('/src/motor/curso.js');

@@ -28,6 +28,7 @@ export default {
   titulo: 'Valoraciones y pH',
   curso: '2.º',
   texto: 'Añade base gota a gota hasta el punto de equivalencia.',
+  simulador: true,
   cursos: {
     2: [
       'El pH mide la acidez: pH = −log [H₃O⁺]. Un ácido fuerte, como el HCl, se disocia entero. Uno débil, solo en parte, según su constante Kₐ.',

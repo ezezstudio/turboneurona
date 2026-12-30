@@ -2,12 +2,12 @@
 import sitio from '../../sitio.config.js';
 
 export const COLABORAR = {
-  entrada: `${sitio.nombre} es una web gratuita y su código está a la vista. Si programas, tus contribuciones son bienvenidas: un simulador o una actividad nueva, una mejora en algo que ya existe o un error corregido.`,
+  entrada: `${sitio.nombre} nació en casa, para que nuestros hijos estudiaran. La vamos ampliando según lo que necesitan, y tu ayuda hace que sirva a más gente. Es una web gratuita y su código está a la vista. Si programas, tus contribuciones son bienvenidas: una actividad nueva, una mejora en algo que ya existe o un error corregido.`,
   apartados: [
     [
       'En qué puedes ayudar',
-      'Crear un simulador o una actividad. Hay temas que faltan y otros que se podrían contar mejor. Si das clase y programas, seguro que ya tienes una idea en la cabeza.',
-      'Mejorar los que hay: un dibujo más claro, una misión más interesante, una explicación que se entienda a la primera.',
+      'Crear una actividad. Hay temas que faltan y otros que se podrían contar mejor. Si das clase y programas, seguro que ya tienes una idea en la cabeza.',
+      'Mejorar las que hay: un dibujo más claro, una misión más interesante, una explicación que se entienda a la primera.',
       'Hacer que funcione para más gente: con teclado, con lector de pantalla, en móviles antiguos o con mala conexión.',
       'Corregir errores. Un dato equivocado en una web para aprender es un fallo serio, y se agradece mucho que alguien lo avise.',
     ],

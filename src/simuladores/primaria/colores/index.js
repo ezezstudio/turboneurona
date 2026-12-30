@@ -5,6 +5,7 @@ export default {
   curso: '4.º a 6.º',
   pagina: () => import('./Colores.vue'),
   texto: 'Mezcla luces y mezcla pinturas. No sale lo mismo.',
+  simulador: true,
   dibujo: lamina('#111827', d => {
     d.ctx.globalCompositeOperation = 'screen';
     d.circulo(80, 32, 25, '#ff0000');

@@ -70,6 +70,7 @@ export default {
   titulo: 'El viaje de 1492',
   curso: '5.º y 6.º',
   texto: 'Busca el viento que cruza el Atlántico, y otro que te traiga de vuelta.',
+  simulador: true,
   cursos: {
     5: [
       'Cristóbal Colón quería llegar a Asia navegando hacia el oeste. Salió de Palos el 3 de agosto de 1492 con tres barcos, paró en las islas Canarias y el 12 de octubre llegó a una isla de América.',

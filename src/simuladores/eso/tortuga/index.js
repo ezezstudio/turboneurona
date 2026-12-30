@@ -26,6 +26,7 @@ export default {
   titulo: 'Programar con bucles',
   curso: '1.º a 3.º',
   texto: 'Dibuja figuras con repeticiones y ángulos.',
+  simulador: true,
   cursos: {
     1: [
       'Un bucle repite unas instrucciones. «Repite 4 veces: avanza y gira 90 grados» dibuja un cuadrado con dos órdenes en vez de ocho.',

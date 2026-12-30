@@ -11,6 +11,7 @@ export default {
   titulo: 'En qué trabaja un país',
   curso: '3.º',
   texto: 'Cambia la tecnología y mira pasar el empleo de un sector a otro.',
+  simulador: true,
   cursos: {
     3: [
       'El sector primario saca productos de la naturaleza: agricultura, ganadería, pesca y minería, según el criterio. El secundario los transforma: industria, energía y construcción. El terciario da servicios: comercio, transporte, sanidad, turismo…',

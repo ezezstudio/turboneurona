@@ -15,6 +15,7 @@ export default {
   titulo: 'El péndulo: haz tu experimento',
   curso: '2.º y 3.º',
   texto: 'Cambia una sola variable cada vez y descubre de cuál depende.',
+  simulador: true,
   cursos: {
     2: [
       'Una hipótesis es una idea que se puede comprobar. Para comprobarla, cambia una sola cosa cada vez y deja las demás igual.',

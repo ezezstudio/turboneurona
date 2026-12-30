@@ -20,6 +20,7 @@ export default {
   titulo: 'El régimen de los ríos',
   curso: '2.º',
   texto: 'Combina lluvia y nieve y dibuja el caudal de un año.',
+  simulador: true,
   cursos: {
     2: [
       'El régimen de un río es cómo cambia su caudal a lo largo del año. Depende de la lluvia, de la nieve, del calor que evapora el agua y del suelo.',

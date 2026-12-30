@@ -5,6 +5,7 @@ export default {
   curso: '5.º',
   pagina: () => import('./Rio.vue'),
   texto: 'Cambia la pendiente y el agua del río, y mira cómo talla el paisaje.',
+  simulador: true,
   dibujo: lamina('#c5e4f6', d => {
     d.figura(
       [

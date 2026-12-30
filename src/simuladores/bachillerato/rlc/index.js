@@ -17,6 +17,7 @@ export default {
   titulo: 'Circuitos de corriente alterna',
   curso: '2.º',
   texto: 'Ajusta la frecuencia hasta la resonancia.',
+  simulador: true,
   cursos: {
     2: [
       'En corriente alterna, la tensión sube y baja como un seno. Una resistencia no la retrasa. Una bobina retrasa la corriente 90°, y un condensador la adelanta 90°.',

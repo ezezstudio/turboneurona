@@ -27,6 +27,7 @@ export default {
   titulo: 'La casa bioclimática',
   curso: '4.º',
   texto: 'Orienta ventanas, aleros y aislamiento para gastar menos.',
+  simulador: true,
   cursos: {
     4: [
       'Una casa bioclimática aprovecha el Sol y el aire para gastar poca energía. En España, las ventanas grandes van al sur: en invierno el Sol está bajo y entra; en verano está alto y un alero lo tapa.',

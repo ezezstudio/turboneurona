@@ -17,6 +17,7 @@ export default {
   titulo: 'Masa, volumen y densidad',
   curso: '2.º',
   texto: 'Mide, calcula la densidad y adivina el material.',
+  simulador: true,
   cursos: {
     2: [
       'La masa es la cantidad de materia y se mide en gramos o kilos. El volumen es el espacio que ocupa. La densidad dice cuánta masa hay en cada centímetro cúbico: d = m : V.',

@@ -10,6 +10,7 @@ export default {
   titulo: 'La respuesta inmunitaria',
   curso: '2.º',
   texto: 'Vacuna, espera y compara la primera respuesta con la segunda.',
+  simulador: true,
   cursos: {
     2: [
       'La inmunidad innata es la primera barrera: piel, mucosas, inflamación y fagocitos. Es rápida y actúa igual contra todo. La adaptativa tarda más, pero es específica y tiene memoria.',

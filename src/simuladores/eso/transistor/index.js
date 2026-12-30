@@ -17,6 +17,7 @@ export default {
   titulo: 'Una luz que se enciende sola',
   curso: '3.º y 4.º',
   texto: 'Ajusta un sensor de luz y un transistor.',
+  simulador: true,
   cursos: {
     3: [
       'Una LDR es una resistencia que cambia con la luz: a oscuras tiene mucha y con luz, poca. Con otra resistencia forma un divisor de tensión.',

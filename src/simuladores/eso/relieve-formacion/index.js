@@ -28,6 +28,7 @@ export default {
   titulo: 'Cómo se forma el relieve',
   curso: '1.º',
   texto: 'Levanta una cordillera desde dentro y desgástala desde fuera, millón a millón de años.',
+  simulador: true,
   cursos: {
     1: [
       'El relieve es el resultado de una lucha. Las fuerzas internas levantan el terreno: las placas chocan, pliegan las rocas y forman volcanes. Las fuerzas externas lo desgastan: agua, hielo, viento y cambios de temperatura.',

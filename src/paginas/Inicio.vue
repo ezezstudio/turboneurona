@@ -1,7 +1,7 @@
 <script setup>
 /* Primera página: se elige nivel y, si se quiere, curso. */
 import { NIVELES } from '../simuladores/niveles.js';
-import { CATALOGO, SIMULADORES, nombresDe, simuladoresDe } from '../simuladores/catalogo.js';
+import { CATALOGO, SIMULADORES, simuladoresDe } from '../simuladores/catalogo.js';
 import { direccion } from '../paginas.js';
 import { plural } from '../motor/usos.js';
 import Portadilla from '../componentes/Portadilla.vue';
@@ -11,7 +11,6 @@ const MUESTRA = {
   eso: 'eso/montana-rusa',
   bachillerato: 'bachillerato/doble-rendija',
 };
-const { uno, varios } = nombresDe();
 const niveles = NIVELES.map(n => {
   const l = simuladoresDe(n.id);
   return {
@@ -29,7 +28,7 @@ const niveles = NIVELES.map(n => {
     <div class="lema">
       <p>Monta circuitos, mueve la Luna o suelta una montaña rusa y descubre el porqué.</p>
       <p>
-        {{ SIMULADORES.length }} simuladores y actividades de todas las asignaturas, con retos y explicaciones para cada
+        {{ SIMULADORES.length }} actividades interactivas de todas las asignaturas, con retos y explicaciones para cada
         curso.
       </p>
     </div>
@@ -40,7 +39,7 @@ const niveles = NIVELES.map(n => {
           <h2>{{ n.nombre }}</h2></router-link
         >
         <p class="edad">
-          {{ n.edad }}<span>. {{ plural(n.total, uno, varios) }}.</span>
+          {{ n.edad }}<span>. {{ plural(n.total, 'actividad', 'actividades') }}.</span>
         </p>
         <p class="resumen">{{ n.texto }}</p>
         <div class="cursos" role="group" :aria-label="`Cursos de ${n.nombre}`">
@@ -55,6 +54,13 @@ const niveles = NIVELES.map(n => {
         <p class="areas">{{ n.areas }}</p>
       </li>
     </ul>
+    <section class="origen">
+      <h2>Una web hecha para nuestros hijos</h2>
+      <p>
+        La hicimos para que nuestros hijos estudiaran, y la siguen usando. Va creciendo con lo que necesitan en clase.
+        Si a ti también te sirve, es tuya: gratis y sin anuncios.
+      </p>
+    </section>
   </main>
 </template>
 
@@ -126,6 +132,16 @@ p {
 .areas {
   font-size: 0.95rem;
 }
+.origen {
+  max-width: 760px;
+  margin-top: 44px;
+  padding-top: 20px;
+  border-top: 1px solid var(--p-surface-200);
+}
+.origen h2 {
+  margin: 0 0 4px;
+  font-size: 1.15rem;
+}
 /* En el móvil caben los tres niveles: el dibujo, pequeño, y a su lado el nombre */
 @media (max-width: 640px) {
   .inicio {
@@ -179,6 +195,13 @@ p {
   .cursos a {
     flex: 1;
     min-width: 44px;
+  }
+  .origen {
+    margin-top: 10px;
+    padding-top: 18px;
+  }
+  .origen h2 {
+    font-size: 1.1rem;
   }
 }
 </style>

@@ -19,6 +19,7 @@ export default {
   titulo: 'La fuerza de Lorentz',
   curso: '2.º',
   texto: 'Curva la trayectoria de una partícula con un campo magnético.',
+  simulador: true,
   cursos: {
     2: [
       'Un campo magnético empuja a las cargas que se mueven: F = q·v × B. La fuerza es perpendicular a la velocidad y al campo, así que no hace trabajo: cambia la dirección, no la rapidez.',

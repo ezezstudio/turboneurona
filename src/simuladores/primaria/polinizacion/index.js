@@ -5,6 +5,7 @@ export default {
   curso: '4.º y 5.º',
   pagina: () => import('./Polinizacion.vue'),
   texto: 'Lleva la abeja de flor en flor y consigue que salgan frutos.',
+  simulador: true,
   dibujo: lamina('#d3ecf8', d => {
     d.caja(0, 72, 160, 18, '#6ba368');
     for (const [x, k] of [

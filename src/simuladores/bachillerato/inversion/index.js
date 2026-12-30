@@ -11,6 +11,7 @@ export default {
   titulo: '¿Merece la pena invertir?',
   curso: '2.º',
   texto: 'Calcula el VAN y la TIR de un proyecto.',
+  simulador: true,
   cursos: {
     2: [
       'Mil euros hoy valen más que mil euros dentro de cinco años, porque los de hoy se pueden invertir. Para comparar, se actualizan: V₀ = Vₙ : (1 + k)ⁿ.',

@@ -7,6 +7,7 @@ export default {
   titulo: 'La transición demográfica',
   curso: '2.º',
   texto: 'Cambia la natalidad y la mortalidad y mira crecer la población.',
+  simulador: true,
   cursos: {
     2: [
       'La natalidad es cuántos niños nacen cada año por cada mil habitantes. La mortalidad, cuántas personas mueren. La diferencia es el crecimiento natural.',

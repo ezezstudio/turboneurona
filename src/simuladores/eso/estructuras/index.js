@@ -11,6 +11,7 @@ export default {
   titulo: 'El puente que aguanta',
   curso: '2.º',
   texto: 'Cambia la viga y la carga y mira dónde se dobla.',
+  simulador: true,
   cursos: {
     2: [
       'Las estructuras aguantan esfuerzos: tracción (estirar), compresión (aplastar), flexión (doblar), torsión (retorcer) y cortadura.',

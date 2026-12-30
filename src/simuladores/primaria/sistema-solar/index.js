@@ -6,4 +6,5 @@ export default {
   pagina: () => import('./SistemaSolar.vue'),
   dibujo,
   texto: 'Mira cómo los planetas dan vueltas al Sol, compara sus tamaños y descubre cuántos años tendrías en cada uno.',
+  simulador: true,
 };

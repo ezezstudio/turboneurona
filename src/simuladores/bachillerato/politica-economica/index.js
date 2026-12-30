@@ -5,6 +5,7 @@ export default {
   titulo: 'Política económica',
   curso: '1.º',
   texto: 'Sube y baja tipos, gasto e impuestos ante una crisis.',
+  simulador: true,
   cursos: {
     1: [
       'El Estado puede influir en la economía. La política fiscal usa el gasto público y los impuestos, y la decide el Gobierno. La monetaria usa los tipos de interés y la cantidad de dinero: en la zona euro, la decide el Banco Central Europeo.',

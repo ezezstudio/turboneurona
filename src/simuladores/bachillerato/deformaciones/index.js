@@ -5,6 +5,7 @@ export default {
   titulo: 'Pliegues y fallas',
   curso: '2.º',
   texto: 'Empuja y estira las rocas y ponles nombre a lo que sale.',
+  simulador: true,
   cursos: {
     2: [
       'Las rocas se deforman según el esfuerzo y las condiciones. Cerca de la superficie, frías, son frágiles y se rompen. A más profundidad, con más temperatura y presión, son dúctiles y se pliegan.',

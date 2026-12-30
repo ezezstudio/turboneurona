@@ -25,6 +25,7 @@ export default {
   titulo: 'El circuito del dinero',
   curso: '4.º',
   texto: 'Mueve el dinero entre familias, empresas, Estado y bancos, y mira si la economía crece.',
+  simulador: true,
   cursos: {
     4: [
       'En la economía hay tres agentes. Las familias trabajan y consumen. Las empresas producen y pagan salarios. El Estado cobra impuestos, da servicios y ayuda a quien lo necesita.',

@@ -17,6 +17,7 @@ export default {
   titulo: 'Gráficas de movimiento',
   curso: '2.º a 4.º',
   texto: 'Conduce un coche y mira cómo se dibujan sus gráficas.',
+  simulador: true,
   cursos: {
     2: [
       'La velocidad dice cuántos metros se recorren en cada segundo. En la gráfica de posición, una línea más inclinada es una velocidad mayor. Una línea horizontal es estar quieto.',

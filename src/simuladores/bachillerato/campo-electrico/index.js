@@ -33,6 +33,7 @@ export default {
   titulo: 'Campo y potencial eléctrico',
   curso: '2.º',
   texto: 'Coloca cargas y recorre el campo que crean.',
+  simulador: true,
   cursos: {
     2: [
       'Una carga crea un campo eléctrico a su alrededor: E = K·|q| : r². Sale de las positivas y entra en las negativas. Con varias cargas, los campos se suman como vectores: es el principio de superposición.',

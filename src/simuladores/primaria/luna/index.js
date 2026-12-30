@@ -6,4 +6,5 @@ export default {
   pagina: () => import('./Luna.vue'),
   dibujo,
   texto: 'Mueve la Luna alrededor de la Tierra y mira qué parte iluminada se ve desde casa.',
+  simulador: true,
 };

@@ -6,4 +6,5 @@ export default {
   pagina: () => import('./Circuitos.vue'),
   dibujo,
   texto: 'Une pilas, bombillas e interruptores, en serie y en paralelo.',
+  simulador: true,
 };

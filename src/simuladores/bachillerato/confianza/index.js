@@ -16,6 +16,7 @@ export default {
   titulo: 'Intervalos de confianza',
   curso: '2.º',
   texto: 'Saca muestras y cuenta cuántas veces aciertan con la media.',
+  simulador: true,
   cursos: {
     2: [
       'Casi nunca se puede preguntar a toda la población. Se toma una muestra y se calcula su media, que no será exactamente la de la población. Por eso se da un intervalo: x̄ ± z·σ/√n.',

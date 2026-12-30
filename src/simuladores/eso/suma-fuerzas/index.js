@@ -20,6 +20,7 @@ export default {
   titulo: 'Suma de fuerzas',
   curso: '4.º',
   texto: 'Mueve dos fuerzas y encuentra la que hace lo mismo que las dos.',
+  simulador: true,
   cursos: {
     4: [
       'Una fuerza es un vector: tiene módulo, dirección y sentido. Para sumar dos fuerzas se dibuja un paralelogramo; su diagonal es la resultante, la fuerza que hace lo mismo que las dos.',

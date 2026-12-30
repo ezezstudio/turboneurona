@@ -7,6 +7,8 @@ export default {
   titulo: '__TITULO__',
   curso: '__CURSO__',
   texto: 'Una frase que diga qué se hace.',
+  /* Solo si imita algo real y responde a lo que se cambia. Si no, quita esta línea: se llamará «actividad» */
+  simulador: true,
   /* La explicación de cada curso. Los detalles de `masN` salen desde el curso N */
   cursos: {
     __CURSOS__,

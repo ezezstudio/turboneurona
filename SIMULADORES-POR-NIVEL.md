@@ -1,8 +1,8 @@
-# Simuladores por nivel
+# Actividades por nivel
 
-Qué simuladores y actividades de Turboneurona hacen falta para recorrer un temario completo, de 1.º de Primaria a 2.º de Bachillerato, y qué parte cubre cada uno. La base es el currículo oficial de la Comunidad de Madrid (España), pero todo está pensado para cualquier país de habla hispana.
+Qué actividades de Turboneurona hacen falta para recorrer un temario completo, de 1.º de Primaria a 2.º de Bachillerato, y qué parte cubre cada una. La base es el currículo oficial de la Comunidad de Madrid (España), pero todo está pensado para cualquier país de habla hispana.
 
-| Nivel | Cursos | Simuladores |
+| Nivel | Cursos | Actividades |
 | --- | --- | --- |
 | Primaria | 1.º a 6.º | 147 |
 | ESO | 1.º a 4.º | 138 |
@@ -22,18 +22,18 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 ## Cómo leerlo
 
-- Cada nivel tiene primero la lista de simuladores y después una tabla por materia, con los bloques del decreto.
-- Un tema puede repetirse en varios niveles, pero nunca es el mismo simulador: en Primaria se ve, en ESO se mide y en Bachillerato se calcula con el modelo completo. Por ejemplo, el átomo se construye en ESO y emite espectros en Bachillerato.
-- Un simulador puede servir para más de un bloque o de una materia.
+- Cada nivel tiene primero la lista de actividades y después una tabla por materia, con los bloques del decreto.
+- Un tema puede repetirse en varios niveles, pero nunca es la misma actividad: en Primaria se ve, en ESO se mide y en Bachillerato se calcula con el modelo completo. Por ejemplo, el átomo se construye en ESO y emite espectros en Bachillerato.
+- Una actividad puede servir para más de un bloque o de una materia.
 - «Cubrir» un bloque quiere decir que su idea central se puede practicar aquí. No sustituye a las clases, a los libros ni a los ejercicios.
-- Donde no hay simulador, se dice por qué. Suele ser porque hay que hablar, leer, moverse o usar las manos.
+- Donde no hay actividad, se dice por qué. Suele ser porque hay que hablar, leer, moverse o usar las manos.
 - La Religión no está: su currículo no lo fijan estos decretos.
 
 ## Primaria
 
-### Los 147 simuladores de Primaria
+### Las 147 actividades de Primaria
 
-| Curso | Simulador | Qué se hace |
+| Curso | Actividad | Qué se hace |
 | --- | --- | --- |
 | 1.º a 3.º | **¿De qué está hecho?** | Elige el material que mejor sirve para cada objeto. |
 | 1.º a 3.º | **¿En qué trabaja?** | Descubre qué hace cada persona y cuántas hacen falta para tener una barra de pan. |
@@ -183,11 +183,11 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 | 6.º | **Taller de perspectiva** | Mueve el punto de fuga y mira cómo cambia la calle. |
 | 6.º | **Volumen con cubitos** | Llena cajas con cubitos y descubre una forma rápida de contarlos. |
 
-### Qué cubre cada uno, por materias
+### Qué cubre cada una, por materias
 
 #### Ciencias de la Naturaleza
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º y 2.º | A. Cultura científica: la vida, el cuerpo, la materia y las fuerzas | Grupos de animales; Las partes de una planta; Mi cuerpo por fuera y por dentro; Un día con energía; ¿De qué está hecho?; Luces y sombras; De bebé a adulto |
 | 1.º y 2.º | B. Tecnología y digitalización | El plano del barrio; Robot programable. *«robot» está pensado para 4.º a 6.º, pero sus primeros retos sirven aquí.* |
@@ -198,7 +198,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Ciencias Sociales
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º y 2.º | A. Sociedades y territorios: el entorno, el tiempo y las normas | El plano del barrio; Por la calle con cuidado; Días, meses y estaciones; ¿Qué pasó primero?; Luces y sombras; ¿En qué trabaja?; Crea tu paisaje; Jugar y llevarse bien |
 | 3.º y 4.º | A. Sociedades y territorios: la Tierra, el tiempo atmosférico, el territorio y el pasado | Montañas, ríos y ciudades; El sistema solar; La Tierra y las estaciones; Fases de la Luna y eclipses; El ciclo del agua; Estación meteorológica; Laboratorio de rocas y minerales; Mapa de España y Europa; Del campo a la mesa; Línea del tiempo; Excavación arqueológica; Por la calle con cuidado; ¿En qué trabaja?; Crea tu paisaje |
@@ -206,7 +206,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Matemáticas
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º y 2.º | A. Números y operaciones | Unidades, decenas y centenas; Saltos en la recta; Las tablas de multiplicar; Monedas y billetes |
 | 1.º y 2.º | B. Medida | Medir con la regla; ¿Qué hora es?; Monedas y billetes; Días, meses y estaciones |
@@ -223,21 +223,21 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 | 5.º y 6.º | C. Geometría | Cuerpos geométricos; Volumen con cubitos; El número pi; Simetrías, giros y mosaicos; Batalla de coordenadas; Escalas y planos |
 | 5.º y 6.º | D. Álgebra | La balanza de las igualdades |
 | 5.º y 6.º | E. Estadística y probabilidad | Gráficos y media; Probabilidad |
-| todos | F. Actitudes y aprendizaje | *Se trabaja en las misiones de todos los simuladores: probar, equivocarse y volver a intentarlo.* |
+| todos | F. Actitudes y aprendizaje | *Se trabaja en las misiones de todas las actividades: probar, equivocarse y volver a intentarlo.* |
 
 #### Lengua Castellana y Literatura
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º y 2.º | B. Comunicación y D. Reflexión sobre la lengua | Tren de sílabas; ¿Qué letra falta?; Palabras que van juntas; Ordena la frase; ¿Qué pasó primero?; Mayúsculas y puntos |
 | 3.º y 4.º | B. Comunicación y D. Reflexión sobre la lengua | ¿Qué letra falta?; Palabras que van juntas; Constructor de oraciones; Máquina de conjugar; Fábrica de palabras; Laboratorio de tildes; Red de sinónimos y antónimos; Leer entre líneas |
 | 5.º y 6.º | B. Comunicación y D. Reflexión sobre la lengua | Constructor de oraciones; Máquina de conjugar; Fábrica de palabras; Laboratorio de tildes; La coma que lo cambia todo; Detective de textos; ¿Hecho u opinión?; Leer entre líneas |
 | todos | A. Las lenguas y sus hablantes | Mapa de España y Europa; El español en el mundo. *Las lenguas de España se ven con detalle en ESO.* |
-| todos | C. Educación literaria | ¿Qué pasó primero?; Historias con caminos; Taller de poesía; ¿Qué cuenta el cuento?; Leer entre líneas. *Leer cuentos y libros enteros no se puede sustituir por un simulador.* |
+| todos | C. Educación literaria | ¿Qué pasó primero?; Historias con caminos; Taller de poesía; ¿Qué cuenta el cuento?; Leer entre líneas. *Leer cuentos y libros enteros no se puede sustituir por una actividad de esta web.* |
 
 #### Lengua Extranjera: Inglés
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º y 2.º | A. Comunicación y D. Contenidos sintáctico-discursivos | Where is the cat?; My body, my house; Who is it? |
 | 3.º a 6.º | A. Comunicación y D. Contenidos sintáctico-discursivos | Build the sentence; What time is it?; Bigger than…; Turn left!; Who is it? |
@@ -245,21 +245,21 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Educación Artística
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º a 6.º | I. Música y danza | Familias de instrumentos; Escribe una melodía; Caja de ritmos. *El canto y la danza se hacen con la voz y el cuerpo.* |
 | 1.º a 6.º | II. Educación plástica y visual | Mezcla de colores; Simetrías, giros y mosaicos; Taller de perspectiva; Pinta como un artista. *Pintar y modelar necesita materiales de verdad.* |
 
 #### Educación Física
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º a 6.º | A. Vida activa y saludable | Un día con energía; Un plato saludable; Corazón y respiración |
-| 1.º a 6.º | B a F. Actividad física, juego, emociones y entorno | Por la calle con cuidado. *Es práctica: solo la seguridad al ir en bici o andando tiene simulador.* |
+| 1.º a 6.º | B a F. Actividad física, juego, emociones y entorno | Por la calle con cuidado. *Es práctica: solo la seguridad al ir en bici o andando tiene actividad.* |
 
 #### Educación en Valores Cívicos y Éticos
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 5.º y 6.º | A. Conocimiento y autonomía personal | ¿Tú qué harías?; Internet con cabeza |
 | 5.º y 6.º | B. Sociedad, justicia y democracia | Quién decide qué; Elecciones en clase; ¿Tú qué harías? |
@@ -267,17 +267,17 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Segunda lengua extranjera, y Tecnología y robótica (propuestas del centro)
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
-| 5.º y 6.º | Segunda lengua extranjera | *El decreto la deja a cada centro. No hay simulador.* |
+| 5.º y 6.º | Segunda lengua extranjera | *El decreto la deja a cada centro. No hay actividad.* |
 | todos | Pensamiento computacional, mecánica y electricidad | Robot programable; Engranajes; Palancas y poleas; Circuitos eléctricos; Números binarios |
-| todos | Inteligencia artificial, internet de las cosas y realidad virtual | Internet con cabeza. *Sin simulador propio: en Primaria se trabaja con equipos de verdad.* |
+| todos | Inteligencia artificial, internet de las cosas y realidad virtual | Internet con cabeza. *Sin actividad propia: en Primaria se trabaja con equipos de verdad.* |
 
 ## ESO
 
-### Los 138 simuladores de ESO
+### Las 138 actividades de ESO
 
-| Curso | Simulador | Qué se hace |
+| Curso | Actividad | Qué se hace |
 | --- | --- | --- |
 | 1.º | **Climas del mundo** | Relaciona cada lugar del mapa con su clima y su paisaje. |
 | 1.º | **Cómo se forma el relieve** | Levanta una cordillera desde dentro y desgástala desde fuera, millón a millón de años. |
@@ -418,11 +418,11 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 | 4.º | **Tipos de enlace** | Relaciona el enlace con lo que se nota de cada sustancia. |
 | 4.º | **Una nómina por dentro** | Pasa del sueldo bruto al que llega a la cuenta, con los datos de España. |
 
-### Qué cubre cada uno, por materias
+### Qué cubre cada una, por materias
 
 #### Biología y Geología
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º | Rocas, minerales y procesos | El ciclo de las rocas |
 | 1.º | La célula y los seres vivos | La célula por dentro; Los cinco reinos |
@@ -439,7 +439,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Física y Química
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 2.º | A. Destrezas científicas | El péndulo: haz tu experimento; Masa, volumen y densidad |
 | 2.º | B. La materia | Masa, volumen y densidad; Construye un átomo |
@@ -457,7 +457,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Matemáticas
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º | A. Números y operaciones | Operar con enteros; Múltiplos y divisores comunes; Operar con fracciones; Potencias y notación científica; Directa o inversa |
 | 1.º | B y C. Medida y geometría | Polígonos: ángulos y áreas; El teorema de Pitágoras |
@@ -478,7 +478,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Geografía e Historia
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º | A. Geografía física y B. Retos | Climas del mundo; Subir por la atmósfera; Mapas y escalas; Cómo se forma el relieve |
 | 1.º | C. Prehistoria y Edad Antigua | El camino hasta nosotros; Las primeras civilizaciones; Una asamblea en Atenas; De la aldea al Imperio |
@@ -491,11 +491,11 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 | 4.º | B. España, de Alfonso XIII a hoy | España en el siglo XX |
 | 4.º | C. Geopolítica y globalización | El mundo en dos bloques; La Unión Europea |
 | todos | Sociedades y territorios, y compromiso cívico | Cómo se hace una ley; Una asamblea en Atenas; Francia, 1789; La Unión Europea |
-| todos | La violencia contra los demás y contra uno mismo (Decreto 59/2024) | *Sin simulador a propósito: es un tema delicado que tiene que tratarse con el profesorado y el equipo de orientación.* |
+| todos | La violencia contra los demás y contra uno mismo (Decreto 59/2024) | *Sin actividad a propósito: es un tema delicado que tiene que tratarse con el profesorado y el equipo de orientación.* |
 
 #### Lengua Castellana y Literatura
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º a 4.º | A. Las lenguas y sus hablantes | Las lenguas de España |
 | 1.º a 4.º | B. Comunicación | Para qué hablamos; Conectores; Tildes que cambian el sentido; Puntuación con sentido; Convencer con razones. *Hablar en público y redactar necesitan a alguien que escuche o lea.* |
@@ -504,15 +504,15 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Lengua Extranjera (inglés) y Segunda Lengua Extranjera
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º a 4.º | C. Comunicación: estructuras | Verb tenses; Conditionals and passive; Can, must, should; False friends; How does it sound? |
 | 1.º a 4.º | A. Plurilingüismo y B. Interculturalidad | Palabras con pasado. *Conversación, escucha y cultura: en clase.* |
-| 1.º a 4.º | Alemán, francés, italiano y portugués | *Sin simulador. Son optativas y harían falta contenidos propios para cada una.* |
+| 1.º a 4.º | Alemán, francés, italiano y portugués | *Sin actividad. Son optativas y harían falta contenidos propios para cada una.* |
 
 #### Tecnología y Digitalización, Tecnología y Digitalización de 4.º
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 2.º | A. Resolución de problemas: estructuras, mecanismos y electricidad | El puente que aguanta; Transmisión de movimiento; La ley de Ohm; La ley de la palanca |
 | 2.º y 3.º | B. Comunicación y difusión de ideas | Las vistas de una pieza |
@@ -524,14 +524,14 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Ciencias de la Computación (optativa)
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º y 2.º | A. Pensamiento computacional y B. Programación | Programar con bucles; Algoritmos de ordenación |
 | 1.º y 2.º | C. Computadores y D. Redes | Una imagen hecha de números; El viaje de un paquete |
 
 #### Educación Plástica, Visual y Audiovisual, y Expresión Artística
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º y 2.º | A. Patrimonio | Del románico al Renacimiento |
 | 1.º y 2.º | B. Elementos del lenguaje visual | Armonías de color; Construir con compás; Lo que el ojo completa; Equilibrio y composición |
@@ -540,50 +540,50 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Música
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º, 3.º y 4.º | A. Escucha y percepción | Intervalos y acordes; El timbre y los armónicos; Siente el compás; Las formas de la música |
 | 1.º, 3.º y 4.º | B. Interpretación y C. Contextos | Intervalos y acordes. *Tocar y cantar en grupo no se puede simular.* |
 
 #### Educación Física
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º a 4.º | A y B. Vida activa y gestión de la actividad física | Zonas de pulso |
 | 1.º a 4.º | C a F. Situaciones motrices, emociones, cultura y entorno | *Es práctica física.* |
 
 #### Economía y Emprendimiento, y Formación y Orientación Personal y Profesional
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 4.º | Economía y Emprendimiento | El punto muerto; Pedir un préstamo; Interés simple y compuesto; El circuito del dinero |
 | 4.º | FOPP: conocimiento personal, orientación y búsqueda de empleo | Una nómina por dentro. *Conocerse y elegir un camino pide orientación personal.* |
 
 #### Latín y Cultura Clásica
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 4.º | Latín: lengua, plurilingüismo y traducción | Las declinaciones latinas; Palabras con pasado |
 | 3.º y 4.º | Cultura Clásica: mitología, sociedad y pervivencia | Dioses y mitos; Palabras con pasado; Una asamblea en Atenas; De la aldea al Imperio |
 
 #### Educación en Valores Cívicos y Éticos, y Filosofía
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 2.º | Valores Cívicos y Éticos | Dilemas; ¿Me están engañando? |
 | 4.º | Filosofía (optativa) | Dilemas |
 
 #### Ciclos de Grado Básico
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
-| 1.º y 2.º | Ciencias Aplicadas y Comunicación y Ciencias Sociales | Directa o inversa; Operar con fracciones; Potencias y notación científica; Gráficas de movimiento; La célula por dentro; Análisis de oraciones. *Sus contenidos son una selección de los de 1.º a 4.º: sirven los mismos simuladores.* |
+| 1.º y 2.º | Ciencias Aplicadas y Comunicación y Ciencias Sociales | Directa o inversa; Operar con fracciones; Potencias y notación científica; Gráficas de movimiento; La célula por dentro; Análisis de oraciones. *Sus contenidos son una selección de los de 1.º a 4.º: sirven las mismas actividades.* |
 
 ## Bachillerato
 
-### Los 108 simuladores de Bachillerato
+### Las 108 actividades de Bachillerato
 
-| Curso | Simulador | Qué se hace |
+| Curso | Actividad | Qué se hace |
 | --- | --- | --- |
 | 1.º | **¿Cooperar o traicionar?** | Juega al dilema del prisionero y piensa en el contrato social. |
 | 1.º | **Datar una roca** | Usa isótopos y fósiles guía para saber su edad. |
@@ -694,11 +694,11 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 | 2.º | **Valoraciones y pH** | Añade base gota a gota hasta el punto de equivalencia. |
 | 2.º | **Valorar el almacén: PMP y FIFO** | Rellena la ficha de almacén con dos métodos y compara el beneficio que sale. |
 
-### Qué cubre cada uno, por materias
+### Qué cubre cada una, por materias
 
 #### Matemáticas I y II
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º | A. Números y operaciones | Números complejos; Vectores y producto escalar |
 | 1.º | B. Medida: límites y derivadas | Límites y continuidad; La derivada |
@@ -713,7 +713,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Matemáticas Aplicadas a las Ciencias Sociales I y II
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º | Números, límites y álgebra | Límites y continuidad; Programación lineal; ¿Merece la pena invertir? |
 | 1.º | Estadística | La distribución binomial; El teorema de Bayes |
@@ -722,13 +722,13 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Matemáticas Generales
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º | A a E. Conteo, finanzas, grafos, funciones y estadística | Grafos y caminos; Programación lineal; El teorema de Bayes; La distribución binomial; ¿Merece la pena invertir? |
 
 #### Física y Química
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º | A. Enlace químico y estructura de la materia | Configuración electrónica |
 | 1.º | B. Reacciones químicas | El reactivo limitante; Gases ideales y mezclas; La ley de Hess |
@@ -739,7 +739,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Física
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 2.º | A. Campo gravitatorio | Órbitas y leyes de Kepler |
 | 2.º | B. Campo electromagnético | Campo y potencial eléctrico; La fuerza de Lorentz; Inducción electromagnética |
@@ -748,7 +748,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Química
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 2.º | A. Enlace químico y estructura de la materia | El átomo de Bohr y los espectros; Configuración electrónica; La forma de las moléculas |
 | 2.º | B. Reacciones químicas | La ley de Hess; Cinética química; Equilibrio químico; Valoraciones y pH; Pilas y potenciales |
@@ -756,7 +756,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Biología, Geología y Ciencias Ambientales
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º | B. Ecología y sostenibilidad | El flujo de energía |
 | 1.º | C. Historia de la Tierra y la vida | Datar una roca |
@@ -767,7 +767,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Biología
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 2.º | A. Biomoléculas y C. Biología celular | Ósmosis en la célula; Enzimas en acción |
 | 2.º | B. Genética molecular | Mutaciones |
@@ -777,7 +777,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Geología y Ciencias Ambientales
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 2.º | B. Tectónica de placas y geodinámica interna | El ciclo de Wilson; Pliegues y fallas |
 | 2.º | C a F. Procesos externos, minerales, rocas y capas fluidas | El régimen de los ríos; Datar una roca. *Reconocer minerales y rocas se hace con muestras en la mano.* |
@@ -785,7 +785,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Ciencias Generales
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 2.º | B. Un universo de materia y energía | El átomo de Bohr y los espectros; Máquinas térmicas |
 | 2.º | C. El sistema Tierra | El ciclo de Wilson; Datar una roca |
@@ -794,7 +794,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Tecnología e Ingeniería I y II
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º y 2.º | B. Materiales y fabricación | El ensayo de tracción |
 | 1.º y 2.º | C. Sistemas mecánicos | Máquinas térmicas; Dinámica con poleas |
@@ -804,7 +804,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Dibujo Técnico, y Dibujo Técnico Aplicado
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º y 2.º | A. Fundamentos geométricos | Tangencias; Las cónicas |
 | 1.º y 2.º | B. Geometría proyectiva | Sistema diédrico; Perspectivas axonométricas; Perspectiva cónica |
@@ -812,7 +812,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Economía, Emprendimiento y Empresa
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º | Economía: A. Decisiones económicas y B. Microeconomía | La frontera de posibilidades; Oferta y demanda; Elasticidad; Costes, beneficios y umbral |
 | 1.º | Economía: C. Macroeconomía, D. Políticas y E. Retos | Política económica |
@@ -821,7 +821,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Geografía
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 2.º | B. España, Europa y la globalización | La población de España |
 | 2.º | C. El medio físico de España | El régimen de los ríos; Climas y vegetación de España |
@@ -829,7 +829,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Historia del Mundo Contemporáneo
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º | A. Crisis del Antiguo Régimen y B. Economía | De las revoluciones a las guerras |
 | 1.º | C. El mundo entre dos guerras | De las revoluciones a las guerras |
@@ -837,7 +837,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Historia de España
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 2.º | A. De la Prehistoria a los primeros Borbones | España antes de 1700 |
 | 2.º | B. El siglo XIX español | Las constituciones españolas; El turno de partidos |
@@ -846,14 +846,14 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Historia del Arte, Fundamentos Artísticos y Movimientos Culturales
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 2.º | Raíces clásicas y arte medieval | Los órdenes griegos; Estilos artísticos |
 | 2.º | Edad Moderna, siglo XIX y vanguardias | Estilos artísticos |
 
 #### Filosofía e Historia de la Filosofía
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º | A. La filosofía y el ser humano, y B. Conocimiento y realidad | Tablas de verdad; Falacias |
 | 1.º | C. Acción y creación | Teorías éticas en acción; ¿Cooperar o traicionar? |
@@ -861,7 +861,7 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Lengua Castellana y Literatura
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º y 2.º | A. Las lenguas y sus hablantes | *Las variedades del español se trabajan en ESO («Las lenguas de España») y con textos.* |
 | 1.º y 2.º | B. Comunicación | Tipos de texto y modalización |
@@ -870,14 +870,14 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Literatura Universal y Literatura Dramática
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º | Literatura Universal | Literatura universal |
 | 2.º | Literatura Dramática | *Se lee, se comenta y se representa.* |
 
 #### Latín y Griego
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º y 2.º | Latín: texto, traducción y plurilingüismo | Traducir latín; Del latín al castellano |
 | 1.º y 2.º | Griego: texto, traducción y plurilingüismo | Leer griego |
@@ -885,21 +885,21 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Lengua Extranjera (inglés)
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º y 2.º | C. Comunicación: estructuras | Sentence transformations; Word formation; Build an essay |
 | 1.º y 2.º | A. Plurilingüismo y B. Interculturalidad | *Conversación, escucha y cultura: en clase.* |
 
 #### Análisis Musical, Lenguaje y Práctica Musical, e Historia de la Música y de la Danza
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º y 2.º | Elementos, forma y lenguaje musical | Acordes, funciones y cadencias |
 | 1.º y 2.º | Géneros, estilos e historia | La música en la historia |
 
 #### Artes plásticas, imagen y diseño
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º | Cultura Audiovisual | El triángulo de exposición |
 | 1.º y 2.º | Dibujo Artístico | Luz y claroscuro; Composición y retícula |
@@ -908,13 +908,13 @@ La lista se apoya en los apartados de contenidos de cada materia, que he repasad
 
 #### Artes Escénicas, y Coro y Técnica Vocal
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º y 2.º | Todos los bloques | *Son de interpretación: voz, cuerpo y escenario.* |
 
 #### Educación Física
 
-| Curso | Bloque del currículo | Simuladores |
+| Curso | Bloque del currículo | Actividades |
 | --- | --- | --- |
 | 1.º | A y B. Vida activa y planificación | Planifica tu entrenamiento |
 | 1.º | C a F. Situaciones motrices, emociones, cultura y entorno | *Es práctica física.* |

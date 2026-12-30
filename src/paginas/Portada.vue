@@ -1,14 +1,14 @@
 <script setup>
-/* La portada de un nivel. Se elige una cosa en cada pantalla: el curso, la asignatura y el simulador.
+/* La portada de un nivel. Se elige una cosa en cada pantalla: el curso, la asignatura y la actividad.
      /primaria/                      los cursos
      /primaria/?curso=4              las asignaturas de 4.º   (curso=todos: las de todos los cursos)
-     /primaria/lengua/?curso=4       los simuladores de Lengua de 4.º
-     /primaria/?curso=4&ver=todo     los simuladores de 4.º, de todas las asignaturas
+     /primaria/lengua/?curso=4       las actividades de Lengua de 4.º
+     /primaria/?curso=4&ver=todo     las actividades de 4.º, de todas las asignaturas
    Con `elige=curso` se vuelve a los cursos sin perder la asignatura. */
 import { computed, ref } from 'vue';
 import { useRoute } from 'vue-router';
 import InputText from 'primevue/inputtext';
-import { CATALOGO, nombresDe } from '../simuladores/catalogo.js';
+import { CATALOGO } from '../simuladores/catalogo.js';
 import { nivelDe } from '../simuladores/niveles.js';
 import { direccion } from '../paginas.js';
 import { cursosDe, useCurso } from '../motor/curso.js';
@@ -19,7 +19,6 @@ const props = defineProps({ nivel: String, materia: String });
 const { nombre: nombreNivel, cursos, dibujos } = nivelDe(props.nivel),
   { areas, materias } = CATALOGO[props.nivel];
 const area = areas.find(a => a.id === props.materia);
-const llama = nombresDe(area);
 const ruta = useRoute(),
   { path } = ruta,
   curso = useCurso();
@@ -31,7 +30,7 @@ const pantalla = computed(() => {
   return curso.value || pedido === 'todos' ? 'asignaturas' : 'cursos';
 });
 
-/* Los apartados de una asignatura con los simuladores de un curso. Sin asignatura o sin curso, los de todos. */
+/* Los apartados de una asignatura con las actividades de un curso. Sin asignatura o sin curso, las de todos. */
 const apartados = (idArea, c) =>
   materias
     .filter(m => !idArea || m.areas.includes(idArea))
@@ -69,7 +68,7 @@ const asignaturas = computed(() => {
 });
 const totalCurso = computed(() => sinRepetir(apartados(null, curso.value)).length);
 
-/* Simuladores. Se buscan sin que importen las tildes ni las mayúsculas. */
+/* Actividades. Se buscan sin que importen las tildes ni las mayúsculas. */
 const llano = t =>
   t
     .toLowerCase()
@@ -94,7 +93,7 @@ const titulo = computed(
     ({
       cursos: `Elige un curso de ${nombreNivel}`,
       asignaturas: 'Elige una asignatura',
-      simuladores: `${area?.nombre ?? 'Simuladores y actividades'} de ${curso.value ? `${curso.value}.º` : nombreNivel}`,
+      simuladores: `${area?.nombre ?? 'Actividades'} de ${curso.value ? `${curso.value}.º` : nombreNivel}`,
     })[pantalla.value],
 );
 </script>
@@ -143,14 +142,14 @@ const titulo = computed(
               ><Portadilla :key="a.ficha.id" :ficha="a.ficha" />
               <div>
                 <h2>{{ a.nombre }}</h2>
-                <p>{{ plural(a.lista.length, nombresDe(a).uno, nombresDe(a).varios) }}</p>
+                <p>{{ plural(a.lista.length, 'actividad', 'actividades') }}</p>
               </div></router-link
             >
           </li>
         </ul>
         <p class="mas">
           <router-link :to="{ path: direccion(nivel), query: { ...ruta.query, ver: 'todo' } }"
-            >Ver los {{ totalCurso }} juntos</router-link
+            >Ver las {{ totalCurso }} juntas</router-link
           >
           <router-link :to="direccion(nivel, 'como-se-usa')">Cómo se usan</router-link>
         </p>
@@ -159,7 +158,7 @@ const titulo = computed(
         <p class="cuantos" role="status">
           {{
             total
-              ? plural(total, llama.uno, llama.varios)
+              ? plural(total, 'actividad', 'actividades')
               : 'No hay nada así. Prueba con otra palabra o cambia de curso.'
           }}
         </p>

@@ -1,5 +1,5 @@
 ---
-name: Proponer un simulador o una actividad
+name: Proponer una actividad
 about: Un tema que falta o que se podría contar mejor
 labels: enhancement
 ---

@@ -5,6 +5,7 @@ export default {
   titulo: 'Relatividad especial',
   curso: '2.º',
   texto: 'Viaja cerca de la velocidad de la luz y compara relojes.',
+  simulador: true,
   cursos: {
     2: [
       'Einstein partió de dos ideas: las leyes de la física son iguales para todos los que se mueven a velocidad constante, y la luz va a la misma velocidad, c, para todos.',

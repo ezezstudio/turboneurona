@@ -27,6 +27,7 @@ export default {
   titulo: 'La respiración celular',
   curso: '2.º',
   texto: 'Sigue la glucosa hasta el ATP, con oxígeno y sin él.',
+  simulador: true,
   cursos: {
     2: [
       'La respiración celular saca la energía de la glucosa poco a poco y la guarda en ATP. Tiene cuatro etapas: glucólisis, formación de acetil-CoA, ciclo de Krebs y cadena respiratoria.',

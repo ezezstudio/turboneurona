@@ -5,6 +5,7 @@ export default {
   titulo: 'Pedir un préstamo',
   curso: '4.º',
   texto: 'Cambia el plazo y el interés, y mira cuánto acabas pagando.',
+  simulador: true,
   cursos: {
     4: [
       'Cuando pides un préstamo, devuelves el dinero y además los intereses. Con el sistema francés, la cuota es siempre igual: al principio casi todo son intereses; al final, casi todo es deuda.',

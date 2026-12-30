@@ -5,6 +5,7 @@ export default {
   titulo: 'El turno de partidos',
   curso: '2.º',
   texto: 'Descubre cómo se ganaban las elecciones en la Restauración.',
+  simulador: true,
   cursos: {
     2: [
       'La Restauración empezó en 1874 con Alfonso XII. Cánovas diseñó un sistema estable: dos partidos, el conservador (Cánovas) y el liberal (Sagasta), que se turnaban en el Gobierno.',

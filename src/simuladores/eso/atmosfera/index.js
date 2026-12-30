@@ -30,6 +30,7 @@ export default {
   titulo: 'Subir por la atmósfera',
   curso: '1.º',
   texto: 'Sube en globo o en cohete y mide presión y temperatura.',
+  simulador: true,
   cursos: {
     1: [
       'La atmósfera tiene capas. En la troposfera, la más baja, hay nubes y lluvia. En la estratosfera está el ozono, que nos protege de la radiación ultravioleta. En la mesosfera arden la mayoría de los meteoroides.',

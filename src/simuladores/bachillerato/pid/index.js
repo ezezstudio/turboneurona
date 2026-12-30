@@ -29,6 +29,7 @@ export default {
   titulo: 'Un control que no se pasa',
   curso: '2.º',
   texto: 'Ajusta un regulador PID hasta que responda bien.',
+  simulador: true,
   cursos: {
     2: [
       'Un sistema de control en lazo cerrado compara lo que hay con lo que se quiere. La diferencia es el error, y el regulador decide cuánto actuar.',

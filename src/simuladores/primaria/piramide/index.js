@@ -5,6 +5,7 @@ export default {
   curso: '6.º',
   pagina: () => import('./Piramide.vue'),
   texto: 'Cambia nacimientos, esperanza de vida y migraciones, y mira la forma.',
+  simulador: true,
   dibujo: lamina('#f8fafc', d => {
     [30, 34, 42, 52, 58, 50, 42, 36].forEach((w, i) => {
       const y = 80 - i * 9.4;

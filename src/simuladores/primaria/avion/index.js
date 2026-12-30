@@ -21,6 +21,7 @@ export default {
   titulo: '¿Por qué vuela un avión?',
   curso: '6.º',
   texto: 'Inclina el ala y dale velocidad hasta despegar.',
+  simulador: true,
   cursos: {
     6: [
       'Un avión se sostiene en el aire porque sus alas empujan el aire hacia abajo, y el aire las empuja hacia arriba. Esa fuerza se llama sustentación.',

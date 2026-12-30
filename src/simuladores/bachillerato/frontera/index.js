@@ -5,6 +5,7 @@ export default {
   titulo: 'La frontera de posibilidades',
   curso: '1.º',
   texto: 'Reparte los recursos y mide el coste de oportunidad.',
+  simulador: true,
   cursos: {
     1: [
       'Los recursos son limitados: si se usan para una cosa, no se usan para otra. La frontera de posibilidades de producción une las combinaciones máximas que puede producir una economía.',

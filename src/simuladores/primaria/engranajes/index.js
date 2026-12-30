@@ -5,6 +5,7 @@ export default {
   curso: '6.º',
   pagina: () => import('./Engranajes.vue'),
   texto: 'Combina ruedas dentadas y mira cómo cambian la velocidad y el giro.',
+  simulador: true,
   dibujo: lamina('#eef3f8', d => {
     const g = (cx, cy, z, r, a, c) => {
       const p = [];

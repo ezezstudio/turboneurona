@@ -20,6 +20,7 @@ export default {
   titulo: 'El balance de una empresa',
   curso: '2.º',
   texto: 'Compra, cobra y pide préstamos, y mira si la empresa puede pagar lo que debe.',
+  simulador: true,
   cursos: {
     2: [
       'El balance es una foto del patrimonio en un momento dado. A la izquierda, el activo: en qué se ha invertido. A la derecha, el patrimonio neto y el pasivo: de dónde ha salido el dinero. Siempre suman lo mismo.',

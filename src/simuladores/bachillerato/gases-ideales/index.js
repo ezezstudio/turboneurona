@@ -7,6 +7,7 @@ export default {
   titulo: 'Gases ideales y mezclas',
   curso: '1.º',
   texto: 'Usa PV = nRT y reparte la presión entre dos gases.',
+  simulador: true,
   cursos: {
     1: [
       'La ecuación de los gases ideales une cuatro magnitudes: P·V = n·R·T, con R = 0,082 atm·L/(mol·K). La temperatura va siempre en kelvin.',

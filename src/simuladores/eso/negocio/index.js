@@ -5,6 +5,7 @@ export default {
   titulo: 'El punto muerto',
   curso: '4.º',
   texto: 'Pon precio a un producto y averigua cuándo empiezas a ganar.',
+  simulador: true,
   cursos: {
     4: [
       'Un negocio tiene costes fijos, que se pagan aunque no vendas nada, y variables, que crecen con lo que produces. El ingreso es el precio por las unidades vendidas.',

@@ -26,13 +26,13 @@
 5.º y 6.º | C. Geometría | cuerpos volumen pi simetria coordenadas escalas
 5.º y 6.º | D. Álgebra | balanza
 5.º y 6.º | E. Estadística y probabilidad | media probabilidad
-todos | F. Actitudes y aprendizaje | | Se trabaja en las misiones de todos los simuladores: probar, equivocarse y volver a intentarlo.
+todos | F. Actitudes y aprendizaje | | Se trabaja en las misiones de todas las actividades: probar, equivocarse y volver a intentarlo.
 ## Lengua Castellana y Literatura
 1.º y 2.º | B. Comunicación y D. Reflexión sobre la lengua | silabas letras concordancia frases cuento mayusculas
 3.º y 4.º | B. Comunicación y D. Reflexión sobre la lengua | letras concordancia oraciones conjugar palabras tildes sinonimos entre-lineas
 5.º y 6.º | B. Comunicación y D. Reflexión sobre la lengua | oraciones conjugar palabras tildes coma detective hecho entre-lineas
 todos | A. Las lenguas y sus hablantes | mapa espanol-mundo | Las lenguas de España se ven con detalle en ESO.
-todos | C. Educación literaria | cuento historias poesia que-cuenta entre-lineas | Leer cuentos y libros enteros no se puede sustituir por un simulador.
+todos | C. Educación literaria | cuento historias poesia que-cuenta entre-lineas | Leer cuentos y libros enteros no se puede sustituir por una actividad de esta web.
 ## Lengua Extranjera: Inglés
 1.º y 2.º | A. Comunicación y D. Contenidos sintáctico-discursivos | ingles-lugar ingles-cuerpo ingles-personajes
 3.º a 6.º | A. Comunicación y D. Contenidos sintáctico-discursivos | ingles-frases ingles-hora ingles-comparar ingles-plano ingles-personajes
@@ -42,15 +42,15 @@ todos | B. Plurilingüismo y C. Interculturalidad | | Hablar con otras personas 
 1.º a 6.º | II. Educación plástica y visual | colores simetria perspectiva pinta-artista | Pintar y modelar necesita materiales de verdad.
 ## Educación Física
 1.º a 6.º | A. Vida activa y saludable | dia-sano plato corazon
-1.º a 6.º | B a F. Actividad física, juego, emociones y entorno | trafico | Es práctica: solo la seguridad al ir en bici o andando tiene simulador.
+1.º a 6.º | B a F. Actividad física, juego, emociones y entorno | trafico | Es práctica: solo la seguridad al ir en bici o andando tiene actividad.
 ## Educación en Valores Cívicos y Éticos
 5.º y 6.º | A. Conocimiento y autonomía personal | convivencia internet
 5.º y 6.º | B. Sociedad, justicia y democracia | instituciones elecciones convivencia
 5.º y 6.º | C. Cuidado del medio ambiente | huella reciclaje
 ## Segunda lengua extranjera, y Tecnología y robótica (propuestas del centro)
-5.º y 6.º | Segunda lengua extranjera | | El decreto la deja a cada centro. No hay simulador.
+5.º y 6.º | Segunda lengua extranjera | | El decreto la deja a cada centro. No hay actividad.
 todos | Pensamiento computacional, mecánica y electricidad | robot engranajes palancas circuitos binarios
-todos | Inteligencia artificial, internet de las cosas y realidad virtual | internet | Sin simulador propio: en Primaria se trabaja con equipos de verdad.
+todos | Inteligencia artificial, internet de las cosas y realidad virtual | internet | Sin actividad propia: en Primaria se trabaja con equipos de verdad.
 # eso
 ## Biología y Geología
 1.º | Rocas, minerales y procesos | ciclo-rocas
@@ -108,7 +108,7 @@ todos | A. Proyecto científico | pendulo | Las misiones piden cambiar una varia
 4.º | B. España, de Alfonso XIII a hoy | espana-xx
 4.º | C. Geopolítica y globalización | bloques union-europea
 todos | Sociedades y territorios, y compromiso cívico | ley atenas estados-generales union-europea
-todos | La violencia contra los demás y contra uno mismo (Decreto 59/2024) | | Sin simulador a propósito: es un tema delicado que tiene que tratarse con el profesorado y el equipo de orientación.
+todos | La violencia contra los demás y contra uno mismo (Decreto 59/2024) | | Sin actividad a propósito: es un tema delicado que tiene que tratarse con el profesorado y el equipo de orientación.
 ## Lengua Castellana y Literatura
 1.º a 4.º | A. Las lenguas y sus hablantes | lenguas
 1.º a 4.º | B. Comunicación | funciones-lenguaje conectores diacriticas puntuacion argumentar | Hablar en público y redactar necesitan a alguien que escuche o lea.
@@ -117,7 +117,7 @@ todos | La violencia contra los demás y contra uno mismo (Decreto 59/2024) | | 
 ## Lengua Extranjera (inglés) y Segunda Lengua Extranjera
 1.º a 4.º | C. Comunicación: estructuras | tenses conditionals can-must false-friends pronunciacion
 1.º a 4.º | A. Plurilingüismo y B. Interculturalidad | etimologias | Conversación, escucha y cultura: en clase.
-1.º a 4.º | Alemán, francés, italiano y portugués | | Sin simulador. Son optativas y harían falta contenidos propios para cada una.
+1.º a 4.º | Alemán, francés, italiano y portugués | | Sin actividad. Son optativas y harían falta contenidos propios para cada una.
 ## Tecnología y Digitalización, Tecnología y Digitalización de 4.º
 2.º | A. Resolución de problemas: estructuras, mecanismos y electricidad | estructuras transmision ohm ley-palanca
 2.º y 3.º | B. Comunicación y difusión de ideas | vistas
@@ -150,7 +150,7 @@ todos | La violencia contra los demás y contra uno mismo (Decreto 59/2024) | | 
 2.º | Valores Cívicos y Éticos | dilemas enganos
 4.º | Filosofía (optativa) | dilemas
 ## Ciclos de Grado Básico
-1.º y 2.º | Ciencias Aplicadas y Comunicación y Ciencias Sociales | proporcion fracciones potencias movimiento celula sintaxis | Sus contenidos son una selección de los de 1.º a 4.º: sirven los mismos simuladores.
+1.º y 2.º | Ciencias Aplicadas y Comunicación y Ciencias Sociales | proporcion fracciones potencias movimiento celula sintaxis | Sus contenidos son una selección de los de 1.º a 4.º: sirven las mismas actividades.
 # bachillerato
 ## Matemáticas I y II
 1.º | A. Números y operaciones | complejos vectores

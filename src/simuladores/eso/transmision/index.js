@@ -5,6 +5,7 @@ export default {
   titulo: 'Transmisión de movimiento',
   curso: '2.º',
   texto: 'Combina poleas y engranajes y calcula la velocidad de salida.',
+  simulador: true,
   cursos: {
     2: [
       'Las poleas con correa y los engranajes pasan el movimiento de un eje a otro. Si la rueda que mueve es la pequeña, la grande gira más despacio, pero con más fuerza.',

@@ -30,6 +30,7 @@ export default {
   titulo: 'Control automático',
   curso: '3.º y 4.º',
   texto: 'Calienta una casa con termostato y sin él, y compara.',
+  simulador: true,
   cursos: {
     3: [
       'Un sistema automático tiene un sensor, un controlador y un actuador. En la calefacción: el termómetro, el termostato y la caldera.',

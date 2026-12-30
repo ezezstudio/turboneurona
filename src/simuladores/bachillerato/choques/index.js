@@ -5,6 +5,7 @@ export default {
   titulo: 'Momento lineal y choques',
   curso: '1.º',
   texto: 'Haz chocar dos carros y comprueba qué se conserva.',
+  simulador: true,
   cursos: {
     1: [
       'El momento lineal es p = m·v. Si no hay fuerzas externas, el momento total se conserva, choquen como choquen.',

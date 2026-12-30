@@ -11,6 +11,7 @@ export default {
   titulo: 'El reactivo limitante',
   curso: '1.º',
   texto: 'Mezcla cantidades y averigua qué se acaba antes.',
+  simulador: true,
   cursos: {
     1: [
       'Los coeficientes de una reacción dicen la proporción en moles. Si no mezclas esa proporción exacta, un reactivo se acaba antes: es el limitante. El otro sobra: está en exceso.',

@@ -6,4 +6,5 @@ export default {
   pagina: () => import('./Ecosistema.vue'),
   dibujo,
   texto: 'Añade o quita conejos y zorros, y observa qué les pasa a los demás.',
+  simulador: true,
 };

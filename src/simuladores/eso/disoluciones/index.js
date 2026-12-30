@@ -18,6 +18,7 @@ export default {
   titulo: 'Concentración de una disolución',
   curso: '3.º y 4.º',
   texto: 'Echa soluto y disolvente hasta la concentración que se pide.',
+  simulador: true,
   cursos: {
     3: [
       'En una disolución, el soluto es lo que se disuelve y el disolvente, donde se disuelve. La concentración dice cuánto soluto hay: en gramos por litro o en tanto por ciento.',

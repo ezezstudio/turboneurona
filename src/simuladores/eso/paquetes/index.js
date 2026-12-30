@@ -55,6 +55,7 @@ export default {
   titulo: 'El viaje de un paquete',
   curso: '1.º a 4.º',
   texto: 'Manda un mensaje por la red y corta cables por el camino.',
+  simulador: true,
   cursos: {
     1: [
       'Internet es una red de redes. Un mensaje no viaja entero: se corta en paquetes. Los routers deciden por dónde va cada uno.',

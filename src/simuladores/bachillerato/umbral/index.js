@@ -5,6 +5,7 @@ export default {
   titulo: 'Costes, beneficios y umbral',
   curso: '1.º y 2.º',
   texto: 'Decide cuánto producir y si conviene fabricar o comprar.',
+  simulador: true,
   cursos: {
     1: [
       'Los costes fijos no dependen de lo que se produce: alquiler, máquinas, seguros. Los variables, sí: materiales, energía. El coste total es CT = CF + Cv·Q.',

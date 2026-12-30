@@ -5,6 +5,7 @@ export default {
   curso: '6.º',
   pagina: () => import('./Elecciones.vue'),
   texto: 'Reparte los votos y mira cómo se convierten en escaños.',
+  simulador: true,
   dibujo: lamina('#f8fafc', d => {
     const c = ['#2a78d6', '#2a78d6', '#2a78d6', '#1baf7a', '#1baf7a', '#eda100', '#eda100', '#eda100', '#4a3aa7'];
     for (const [r, n] of [

@@ -8,6 +8,7 @@ export default {
   titulo: 'El plano inclinado',
   curso: '4.º',
   texto: 'Descompón el peso y averigua cuándo empieza a deslizar.',
+  simulador: true,
   cursos: {
     4: [
       'En una rampa, el peso se reparte en dos partes. Una tira hacia abajo de la rampa: P·sen α. La otra aprieta contra ella: P·cos α.',

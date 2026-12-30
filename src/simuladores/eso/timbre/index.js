@@ -13,6 +13,7 @@ export default {
   titulo: 'El timbre y los armónicos',
   curso: '3.º y 4.º',
   texto: 'Mezcla armónicos y descubre por qué suenan distinto.',
+  simulador: true,
   cursos: {
     3: [
       'Un sonido tiene altura, intensidad, duración y timbre. El timbre es lo que distingue una flauta de un violín cuando tocan la misma nota.',

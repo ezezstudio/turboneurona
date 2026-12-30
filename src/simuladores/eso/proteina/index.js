@@ -97,6 +97,7 @@ export default {
   titulo: 'Del ADN a la proteína',
   curso: '4.º',
   texto: 'Cambia una base y comprueba si cambia la proteína.',
+  simulador: true,
   cursos: {
     4: [
       'Un gen es un trozo de ADN con las instrucciones para fabricar una proteína. Primero se copia a ARN mensajero: es la transcripción. Después, el ribosoma lee el ARN de tres en tres letras: es la traducción.',

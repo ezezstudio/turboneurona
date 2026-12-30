@@ -5,6 +5,7 @@ export default {
   curso: '5.º y 6.º',
   pagina: () => import('./Microscopio.vue'),
   texto: 'Enfoca, amplía y compara células de animales y de plantas.',
+  simulador: true,
   dibujo: lamina('#1e293b', d => {
     const c = d.ctx;
     c.save();

@@ -21,6 +21,7 @@ export default {
   titulo: 'El ensayo de tracción',
   curso: '1.º y 2.º',
   texto: 'Estira una probeta hasta romperla y lee sus propiedades.',
+  simulador: true,
   cursos: {
     1: [
       'En un ensayo de tracción se estira una probeta y se mide la fuerza. La tensión es σ = F : S₀, en megapascales (N/mm²). El alargamiento unitario, ε = ΔL : L₀.',

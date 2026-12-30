@@ -5,6 +5,7 @@ export default {
   curso: '6.º',
   pagina: () => import('./Energia.vue'),
   texto: 'Reparte sol, viento, agua y gas para que nadie se quede a oscuras.',
+  simulador: true,
   dibujo: lamina('#dcecf8', d => {
     d.circulo(26, 20, 11, '#fbbf24');
     d.caja(0, 74, 160, 16, '#6a9b52');

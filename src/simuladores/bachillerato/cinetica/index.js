@@ -5,6 +5,7 @@ export default {
   titulo: 'Cinética química',
   curso: '2.º',
   texto: 'Cambia la energía de activación, la temperatura y el orden.',
+  simulador: true,
   cursos: {
     2: [
       'La velocidad de una reacción se escribe v = k·[A]ⁿ. El exponente n, el orden, no sale de la ecuación ajustada: se mide en el laboratorio.',

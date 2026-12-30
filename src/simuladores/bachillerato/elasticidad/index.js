@@ -13,6 +13,7 @@ export default {
   titulo: 'Elasticidad',
   curso: '1.º',
   texto: 'Sube el precio y mira si ingresas más o menos.',
+  simulador: true,
   cursos: {
     1: [
       'La elasticidad-precio mide cuánto cambia la cantidad demandada cuando cambia el precio: Ed = −(variación % de la cantidad) : (variación % del precio).',

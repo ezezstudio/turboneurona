@@ -23,6 +23,7 @@ export default {
   titulo: 'Depredadores y presas',
   curso: '1.º',
   texto: 'Cambia un ecosistema y sigue las dos poblaciones durante años.',
+  simulador: true,
   cursos: {
     1: [
       'En un ecosistema, las poblaciones dependen unas de otras. Si hay muchos conejos, los zorros comen bien y aumentan. Después, hay menos conejos y los zorros pasan hambre.',

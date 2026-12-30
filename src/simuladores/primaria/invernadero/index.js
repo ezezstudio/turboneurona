@@ -5,6 +5,7 @@ export default {
   curso: '6.º',
   pagina: () => import('./Invernadero.vue'),
   texto: 'Cambia los gases del aire y mira cómo sube o baja la temperatura de la Tierra.',
+  simulador: true,
   dibujo: lamina('#10264a', d => {
     d.circulo(80, 118, 72, '#3f8f5a');
     d.circulo(80, 118, 90, null, { trazo: 'rgba(147,197,253,.55)', g: 12 });

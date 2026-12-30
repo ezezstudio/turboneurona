@@ -5,6 +5,7 @@ export default {
   titulo: 'Francia, 1789',
   curso: '3.º',
   texto: 'Vota por estamentos o por cabezas y mira quién gana.',
+  simulador: true,
   cursos: {
     3: [
       'La sociedad del Antiguo Régimen se dividía en estamentos. El clero y la nobleza tenían privilegios y casi no pagaban impuestos. El tercer estado, el resto de la población, los pagaba.',

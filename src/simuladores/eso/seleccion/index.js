@@ -10,6 +10,7 @@ export default {
   titulo: 'Selección natural',
   curso: '4.º',
   texto: 'Cambia el entorno y mira qué color se vuelve más común.',
+  simulador: true,
   cursos: {
     4: [
       'En una población hay individuos distintos, y muchas de esas diferencias se heredan. Los que encajan mejor con el entorno sobreviven más y tienen más crías. Con el tiempo, su rasgo se hace más común. Es la selección natural.',

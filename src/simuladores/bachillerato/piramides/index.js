@@ -23,6 +23,7 @@ export default {
   titulo: 'La población de España',
   curso: '2.º',
   texto: 'Cambia natalidad, mortalidad y migraciones y mira la pirámide.',
+  simulador: true,
   cursos: {
     2: [
       'Una pirámide de población muestra cuánta gente hay de cada edad. La de España tiene forma de bulbo: pocos niños, muchos adultos entre 40 y 60 años y cada vez más mayores.',

@@ -1,4 +1,4 @@
-/* Crea un simulador que ya funciona, para cambiarle el contenido:
+/* Crea una actividad que ya funciona, para cambiarle el contenido:
      npm run nuevo -- eso/palancas "Tecnología"
      npm run nuevo -- primaria/refranes "Lengua" taller
    Copia una plantilla en su carpeta y lo apunta en el catálogo de su nivel. */

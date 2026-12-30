@@ -7,6 +7,7 @@ export default {
   titulo: 'Movimiento circular',
   curso: '1.º',
   texto: 'Toma una curva y calcula la aceleración y el rozamiento que hacen falta.',
+  simulador: true,
   cursos: {
     1: [
       'En un movimiento circular uniforme, la velocidad no cambia de valor, pero sí de dirección. Eso es una aceleración, la centrípeta, que apunta al centro: aₙ = v² : R = ω²·R.',

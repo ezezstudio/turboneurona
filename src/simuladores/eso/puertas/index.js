@@ -16,6 +16,7 @@ export default {
   titulo: 'Puertas lógicas',
   curso: '4.º',
   texto: 'Conecta puertas y completa su tabla de verdad.',
+  simulador: true,
   cursos: {
     4: [
       'Una puerta lógica recibe unos y ceros y da un uno o un cero. AND da 1 si las dos entradas son 1. OR, si lo es al menos una. XOR, si son distintas. NAND y NOR dan lo contrario de AND y OR.',

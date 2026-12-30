@@ -11,6 +11,7 @@ export default {
   titulo: 'El triángulo de exposición',
   curso: '1.º',
   texto: 'Combina diafragma, tiempo e ISO y mira la foto.',
+  simulador: true,
   cursos: {
     1: [
       'Tres cosas deciden cuánta luz recoge una foto. El diafragma es el agujero del objetivo: f/2 es grande y f/16, pequeño. El tiempo es cuánto está abierto el obturador. El ISO, cuánto se amplifica la señal.',

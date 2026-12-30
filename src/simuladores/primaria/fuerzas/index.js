@@ -5,6 +5,7 @@ export default {
   curso: '5.º y 6.º',
   pagina: () => import('./Fuerzas.vue'),
   texto: 'Empuja una caja sobre hielo, madera o arena y mira cuánto cuesta moverla.',
+  simulador: true,
   dibujo: lamina('#e6f1fa', d => {
     d.caja(0, 66, 160, 24, '#c99a62');
     d.caja(70, 30, 46, 36, '#d97757', { trazo: '#7c3a22', r: 2 });

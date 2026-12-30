@@ -5,6 +5,7 @@ export default {
   curso: '5.º y 6.º',
   pagina: () => import('./Gravedad.vue'),
   texto: 'Salta en la Luna, en Marte o en Júpiter y compara con la Tierra.',
+  simulador: true,
   dibujo: lamina('#0b1020', d => {
     for (const [x, y] of [
       [20, 14],

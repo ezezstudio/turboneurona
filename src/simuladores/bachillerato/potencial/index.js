@@ -33,6 +33,7 @@ export default {
   titulo: 'El impulso nervioso',
   curso: '1.º',
   texto: 'Estimula una neurona y mira cómo se dispara.',
+  simulador: true,
   cursos: {
     1: [
       'En reposo, el interior de una neurona está a unos −70 milivoltios respecto al exterior. Lo mantiene la bomba de sodio y potasio, que saca tres Na⁺ y mete dos K⁺ gastando ATP.',

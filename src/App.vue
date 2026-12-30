@@ -37,8 +37,8 @@ const cursos = computed(() => comoOpciones(explicados(ficha.value)));
         <Button
           as="a"
           :href="href"
-          label="Ver todos"
-          aria-label="Ver todos"
+          label="Ver todas"
+          aria-label="Ver todas"
           class="corto"
           icon="pi pi-th-large"
           severity="secondary"

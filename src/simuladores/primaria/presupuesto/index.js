@@ -5,6 +5,7 @@ export default {
   curso: '6.º',
   pagina: () => import('./Presupuesto.vue'),
   texto: 'Reparte el dinero entre los servicios y mira qué pasa en la ciudad.',
+  simulador: true,
   dibujo: lamina('#ecfdf5', d => {
     d.figura(
       [

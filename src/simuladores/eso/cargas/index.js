@@ -7,6 +7,7 @@ export default {
   titulo: 'Cargas eléctricas',
   curso: '3.º',
   texto: 'Acerca y aleja cargas, y mira cuándo se atraen y cuánto.',
+  simulador: true,
   cursos: {
     3: [
       'Hay dos tipos de carga: positiva y negativa. Las cargas iguales se repelen y las distintas se atraen.',

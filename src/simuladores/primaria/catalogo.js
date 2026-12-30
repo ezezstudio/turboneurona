@@ -1,14 +1,13 @@
-/* Simuladores de Primaria por materias, en el orden de la portada. Un apartado puede estar en más de un filtro.
-   Las páginas de las áreas con `actividades` se llaman así en la web; las demás, «simuladores». */
+/* Actividades de Primaria por materias, en el orden de la portada. Un apartado puede estar en más de un filtro. */
 export default {
   areas: [
     { id: 'naturales', nombre: 'Naturales' },
-    { id: 'sociales', nombre: 'Sociales', actividades: true },
+    { id: 'sociales', nombre: 'Sociales' },
     { id: 'matematicas', nombre: 'Matemáticas' },
-    { id: 'lengua', nombre: 'Lengua', actividades: true },
-    { id: 'ingles', nombre: 'Inglés', actividades: true },
+    { id: 'lengua', nombre: 'Lengua' },
+    { id: 'ingles', nombre: 'Inglés' },
     { id: 'tecnologia', nombre: 'Tecnología y arte' },
-    { id: 'valores', nombre: 'Vida sana y valores', actividades: true },
+    { id: 'valores', nombre: 'Vida sana y valores' },
   ],
   materias: [
     [

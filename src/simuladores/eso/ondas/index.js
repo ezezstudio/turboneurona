@@ -19,6 +19,7 @@ export default {
   titulo: 'Las ondas',
   curso: '2.º a 4.º',
   texto: 'Cambia amplitud y frecuencia, y mide la longitud de onda.',
+  simulador: true,
   cursos: {
     2: [
       'Una onda lleva energía sin llevar materia. En el mar, el corcho sube y baja, pero no avanza con la ola.',

@@ -5,6 +5,7 @@ export default {
   curso: '5.º y 6.º',
   pagina: () => import('./Sonido.vue'),
   texto: 'Cambia el tono y el volumen, escucha y mira la onda.',
+  simulador: true,
   dibujo: lamina('#eaf2fb', d => {
     d.traza('M12 36h14l18 -16v50l-18 -16h-14z', '#334155');
     const p = [];

@@ -5,6 +5,7 @@ export default {
   curso: '5.º y 6.º',
   pagina: () => import('./Fotosintesis.vue'),
   texto: 'Dale luz, agua y dióxido de carbono a una planta y cuenta las burbujas de oxígeno.',
+  simulador: true,
   dibujo: lamina('#cfe8f6', d => {
     d.circulo(20, 18, 11, '#fbbf24');
     d.linea(

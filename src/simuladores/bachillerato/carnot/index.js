@@ -5,6 +5,7 @@ export default {
   titulo: 'Máquinas térmicas',
   curso: '2.º',
   texto: 'Cambia los dos focos y calcula el rendimiento máximo.',
+  simulador: true,
   cursos: {
     2: [
       'Una máquina térmica toma calor de un foco caliente, Q₁, hace un trabajo, W, y tira el resto a un foco frío, Q₂. Se cumple Q₁ = W + Q₂.',

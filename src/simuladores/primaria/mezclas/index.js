@@ -5,6 +5,7 @@ export default {
   curso: '5.º y 6.º',
   pagina: () => import('./Mezclas.vue'),
   texto: 'Filtra, decanta, evapora o usa un imán para separar una mezcla.',
+  simulador: true,
   dibujo: lamina('#eef3f8', d => {
     d.traza('M46 12H114L88 44V56H72V44z', '#fff', '#64748b', 2);
     d.traza('M56 20H104L84 44H76z', '#d8b36a');

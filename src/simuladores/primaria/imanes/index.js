@@ -5,6 +5,7 @@ export default {
   curso: '5.º y 6.º',
   pagina: () => import('./Imanes.vue'),
   texto: 'Acerca dos imanes por sus polos y fabrica un imán que se apaga.',
+  simulador: true,
   dibujo: lamina('#e8eef6', d => {
     d.caja(12, 34, 28, 24, '#d62839');
     d.caja(40, 34, 28, 24, '#2563a8');

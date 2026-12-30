@@ -8,6 +8,7 @@ export default {
   titulo: 'Refracción y reflexión total',
   curso: '2.º',
   texto: 'Cambia de medio y busca el ángulo límite.',
+  simulador: true,
   cursos: {
     2: [
       'Al cambiar de medio, la luz cambia de velocidad y se desvía. El índice de refracción es n = c : v. La ley de Snell dice que n₁·sen θ₁ = n₂·sen θ₂, con los ángulos medidos desde la normal, la perpendicular a la superficie.',

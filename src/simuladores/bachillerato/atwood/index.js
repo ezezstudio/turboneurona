@@ -19,6 +19,7 @@ export default {
   titulo: 'Dinámica con poleas',
   curso: '1.º',
   texto: 'Cuelga dos masas y calcula la aceleración y la tensión.',
+  simulador: true,
   cursos: {
     1: [
       'Para resolver un problema de dinámica se dibujan las fuerzas de cada cuerpo y se aplica ΣF = m·a a cada uno. Como la cuerda no se estira, los dos tienen la misma aceleración.',

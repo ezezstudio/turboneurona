@@ -6,4 +6,5 @@ export default {
   pagina: () => import('./Corazon.vue'),
   dibujo,
   texto: 'Pon a correr al personaje y mira cómo cambian su pulso y su respiración.',
+  simulador: true,
 };

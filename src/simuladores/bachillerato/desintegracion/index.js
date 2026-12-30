@@ -12,6 +12,7 @@ export default {
   titulo: 'Desintegración radiactiva',
   curso: '2.º',
   texto: 'Deja pasar el tiempo y cuenta los núcleos que quedan.',
+  simulador: true,
   cursos: {
     2: [
       'Algunos núcleos son inestables y se desintegran emitiendo radiación: alfa (un núcleo de helio), beta (un electrón o un positrón) o gamma (un fotón muy energético).',

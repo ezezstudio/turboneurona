@@ -13,6 +13,7 @@ export default {
   titulo: 'La PCR y la huella genética',
   curso: '2.º',
   texto: 'Copia ADN ciclo a ciclo y compara sus bandas.',
+  simulador: true,
   cursos: {
     2: [
       'La PCR copia un trozo de ADN millones de veces. Cada ciclo tiene tres pasos: a unos 95 °C se separan las dos hebras (desnaturalización), a unos 55 °C se pegan los cebadores (hibridación) y a 72 °C la polimerasa Taq completa las copias (extensión).',

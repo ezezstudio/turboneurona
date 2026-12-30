@@ -12,6 +12,7 @@ export default {
   titulo: 'Presión y empuje',
   curso: '4.º',
   texto: 'Baja un cuerpo por un líquido y mide presión, peso y empuje.',
+  simulador: true,
   cursos: {
     4: [
       'La presión es la fuerza repartida en una superficie: P = F/S. Se mide en pascales. En un líquido aumenta con la profundidad: P = d·g·h.',
