@@ -33,7 +33,7 @@ const niveles = NIVELES.map(n => {
       </p>
     </div>
     <ul>
-      <li v-for="n in niveles" :key="n.id">
+      <li v-for="n in niveles" :key="n.id" :data-nivel="n.id">
         <router-link :to="direccion(n.id)" class="entra"
           ><Portadilla :ficha="n.ficha" />
           <h2>{{ n.nombre }}</h2></router-link

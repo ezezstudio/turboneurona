@@ -167,7 +167,9 @@ function escribeHtml(plantilla, pagina, web, precarga) {
   const nivel = pagina.nivel && web.nivelDe(pagina.nivel);
   const camino = [enlace('/', sitio.nombre), nivel && enlace(web.direccion(nivel.id), nivel.nombre)];
   const cuerpo = `<div class="previa"><nav>${camino.filter(Boolean).join(' › ')}</nav><main><h1>${escapa(pagina.tipo === 'simulador' ? pagina.nombre : pagina.titulo)}</h1>${textoDe(pagina, web, enlace)}</main></div>`;
+  const estilo = Object.entries(web.estiloDe(pagina)).map(([k, v]) => ` data-${k}="${v}"`);
   return plantilla
+    .replace('<html lang="es"', t => t + estilo.join(''))
     .replace(/<title>[^]*?<meta\s+name="description"[^>]*>/, () => cabecera.filter(Boolean).join('\n'))
     .replace(/(src|href)="\.\//g, `$1="${subir}`)
     .replace('<div id="app"></div>', () => `<div id="app">${cuerpo}</div>`);

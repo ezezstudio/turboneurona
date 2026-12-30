@@ -22,6 +22,10 @@
     "formato:revisa": "prettier --check ."
   },
   "dependencies": {
+    "@fontsource-variable/archivo": "6.0.2",
+    "@fontsource-variable/baloo-2": "6.0.2",
+    "@fontsource-variable/figtree": "6.0.1",
+    "@fontsource-variable/ibm-plex-sans": "6.0.2",
     "@fontsource/andika": "5.3.1",
     "@primeuix/themes": "2.0.3",
     "primeicons": "7.0.0",
@@ -36,7 +40,6 @@
     "prettier": "3.10.3",
     "vite": "8.4.5"
   },
-  "license": "SEE LICENSE IN LICENSE.md",
   "engines": {
     "node": ">=22.12"
   }

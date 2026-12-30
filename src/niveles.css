@@ -1,0 +1,414 @@
+/* El estilo de cada nivel. La web es la misma: cambian la letra, los colores de fondo y las esquinas.
+     Primaria      amarillo, redondo y con botones gordos
+     ESO           el azul de la web, con una letra más de instituto
+     Bachillerato  negro y recto, con títulos grandes
+   `data-nivel` va en <html> (rutas.js) y, en la primera página, en la tarjeta de cada nivel.
+   Las pantallas para elegir llevan el fondo de su nivel; dentro de una actividad, el fondo es siempre blanco. */
+:root {
+  --letra: 'Andika', sans-serif;
+  --letra-titulo: var(--letra);
+  --esquina: 6px;
+  --barra: #fff;
+  --sobre-barra: var(--p-surface-900);
+  --suelo: #fff;
+}
+[data-nivel='primaria'] {
+  --letra-titulo: 'Baloo 2 Variable', 'Andika', sans-serif;
+  --esquina: 18px;
+  --barra: #ffd23f;
+  --sobre-barra: #1e293b;
+  --suelo: #fff5cf;
+  --suelo-2: #ffe794;
+}
+[data-nivel='eso'] {
+  --letra: 'Figtree Variable', sans-serif;
+  --letra-titulo: var(--letra);
+  --esquina: 10px;
+  --barra: #0369a1;
+  --sobre-barra: #fff;
+  --suelo: #e3f0f9;
+  --suelo-2: #c6e1f3;
+}
+[data-nivel='bachillerato'] {
+  --letra: 'IBM Plex Sans Variable', sans-serif;
+  --letra-titulo: 'Archivo Variable', sans-serif;
+  --esquina: 0px;
+  --barra: #14161b;
+  --sobre-barra: #fff;
+  --suelo: #14161b;
+  --suelo-2: #262a33;
+}
+html[data-nivel] {
+  --p-font-family: var(--letra);
+}
+html[data-nivel='primaria'] {
+  --p-content-border-radius: 14px;
+  --p-button-border-radius: 14px;
+  --p-inputtext-border-radius: 14px;
+  --p-slider-handle-width: 30px;
+  --p-slider-handle-height: 30px;
+  --p-slider-track-size: 10px;
+}
+html[data-nivel='eso'] {
+  --p-content-border-radius: 8px;
+  --p-button-border-radius: 8px;
+  --p-inputtext-border-radius: 8px;
+}
+html[data-nivel='bachillerato'] {
+  --p-primary-color: #2743d6;
+  --p-primary-hover-color: #1c33ab;
+  --p-primary-active-color: #15267f;
+  --p-primary-50: #eef1fe;
+  --p-content-border-radius: 2px;
+  --p-button-border-radius: 2px;
+  --p-inputtext-border-radius: 2px;
+  --p-slider-handle-border-radius: 4px;
+  --p-slider-handle-content-border-radius: 2px;
+}
+
+/* Letra */
+[data-nivel],
+[data-nivel] svg text {
+  font-family: var(--letra);
+}
+html[data-nivel] body {
+  font-family: var(--letra);
+}
+[data-nivel] :is(h1, h2, h3, .cifra, .nivel, .rotulo) {
+  font-family: var(--letra-titulo);
+}
+[data-nivel='primaria'] :is(h1, h2, h3, .cifra, .nivel) {
+  font-weight: 800;
+  line-height: 1.15;
+}
+[data-nivel='eso'] :is(h1, h2, h3) {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+[data-nivel='bachillerato'] :is(h1, h2, h3, .cifra, .nivel) {
+  font-weight: 800;
+  font-stretch: 112%;
+  letter-spacing: -0.015em;
+}
+html[data-nivel='primaria'] .titular h1 {
+  font-size: 1.9rem;
+}
+
+/* Cabecera */
+html[data-nivel] .cabecera {
+  background: var(--barra);
+  border-bottom: 0;
+}
+html[data-nivel] .cabecera :is(.marca, .nivel, .pi, .curso > span, .p-button-text) {
+  color: var(--sobre-barra);
+}
+html[data-nivel] .cabecera .p-button-text:hover {
+  background: rgb(127 127 127 / 0.25);
+}
+html:is([data-nivel='eso'], [data-nivel='bachillerato']) .marca svg :is(path:nth-of-type(2), circle:first-of-type) {
+  fill: #fff;
+}
+html[data-nivel='eso'] .marca svg :is(path:first-of-type, circle:last-of-type) {
+  fill: #ffb938;
+}
+html:is([data-nivel='eso'], [data-nivel='bachillerato']) .marca svg circle:first-of-type {
+  fill: var(--barra);
+}
+
+/* Esquinas */
+html[data-nivel] :is(.portadilla, .lamina, .p-selectbutton.opciones, .opciones .p-togglebutton, .escena canvas) {
+  border-radius: var(--esquina);
+}
+html[data-nivel='primaria'] .lienzo clipPath rect {
+  rx: 20px;
+}
+html[data-nivel='eso'] .lienzo clipPath rect {
+  rx: 10px;
+}
+html[data-nivel='bachillerato'] .lienzo clipPath rect {
+  rx: 0;
+}
+
+.inicio li[data-nivel] .portadilla {
+  border-radius: var(--esquina);
+}
+
+/* Botones de Primaria: con canto, para que se vea que se pulsan */
+html[data-nivel='primaria'] :is(main, .p-drawer) .p-button:not(.p-button-text, .p-button-rounded) {
+  border: 0;
+  border-bottom: 4px solid rgb(0 0 0 / 0.22);
+  font-weight: 700;
+}
+html[data-nivel='primaria'] main .p-button-secondary:not(.p-button-text, .p-button-rounded) {
+  background: var(--suelo-2);
+  color: #1e293b;
+}
+html[data-nivel='primaria'] main .p-button-secondary:not(.p-button-text, .p-button-rounded):hover {
+  background: #ffdc66;
+}
+
+/* Pantallas para elegir */
+html[data-nivel][data-elige] body {
+  background: var(--suelo);
+}
+html[data-nivel][data-elige] #app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+html[data-nivel][data-elige] .portada {
+  flex: 1;
+  width: 100%;
+}
+html[data-nivel] .portada .tarjetas a {
+  height: 100%;
+}
+html[data-nivel='primaria'] .portada h1 {
+  font-size: 2.6rem;
+}
+html[data-nivel='primaria'] .portada .cursos {
+  gap: 24px;
+}
+/* Cada tarjeta, de un color. Todos se leen con letra oscura. */
+html[data-nivel='primaria'] .portada li {
+  --tarjeta: #ffd23f;
+}
+html[data-nivel='primaria'] .portada li:nth-child(6n + 2) {
+  --tarjeta: #8fd694;
+}
+html[data-nivel='primaria'] .portada li:nth-child(6n + 3) {
+  --tarjeta: #7cc8f2;
+}
+html[data-nivel='primaria'] .portada li:nth-child(6n + 4) {
+  --tarjeta: #ff9d76;
+}
+html[data-nivel='primaria'] .portada li:nth-child(6n + 5) {
+  --tarjeta: #c9b2f2;
+}
+html[data-nivel='primaria'] .portada li:nth-child(6n) {
+  --tarjeta: #f7a8c4;
+}
+html[data-nivel='primaria'] .portada :is(.cursos, .tarjetas) a {
+  padding: 8px;
+  background: var(--tarjeta);
+  border-radius: 24px;
+}
+html[data-nivel='primaria'] .portada .cursos .portadilla {
+  border-radius: 18px;
+}
+html[data-nivel='primaria'] .portada .tarjetas a > div:last-child {
+  margin-top: 8px;
+  padding: 0 8px 6px;
+}
+html[data-nivel='primaria'] .portada .tarjetas p {
+  color: #1e293b;
+}
+html[data-nivel='primaria'] .portada .cursos h2 {
+  padding: 8px 10px 4px;
+  font-size: 1.7rem;
+  color: #1e293b;
+}
+html[data-nivel='primaria'] .portada .tarjetas a:hover :is(h2, h3) {
+  color: inherit;
+}
+html[data-nivel='primaria'] .portada section {
+  border-top: 0;
+}
+html[data-nivel='primaria'] .portada section > h2 {
+  font-size: 1.6rem;
+}
+
+html[data-nivel='eso'] .portada :is(.cursos, .tarjetas) a {
+  overflow: hidden;
+  background: #fff;
+  border-radius: var(--esquina);
+}
+html[data-nivel='eso'] .portada .portadilla {
+  border-radius: 0;
+}
+html[data-nivel='eso'] .portada .tarjetas a > div:last-child {
+  margin-top: 0;
+  padding: 12px 16px 16px;
+}
+html[data-nivel='eso'] .portada section {
+  border-color: #b5d3e6;
+}
+
+html[data-nivel='bachillerato'][data-elige] :is(.portada, .pie, .previa) {
+  color: #fff;
+  --p-surface-200: #3a3f4b;
+  --p-surface-600: #b8bdc9;
+  --p-surface-800: #fff;
+  --p-surface-900: #fff;
+}
+html[data-nivel='bachillerato'][data-elige] :is(.portada, .pie, .previa) a {
+  color: #fff;
+}
+html[data-nivel='bachillerato'] .portada h1 {
+  font-size: 2.9rem;
+  letter-spacing: -0.03em;
+}
+html[data-nivel='bachillerato'] .portada .cursos.de-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+html[data-nivel='bachillerato'] .portada .cursos a {
+  border-radius: 0;
+  background: var(--suelo-2);
+}
+html[data-nivel='bachillerato'] .portada .cursos a:hover {
+  background: var(--p-primary-color);
+}
+html[data-nivel='bachillerato'] .portada .cursos h2 {
+  padding: 18px 22px 22px;
+  font-size: 2.1rem;
+  color: #fff;
+}
+html[data-nivel='bachillerato'] .portada .tarjetas h2 {
+  font-size: 1.5rem;
+}
+html[data-nivel='bachillerato'] .portada input {
+  color: #fff;
+  background: var(--suelo-2);
+  border-color: #6b7280;
+}
+html[data-nivel='bachillerato'] .portada input::placeholder {
+  color: #b8bdc9;
+}
+
+/* La misión, en el móvil */
+html[data-nivel='primaria'] .barra-mision:not(.bien) {
+  background: var(--suelo);
+  border-color: var(--barra);
+}
+html[data-nivel='bachillerato'] .barra-mision:not(.bien) {
+  color: #fff;
+  background: var(--barra);
+  border-color: var(--p-primary-color);
+  --p-surface-200: #3a3f4b;
+  --p-surface-600: #d3d6de;
+}
+html[data-nivel='bachillerato'] .barra-mision:not(.bien) .cual {
+  color: #fff;
+}
+html[data-nivel='bachillerato'] .barra-mision:not(.bien) .warn {
+  color: #ff9d9d;
+}
+
+/* La primera página: cada nivel se presenta con su estilo */
+.inicio li[data-nivel] {
+  display: flex;
+  flex-direction: column;
+  padding: 14px 14px 20px;
+  color: var(--sobre-barra);
+  background: var(--barra);
+  border-radius: calc(var(--esquina) + 6px);
+}
+.inicio li[data-nivel='bachillerato'] {
+  border-radius: 0;
+}
+.inicio li[data-nivel] :is(p, h2),
+.inicio li[data-nivel] .entra:hover h2 {
+  color: inherit;
+}
+.inicio li[data-nivel] > :not(.entra) {
+  margin-inline: 6px;
+}
+.inicio li[data-nivel] h2 {
+  margin-inline: 6px;
+  font-size: 2rem;
+}
+.inicio li[data-nivel] .cursos {
+  margin-top: auto;
+  margin-bottom: 0;
+  padding-top: 16px;
+}
+.inicio li[data-nivel] .areas {
+  order: -1;
+  display: none;
+}
+.inicio li[data-nivel] .cursos a {
+  min-width: 48px;
+  color: #1e293b;
+  background: #fff;
+  border-radius: var(--esquina);
+}
+.inicio li[data-nivel] .cursos a:hover {
+  background: var(--suelo-2);
+}
+.inicio li[data-nivel='bachillerato'] .cursos a:hover {
+  color: #fff;
+}
+
+@media (max-width: 640px) {
+  html[data-nivel='primaria'] .portada h1 {
+    font-size: 2rem;
+  }
+  html[data-nivel='bachillerato'] .portada h1 {
+    font-size: 2rem;
+  }
+  html[data-nivel='primaria'] .titular h1 {
+    font-size: 1.6rem;
+  }
+  html[data-nivel='primaria'] .portada .cursos {
+    gap: 12px;
+  }
+  html[data-nivel='primaria'] .portada .cursos h2 {
+    padding: 6px 6px 2px;
+    font-size: 1.25rem;
+    white-space: nowrap;
+  }
+  html[data-nivel='bachillerato'] .portada .cursos.de-2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  html[data-nivel='bachillerato'] .portada .cursos h2 {
+    padding: 12px 16px 16px;
+    font-size: 1.6rem;
+  }
+  html:is([data-nivel='primaria'], [data-nivel='eso']) .portada .tarjetas {
+    gap: 10px;
+  }
+  html:is([data-nivel='primaria'], [data-nivel='eso']) .portada .tarjetas li + li {
+    border-top: 0;
+  }
+  html[data-nivel] .portada .tarjetas a > div:last-child {
+    margin: 0;
+    padding: 0;
+  }
+  html[data-nivel='eso'] .portada .tarjetas a {
+    padding: 8px;
+  }
+  html[data-nivel='eso'] .portada .tarjetas .portadilla {
+    border-radius: 6px;
+  }
+  html[data-nivel='primaria'] .portada .tarjetas .portadilla {
+    border-radius: 16px;
+  }
+  .inicio li[data-nivel] + li {
+    margin-top: 12px;
+  }
+  .inicio li[data-nivel] {
+    display: grid;
+    padding: 12px;
+    border-top: 0;
+  }
+  .inicio li[data-nivel] > :not(.entra),
+  .inicio li[data-nivel] h2 {
+    margin-inline: 0;
+  }
+  .inicio li[data-nivel] h2 {
+    font-size: 1.5rem;
+  }
+  .inicio li[data-nivel] .cursos {
+    margin-top: 0;
+    padding-top: 10px;
+  }
+  .inicio li[data-nivel] .cursos a {
+    min-width: 44px;
+  }
+}
+
+/* Que quepan las tres pestañas aunque la primera tenga un nombre largo */
+html[data-nivel] .simulador .p-tab {
+  padding-inline: 3px;
+  font-size: 0.93rem;
+}

@@ -3,7 +3,7 @@
    Los laboratorios enseñan su propia escena sin rótulos; los demás, el `dibujo` de su ficha. */
 import { nextTick, onBeforeUnmount, onMounted, ref, shallowRef } from 'vue';
 import { cargaFicha } from '../simuladores/catalogo.js';
-import { lienzo } from '../motor/lienzo.js';
+import { FUENTE, lienzo } from '../motor/lienzo.js';
 import { estado } from '../motor/laboratorio.js';
 
 const { ficha } = defineProps({ ficha: Object });
@@ -28,7 +28,7 @@ async function dibuja() {
     return;
   }
   /* Hay dibujos con letras: se espera a que esté la fuente */
-  await document.fonts.load('700 16px Andika').catch(() => {});
+  await document.fonts.load(`700 16px ${FUENTE}`).catch(() => {});
   conCanvas.value = true;
   await nextTick();
   if (!canvas.value) return;

@@ -1,8 +1,9 @@
 /* Qué se enseña en cada dirección. La lista de páginas está en paginas.js. */
 import { h, shallowReactive } from 'vue';
 import { createRouter, createWebHashHistory, createWebHistory } from 'vue-router';
-import { PAGINAS, canonicaDe, direccion, tituloDe } from './paginas.js';
+import { PAGINAS, canonicaDe, direccion, estiloDe, tituloDe } from './paginas.js';
 import { cargaSimulador } from './simuladores/catalogo.js';
+import { ponLetra } from './motor/lienzo.js';
 import Inicio from './paginas/Inicio.vue';
 import Portada from './paginas/Portada.vue';
 
@@ -86,6 +87,16 @@ rutas.beforeEach((a, de) => {
   if (sinServidor || !de.matched.length || esLaMisma(a, de)) return;
   location.assign(rutas.resolve(a.fullPath).href);
   return false;
+});
+
+/* El estilo del nivel (src/niveles.css). Las pantallas para elegir llevan su fondo.
+   Los archivos HTML ya lo traen puesto (herramientas/estaticas.mjs), para que no se vea el cambio al cargar. */
+rutas.beforeResolve(({ meta }) => ponLetra(meta.nivel));
+rutas.afterEach(({ meta: { nivel, pagina } }) => {
+  const { dataset } = document.documentElement;
+  delete dataset.nivel;
+  delete dataset.elige;
+  Object.assign(dataset, estiloDe({ nivel, tipo: pagina.tipo }));
 });
 
 /* La cabecera necesita las explicaciones del simulador, para saber qué cursos ofrecer */

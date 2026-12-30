@@ -123,7 +123,12 @@ export function sol(ctx, x, y, r, alcance = r * 1.4) {
   ctx.fill();
 }
 
-export const FUENTE = 'Andika, sans-serif';
+export let FUENTE = 'Andika, sans-serif';
+/* La letra de los dibujos es la del nivel (src/niveles.css) */
+const LETRAS = { eso: 'Figtree Variable', bachillerato: 'IBM Plex Sans Variable' };
+export function ponLetra(nivel) {
+  FUENTE = `"${LETRAS[nivel] ?? 'Andika'}", sans-serif`;
+}
 export function rotulo(ctx, texto, x, y, { tam = 14, color = '#fff', alinea = 'center', peso = 700 } = {}) {
   ctx.font = `${peso} ${tam}px ${FUENTE}`;
   ctx.textAlign = alinea;

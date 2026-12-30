@@ -105,3 +105,9 @@ export const nuevoBug = ruta =>
   sitio.repositorio
     ? `${sitio.repositorio.replace(/\/$/, '')}/issues/new?${new URLSearchParams({ template: 'error.md', title: `Fallo en ${ruta}` })}`
     : null;
+
+/** Los atributos data- de <html> que ponen el estilo de su nivel a una página (src/niveles.css). */
+export const estiloDe = ({ nivel, tipo }) => ({
+  ...(nivel && { nivel }),
+  ...(['nivel', 'materia'].includes(tipo) && { elige: '' }),
+});

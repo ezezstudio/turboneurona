@@ -129,7 +129,7 @@ Conserva su propia licencia:
 
 - El logo de Ez Ez Studio (`src/componentes/LogoEzEz.vue`) no se puede reutilizar. Si copias el proyecto, deja vacío `estudio` en `sitio.config.js` y no saldrá. Pon también otro nombre y otro logo a tu copia, para que nadie la confunda con esta web.
 - Vue, Vue Router, PrimeVue, PrimeIcons y topojson: MIT o similares. Sus textos completos van en `dist/licencias.txt`. PrimeVue está fijado en la versión 4: la 5 cambia a una licencia propia que pide clave, así que no conviene actualizarlo sin revisarla antes.
-- La letra es Andika, de SIL (OFL 1.1).
+- Las letras son Andika, de SIL, y Baloo 2, Figtree, IBM Plex Sans y Archivo. Todas con licencia OFL 1.1.
 - Los dibujos de `src/datos/animales.json` son de Fluent Emoji, de Microsoft (MIT).
 - Las costas de la Tierra y los países son de Natural Earth (dominio público). Los límites de comunidades y provincias, del Instituto Geográfico Nacional (CC BY 4.0), a través de es-atlas.
 - Los datos de los climas son medias de 1991 a 2020 de AEMET, tomadas de Wikipedia.

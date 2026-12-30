@@ -5,7 +5,7 @@ Para que cualquier página nueva parezca de la misma web. Los pasos para crear u
 ## En pocas palabras
 
 1. La escena es la protagonista: grande, a la izquierda, y se puede tocar.
-2. Fondo blanco, colores planos y un solo azul para lo importante. Sin degradados en los mandos, sin sombras y sin adornos.
+2. Fondo blanco, colores planos y un solo azul para lo importante. Sin degradados en los mandos, sin sombras y sin adornos. Cada nivel pone su letra y su color de cabecera.
 3. Todo se hace con las piezas que ya existen. Si algo parecido está en otra página, se hace igual.
 4. Frases cortas, de tú, y que nunca riñan.
 5. Tiene que funcionar con el dedo, en un móvil de 390 px, y con el teclado.
@@ -39,7 +39,9 @@ Se elige una sola cosa en cada pantalla: nivel, curso, asignatura y actividad. C
 
 ## Tres niveles, una misma web
 
-El aspecto y los botones son iguales en Primaria, ESO y Bachillerato. Lo que cambia es la profundidad:
+El logo, los botones, los nombres y la forma de moverse son iguales en Primaria, ESO y Bachillerato. Cambian la profundidad y el estilo.
+
+La profundidad:
 
 | Nivel | Qué se hace | Números y fórmulas |
 | --- | --- | --- |
@@ -48,6 +50,19 @@ El aspecto y los botones son iguales en Primaria, ESO y Bachillerato. Lo que cam
 | Bachillerato | Usar el modelo completo y ver dónde falla | Ecuaciones, varias variables y datos reales |
 
 Un tema que se repite tiene una actividad distinta en cada nivel. No basta con cambiar la explicación.
+
+El estilo, que está entero en `src/niveles.css`:
+
+| Nivel | Color | Esquinas | Títulos | Texto y dibujos |
+| --- | --- | --- | --- | --- |
+| Primaria | Amarillo, con tarjetas de seis colores | Muy redondas; botones con canto | Baloo 2 | Andika |
+| ESO | El azul de la web | Algo redondas | Figtree | Figtree |
+| Bachillerato | Negro | Rectas | Archivo | IBM Plex Sans |
+
+- El fondo de color es solo para la cabecera y las pantallas de elegir. Dentro de una actividad, el fondo es blanco en los tres: los dibujos están hechos para verse así.
+- Una página nueva no hace nada: recibe el estilo de su nivel. No escribas reglas para un nivel dentro de una actividad.
+- La primera página, «Colabora» y «Privacidad» no son de ningún nivel y llevan Andika.
+- Si cambias la letra de un nivel, que no sea más ancha que Andika: los rótulos de los dibujos están medidos con ella.
 
 ## Qué pieza usar
 
@@ -105,7 +120,7 @@ El mismo gesto se llama siempre igual y lleva el mismo icono:
 
 | Uso | Color |
 | --- | --- |
-| Acción principal, enlaces, lo seleccionado | `var(--p-primary-color)`, que es `#0369a1` |
+| Acción principal, enlaces, lo seleccionado | `var(--p-primary-color)`, que es `#0369a1` (`#2743d6` en Bachillerato) |
 | Texto | `var(--p-surface-800)`; dentro de los dibujos, `#1e293b` |
 | Texto secundario | `var(--p-surface-600)`; dentro de los dibujos, `#475569` |
 | Fondo de mandos y barras vacías | `var(--p-surface-100)` |
@@ -117,7 +132,7 @@ En los dibujos se pueden usar otros colores, planos y con sentido: el agua azul,
 
 ## Letra
 
-La letra es Andika en todas partes. Solo se usan estos tamaños:
+La letra depende del nivel y se pone sola. En un `canvas`, usa `FUENTE` o `rotulo()`, de `src/motor/lienzo.js`, en vez de escribir su nombre. Solo se usan estos tamaños:
 
 | Tamaño | Para qué |
 | --- | --- |
@@ -129,12 +144,12 @@ La letra es Andika en todas partes. Solo se usan estos tamaños:
 | 2rem | Un número importante (`.cifra`) |
 | 2.5rem | Letras o números que son la propia escena |
 
-El título de la página mide 1.6rem y ya lo pone `<Simulador>`. En un dibujo de 960 de ancho, los rótulos van entre 18 y 24, en negrita. En el móvil, los rótulos pequeños crecen solos hasta un 45 % sobre su punto de anclaje: deja aire a su alrededor y no pegues dos rótulos.
+El título de la página mide 1.6rem (1.9rem en Primaria) y ya lo pone `<Simulador>`. En un dibujo de 960 de ancho, los rótulos van entre 18 y 24, en negrita. En el móvil, los rótulos pequeños crecen solos hasta un 45 % sobre su punto de anclaje: deja aire a su alrededor y no pegues dos rótulos.
 
 ## Espacios y esquinas
 
 - Entre el dibujo y lo que tiene debajo, 14 o 16 px; entre botones pegados, 8 px.
-- Esquinas de 6 px en escenas y paneles, y de 4 px en piezas pequeñas. Solo son redondos los círculos de verdad.
+- Las esquinas de escenas y paneles las pone el nivel. En las piezas propias de una página, 6 px, o 4 px si son pequeñas. Solo son redondos los círculos de verdad.
 - Lo que se toca mide al menos 44 px de alto.
 - Un mensaje que aparece y desaparece guarda su sitio, para que nada salte.
 
